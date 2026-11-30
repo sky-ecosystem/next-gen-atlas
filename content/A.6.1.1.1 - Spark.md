@@ -13359,7 +13359,7 @@ The current Target Liquidity for Spark Savings USDC on X Layer is the greater of
 
 ###### A.6.1.1.1.3.5.3.1.3.10 - Spark Savings USDG on X Layer [Core]  <!-- UUID: 769d0147-bad5-42a6-aee4-eacbb56ee313 -->
 
-The current Target Liquidity for Spark Savings USDG on X Layer is the greater of 10% of total deposits or 1 million USDG, up to a maximum amount of 10 million USDG.
+The current Target Liquidity for Spark Savings USDG on X Layer is 100% of total deposits.
 
 ##### A.6.1.1.1.3.5.3.2 - Rewards Rate [Core]  <!-- UUID: 22d359a5-3f83-409f-8396-595ac1ea0060 -->
 
