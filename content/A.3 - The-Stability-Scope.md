@@ -3310,8 +3310,8 @@ Current WBTC-A parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 7,200 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0
 - `chop`: 0%,
 - `hole`: 10,000,000 Dai,
 - `dust`: 7,500 Dai
@@ -3328,8 +3328,8 @@ Current WBTC-B parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 4,800 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0,
 - `chop`: 0%,
 - `hole`: 5,000,000 Dai,
 - `dust`: 25,000 Dai
@@ -3346,8 +3346,8 @@ Current WBTC-C parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 7,200 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0,
 - `chop`: 0%,
 - `hole`: 10,000,000 Dai,
 - `dust`: 3,500 Dai
