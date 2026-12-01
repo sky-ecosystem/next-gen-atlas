@@ -13635,15 +13635,15 @@ SKY is the governance token of the Sky Protocol. Spark Assets Foundation holds S
 
 Spark's strategic investment is undertaken on the following terms:
 
-  - Buyer of record: Spark Assets Foundation
-  - Seller: Galaxy Trading Asia Limited ("Galaxy"), under a forward transaction entered into on 29 November 2026
-  - Investment amount: 5 million USDS from the Spark SubProxy
-  - Purchase price: 5 million USD for the SKY acquired
-  - Lockup and delivery: the SKY is locked up until delivered, in six equal deliveries, on 1 September 2027, 1 October 2027, 1 November 2027, 1 December 2027, 1 January 2028 and 1 February 2028 (each moved to the next New York business day where needed). Spark Assets Foundation pays the full purchase price up front, and the SKY is delivered on the settlement dates.
-  - Holding before delivery: until each settlement date, Galaxy remains the legal and beneficial owner of the SKY not yet delivered, and is contractually obliged to hold at least that amount of SKY in wallets designated for the transaction, and not to sell, lend, pledge, borrow against or otherwise dispose of it other than by delivery to Spark Assets Foundation or by staking it in the LockstakeEngine.
-  - Transfer restrictions: Spark Assets Foundation does not sell, transfer or otherwise dispose of its right to receive SKY under the forward, including at the direction of Spark governance. Moves between wallets and staking positions owned by Spark Assets Foundation are permitted.
-  - No increase: Spark Assets Foundation does not request or accept any increase in the amount of SKY bought under the forward unless Spark governance approves it via the Root Edit Primitive.
-  - Funding and settlement: a Spark Spell transfers the investment amount from the Spark SubProxy to the Spark Assets Foundation multisig specified in [A.6.1.1.1.3.6.2.2.2 - Custody](14608425-b88e-4938-b34c-8f0883205687). Spark Assets Foundation uses it only to pay for SKY on these terms, delivered to that multisig. If the forward terminates or is cancelled, or cannot be completed on these terms, Spark Assets Foundation returns to the Spark SubProxy any part of the investment amount that is not applied to the purchase or that is returned to it.
+- Buyer of record: Spark Assets Foundation
+- Seller: Galaxy Trading Asia Limited ("Galaxy"), under a forward transaction entered into on 29 November 2026
+- Investment amount: 5 million USDS from the Spark SubProxy
+- Purchase price: 5 million USD for the SKY acquired
+- Lockup and delivery: the SKY is locked up until delivered, in six equal deliveries, on 1 September 2027, 1 October 2027, 1 November 2027, 1 December 2027, 1 January 2028 and 1 February 2028 (each moved to the next New York business day where needed). Spark Assets Foundation pays the full purchase price up front, and the SKY is delivered on the settlement dates.
+- Holding before delivery: until each settlement date, Galaxy remains the legal and beneficial owner of the SKY not yet delivered, and is contractually obliged to hold at least that amount of SKY in wallets designated for the transaction, and not to sell, lend, pledge, borrow against or otherwise dispose of it other than by delivery to Spark Assets Foundation or by staking it in the LockstakeEngine.
+- Transfer restrictions: Spark Assets Foundation does not sell, transfer or otherwise dispose of its right to receive SKY under the forward, including at the direction of Spark governance. Moves between wallets and staking positions owned by Spark Assets Foundation are permitted.
+- No increase: Spark Assets Foundation does not request or accept any increase in the amount of SKY bought under the forward unless Spark governance approves it via the Root Edit Primitive.
+- Funding and settlement: a Spark Spell transfers the investment amount from the Spark SubProxy to the Spark Assets Foundation multisig specified in [A.6.1.1.1.3.6.2.2.2 - Custody](14608425-b88e-4938-b34c-8f0883205687). Spark Assets Foundation uses it only to pay for SKY on these terms, delivered to that multisig. If the forward terminates or is cancelled, or cannot be completed on these terms, Spark Assets Foundation returns to the Spark SubProxy any part of the investment amount that is not applied to the purchase or that is returned to it.
 
 ###### A.6.1.1.1.3.6.2.2.2 - Custody [Core]  <!-- UUID: 14608425-b88e-4938-b34c-8f0883205687 -->
 
@@ -13663,9 +13663,9 @@ Spark governance decides, via the Root Edit Primitive, to which one or more dele
 
 Until Spark governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Aligned Delegates listed in [A.1.6.1.5 - List Of Recognized Aligned Delegates](79e4e209-2925-4074-95f5-28544117c680):
 
-  - Cloaky
-  - BLUE
-  - Bonapublica
+- Cloaky
+- BLUE
+- Bonapublica
 
 ###### A.6.1.1.1.3.6.2.2.5 - Disposal [Core]  <!-- UUID: f86cbcf2-f1bf-4786-8c20-8c0ed2825a7b -->
 
