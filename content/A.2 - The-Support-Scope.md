@@ -7033,6 +7033,24 @@ Sky Governance hereby consents to this grant and authorizes the execution of the
 
 Each genesis capital allocation is subject to the Genesis Capital Backstop (see [A.3.7.1.6 - Genesis Capital Backstop](a9965d58-8cda-49fc-8a7f-f8cc2e0d6b98)).
 
+###### A.2.8.2.2.2.4.7 - Temporary Use Of Genesis Capital By Grove [Core]  <!-- UUID: be5a0c80-9d9c-43dc-acf8-76cd998d8284 -->
+
+The documents herein give Grove permission to use part of its Genesis Capital to fund an investment. The investment is specified in the Grove Artifact.
+
+###### A.2.8.2.2.2.4.7.1 - Transfer Authorization [Core]  <!-- UUID: 529ad9e9-5ab0-44a2-8026-8cb0fa17a179 -->
+
+Sky Governance hereby consents to the transfer of 5,000,000 USDS from the Grove SubProxy. The transfer is made to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in the Sky Core Spell included in the December 3, 2026 Executive Vote.
+
+###### A.2.8.2.2.2.4.7.2 - Genesis Capital In Use [Core]  <!-- UUID: 6b8e84f9-29fa-4deb-976d-00d62f931215 -->
+
+Genesis Capital In Use is the amount by which the USDS in the Grove SubProxy is below Grove's Eligible Genesis Capital of 25,000,000 USDS, as defined in [A.3.7.1.6.6 - Genesis Capital](18f3de06-064b-4b08-a855-4720240e37f5).
+
+After the transfer in [A.2.8.2.2.2.4.7.1 - Transfer Authorization](529ad9e9-5ab0-44a2-8026-8cb0fa17a179), the Genesis Capital In Use is 1,229,791 USDS.
+
+###### A.2.8.2.2.2.4.7.3 - End Of The Permission [Core]  <!-- UUID: 27ba788e-a24a-4b6c-9bbf-7480400f5129 -->
+
+Grove's permission to use Genesis Capital under [A.2.8.2.2.2.4.7 - Temporary Use Of Genesis Capital By Grove](be5a0c80-9d9c-43dc-acf8-76cd998d8284) ends when the Genesis Capital In Use is zero. Until then, USDS may be transferred out of the Grove SubProxy only for Grove Foundation grants authorized in [A.2.8.2.2.2.4.5.2 - Grove Foundation Grant Authorizations](db86fa15-45c6-4a44-9c2a-652fd3d227b0) and for Purchase Tranches as specified in [A.6.1.1.2.3.7 - GROVE Purchase Plan](d33f481e-7c93-4fd0-944b-1cdde5d863cb). This limit does not apply to transfers that the Sky Core Atlas requires, such as Monthly Settlement Cycle settlements and the Genesis Capital Backstop. Core GovOps states the Genesis Capital In Use in the Final Calculation of each Monthly Settlement Cycle until the permission ends.
+
 ###### A.2.8.2.2.2.5 - Intellectual Property [Core]  <!-- UUID: d276499a-2447-4dfb-a62b-4212c3d4b071 -->
 
 The subdocuments herein set out agreed terms with respect to intellectual property.
