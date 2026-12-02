@@ -1454,9 +1454,9 @@ This Instance's associated Instance Configuration Document is located at [A.6.1.
 
 This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.1.2 - X Layer - Spark Savings v2 USDC Instance Configuration Document](e81abdf1-02ba-4363-835d-12ade226c2a3)
 
-###### A.6.1.1.1.2.6.1.1.2.5.1.3 - X Layer - Spark Savings v2 USDG Diamond PAU Instance Configuration Document Location [Core]  <!-- UUID: f0a7ec78-bdd0-449f-83b5-30bdd64608c9 -->
+###### A.6.1.1.1.2.6.1.1.2.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document Location [Core]  <!-- UUID: f0a7ec78-bdd0-449f-83b5-30bdd64608c9 -->
 
-This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Diamond PAU Instance Configuration Document](da14e79c-5040-4045-a975-9b8951034013).
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document](da14e79c-5040-4045-a975-9b8951034013).
 
 ###### A.6.1.1.1.2.6.1.1.2.5.2 - Morpho [Core]  <!-- UUID: e77b0b3a-0f00-42ea-afa8-0887493a6094 -->
 
@@ -7688,9 +7688,9 @@ The `SavingsVaultIntents` configuration for the whitelisted X Layer spUSDC vault
 - Maximum assets per intent: 500,000,000 USDC
 - Relayer (spUSDC PAU Administered Agent): `0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
 
-###### A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Diamond PAU Instance Configuration Document [Core]  <!-- UUID: da14e79c-5040-4045-a975-9b8951034013 -->
+###### A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document [Core]  <!-- UUID: da14e79c-5040-4045-a975-9b8951034013 -->
 
-The documents herein contain the Instance Configuration Document for the Spark Savings v2 USDG Diamond PAU Instance.
+The documents herein contain the Instance Configuration Document for the Spark Savings v2 USDG Instance.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.1 - RRC Framework Full Implementation [Core]  <!-- UUID: 2f26bb12-9e37-4323-abb4-e22be0bae61e -->
 
@@ -7698,7 +7698,7 @@ The documents herein contain the Instance Configuration Document for the Spark S
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2 - Parameters [Core]  <!-- UUID: 8e41261e-079c-4887-b414-1f82a9abffd0 -->
 
-The documents herein define the parameters of the Spark Savings v2 USDG Diamond PAU Instance of the Allocation System Primitive.
+The documents herein define the parameters of the Spark Savings v2 USDG Instance of the Allocation System Primitive.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2.1 - Instance Identifiers [Core]  <!-- UUID: 861b0523-16f1-4555-acec-6c2e0137fbb8 -->
 
