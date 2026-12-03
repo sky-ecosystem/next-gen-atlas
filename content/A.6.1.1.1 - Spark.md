@@ -13429,8 +13429,8 @@ The LayerZero To Arbitrum rate limit parameters are:
 
 The LayerZero To X Layer rate limit parameters are:
 
-- `maxAmount`: 5,000,000 USDT
-- `slope`: 25,000,000 USDT per day
+- `maxAmount`: 10,000,000 USDT
+- `slope`: 100,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.5 - USDT Swap Completion Rate Limit [Core]  <!-- UUID: c7d9846d-df95-4a30-8aae-f9a2cc2853ec -->
 
