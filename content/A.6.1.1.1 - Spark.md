@@ -1454,6 +1454,10 @@ This Instance's associated Instance Configuration Document is located at [A.6.1.
 
 This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.1.2 - X Layer - Spark Savings v2 USDC Instance Configuration Document](e81abdf1-02ba-4363-835d-12ade226c2a3)
 
+###### A.6.1.1.1.2.6.1.1.2.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document Location [Core]  <!-- UUID: f0a7ec78-bdd0-449f-83b5-30bdd64608c9 -->
+
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document](da14e79c-5040-4045-a975-9b8951034013).
+
 ###### A.6.1.1.1.2.6.1.1.2.5.2 - Morpho [Core]  <!-- UUID: e77b0b3a-0f00-42ea-afa8-0887493a6094 -->
 
 The X Layer Instances Directory of the Morpho Protocol with `Active` Status are stored herein.
@@ -7684,6 +7688,131 @@ The `SavingsVaultIntents` configuration for the whitelisted X Layer spUSDC vault
 - Maximum assets per intent: 500,000,000 USDC
 - Relayer (spUSDC PAU Administered Agent): `0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
 
+###### A.6.1.1.1.2.6.1.3.5.1.3 - X Layer - Spark Savings v2 USDG Instance Configuration Document [Core]  <!-- UUID: da14e79c-5040-4045-a975-9b8951034013 -->
+
+The documents herein contain the Instance Configuration Document for the Spark Savings v2 USDG Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.1 - RRC Framework Full Implementation [Core]  <!-- UUID: 2f26bb12-9e37-4323-abb4-e22be0bae61e -->
+
+**`Pending`**
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2 - Parameters [Core]  <!-- UUID: 8e41261e-079c-4887-b414-1f82a9abffd0 -->
+
+The documents herein define the parameters of the Spark Savings v2 USDG Instance of the Allocation System Primitive.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.1 - Instance Identifiers [Core]  <!-- UUID: 861b0523-16f1-4555-acec-6c2e0137fbb8 -->
+
+The documents herein define the Instance identifiers.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.1.1 - Network [Core]  <!-- UUID: 659a9fe1-78c7-4af4-845f-ff62868bf670 -->
+
+X Layer
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.1.2 - Target Protocol [Core]  <!-- UUID: 3ca6c954-22ec-4a07-8a67-07b1c3e31e57 -->
+
+Spark Savings Protocol
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.1.3 - Asset Supplied By Users [Core]  <!-- UUID: 3799d78c-6da4-4712-96d2-e961a46b72ca -->
+
+USDG
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.1.4 - Token [Core]  <!-- UUID: ef8c0be7-b296-4bc5-9be6-41878f73fa89 -->
+
+spUSDG
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.2 - Contract Addresses [Core]  <!-- UUID: 46853968-7824-4630-b248-7e2d339e14c6 -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.1 - Token Address [Core]  <!-- UUID: 31702dfa-64ab-4b3e-9ef3-0f5403006ce9 -->
+
+`TBD`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: f41390de-d549-4f63-9b22-0db255c6d57a -->
+
+`0x4ae46a509F6b1D9056937BA4500cb143933D2dc8`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.3 - Rate Limit IDs [Core]  <!-- UUID: 4c244bf5-c655-43ca-a45e-33bf77a2fa68 -->
+
+The specific `RateLimitID`(s) for this conduit's inflow and outflow will be specified in a future iteration of the Spark Artifact.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.4 - Rate Limits [Core]  <!-- UUID: 4040debe-acef-43ed-8196-4f5398264987 -->
+
+The specific `maxAmount` and `slope` for this conduit's inflow/outflow are not defined for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: e544a262-e2b7-4ecf-a828-a9ffed0464ab -->
+
+The documents herein contain specific off-chain parameters for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.3 - Instance-specific Operational Processes [Core]  <!-- UUID: 6310e985-6d70-4e7e-9124-684d8085a420 -->
+
+The documents herein contain operational procedures or monitoring requirements unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer processes.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4 - Instance-specific Operational Parameters [Core]  <!-- UUID: d24376cf-2a72-44b7-958e-6cb04d642ae5 -->
+
+The documents herein contain operational parameters or configuration details unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer parameters.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.1 - Contract Addresses [Core]  <!-- UUID: 3f28a979-b37e-4a78-aa28-20c8a8ff6a1d -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.1 - Spark Vault v2 Implementation [Core]  <!-- UUID: 408b04b0-29cb-4286-8ca6-299fbdffb7bb -->
+
+`0xdCe929A335C75a1676EF5957A4D7a3b928C48820`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.2 - Default admin [Core]  <!-- UUID: cbdc60ac-3059-4be2-9938-8d006a403b19 -->
+
+`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.3 - Setter [Core]  <!-- UUID: 0d86a42c-5795-4ebf-8228-38e324ec6216 -->
+
+`0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.4 - Taker [Core]  <!-- UUID: d2d11827-5821-4e7e-84a0-8107288bd1d9 -->
+
+`TBD`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2 - Risk Parameters Current Configuration [Core]  <!-- UUID: c097080e-a76b-4b7d-acef-a66b76ee2ac7 -->
+
+The subdocuments herein define the current configuration of the risk parameters.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.1 - Spark Savings USDG Risk Parameters [Core]  <!-- UUID: fcb6d6c5-91f1-481d-b52c-44b1c224fd81 -->
+
+The Risk parameters are:
+
+- Supply cap: 500,000,000 USDG
+- Min yield: 0%
+- Max yield: 6%
+- Current yield (at launch): 0%
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2 - Rate Limit IDs [Core]  <!-- UUID: 48cef5c3-e033-40fa-990f-f7e78f6eb963 -->
+
+The specific RateLimitID(s) for this conduit's take and transfer operations are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.1 - Take Rate Limit ID [Core]  <!-- UUID: be4cbc1a-67fe-4063-8bfd-dbdfd1d22e4c -->
+
+The Take RateLimitID is: `TBD`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.2 - Transfer Rate Limit ID [Core]  <!-- UUID: e9970fa8-722b-421c-974f-91d09d8f79a1 -->
+
+The Transfer RateLimitID is: `TBD`
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.3 - Rate Limits [Core]  <!-- UUID: fc22fa93-c68b-4dc6-85ac-1724de9c677e -->
+
+The current `maxAmount` for this conduit's take and transfer operations are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 265828b2-dc64-447a-9392-7f096bd3133d -->
+
+The take rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: 0c96a4d0-ed51-4c70-9850-4ac092dcaeb2 -->
+
+The transfer rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
 ###### A.6.1.1.1.2.6.1.3.5.2 - Morpho [Core]  <!-- UUID: 382fb639-3ed4-4591-ae6c-cfec4c2db3f1 -->
 
 The X Layer Instances of the Morpho Protocol with `Active` Status are stored herein.
@@ -13163,6 +13292,18 @@ The current parameters for Spark Savings USDC on X Layer are:
 - Max yield: 6%
 - Supply cap: 500 million
 
+###### A.6.1.1.1.3.5.2.2.10 - Spark Savings USDG on X Layer [Core]  <!-- UUID: 01625c1f-f082-44d7-a778-b1d6b41dc322 -->
+
+The current parameters for Spark Savings USDG on X Layer are:
+
+- Default admin role: 0xCF5af6F53ceC74B791cb4182aC778ca9CD323510
+- Setter role: 0x79b4055Eda153f739B5EA63C9B647c1a095059f5
+- Taker role: `TBD`
+- Take rate limit: unlimited
+- Min yield: 0%
+- Max yield: 6%
+- Supply cap: 500 million
+
 #### A.6.1.1.1.3.5.3 - Policies and Operational Parameters [Core]  <!-- UUID: c8fcae7c-01ea-48cf-9b8c-4de7d3c86d78 -->
 
 The documents herein define the currently active policies for Spark Savings Configuration, alongside relevant operational parameters for implementing the policies.
@@ -13225,6 +13366,10 @@ The current Target Liquidity for Spark Savings USDT on X Layer is the greater of
 
 The current Target Liquidity for Spark Savings USDC on X Layer is the greater of 10% of total deposits or 1 million USDC, up to a maximum amount of 10 million USDC.
 
+###### A.6.1.1.1.3.5.3.1.3.10 - Spark Savings USDG on X Layer [Core]  <!-- UUID: 769d0147-bad5-42a6-aee4-eacbb56ee313 -->
+
+The current Target Liquidity for Spark Savings USDG on X Layer is 100% of total deposits.
+
 ##### A.6.1.1.1.3.5.3.2 - Rewards Rate [Core]  <!-- UUID: 22d359a5-3f83-409f-8396-595ac1ea0060 -->
 
 The documents herein define Spark's policy for managing the rewards rate for Spark Savings vaults.
@@ -13278,6 +13423,10 @@ The Rewards Rate for Spark Savings USDT on X Layer is set via the vault’s sett
 ###### A.6.1.1.1.3.5.3.2.3.9 - Spark Savings USDC on X Layer [Core]  <!-- UUID: fac0c3d0-03d4-4d0b-b1ef-50c14e126924 -->
 
 The Rewards Rate for Spark Savings USDC on X Layer is set via the vault’s setter role in accordance with [A.6.1.1.1.3.5.3.2.2 - Rewards Rate Operational Process](6c7a4964-485f-4edf-a05f-61fa65c9871c), within the Min Yield and Max Yield bounds specified in [A.6.1.1.1.3.5.2.2.9 - Onchain Parameters](c5a6c702-dcbc-4c31-8c61-9ca1b9fdca20). Within those bounds, the rate may be set as a fixed value or by reference to an external benchmark, as provided in [A.6.1.1.1.3.5.3.2.1 - Rewards Rate Definition](3a143911-80c9-4eb0-9aa3-5b3d3a8ca843).
+
+###### A.6.1.1.1.3.5.3.2.3.10 - Spark Savings USDG on X Layer [Core]  <!-- UUID: dfd71e7e-0aaa-4cb4-806e-256bece4f762 -->
+
+The Rewards Rate for Spark Savings USDG on X Layer is 0% at launch. It is set via the vault's setter role in accordance with [A.6.1.1.1.3.5.3.2.2 - Rewards Rate Operational Process](6c7a4964-485f-4edf-a05f-61fa65c9871c), within the Min Yield and Max Yield bounds specified in [A.6.1.1.1.3.5.2.2.10 - Onchain Parameters](01625c1f-f082-44d7-a778-b1d6b41dc322). The PAU has no external yield venue. A positive rate is funded by Spark's expected Global Dollar Network revenue. Spark may top up the vault's backing from Spark Foundation reserves if that revenue falls short.
 
 #### A.6.1.1.1.3.5.4 - Spark Savings Diamond PAUs [Core]  <!-- UUID: ebb6cfac-e1a1-4df4-9455-48c5490f05f4 -->
 
@@ -13428,8 +13577,8 @@ The LayerZero To Arbitrum rate limit parameters are:
 
 The LayerZero To X Layer rate limit parameters are:
 
-- `maxAmount`: 5,000,000 USDT
-- `slope`: 25,000,000 USDT per day
+- `maxAmount`: 10,000,000 USDT
+- `slope`: 100,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.5 - USDT Swap Completion Rate Limit [Core]  <!-- UUID: c7d9846d-df95-4a30-8aae-f9a2cc2853ec -->
 
@@ -13590,6 +13739,83 @@ A revoker may call `removeActor(actor)` on an Administered Agent without a spell
 
 A Spark spell may zero an affected rate limit or call `removeIntegrations` on the Spark Savings USDT Diamond PAU Controller.
 
+##### A.6.1.1.1.3.5.4.3 - X Layer [Core]  <!-- UUID: 6dc68957-3fbd-479d-b15f-51faa4d9db99 -->
+
+The documents herein specify the Spark Savings Diamond PAUs on X Layer.
+
+###### A.6.1.1.1.3.5.4.3.1 - Spark Savings USDG Diamond PAU [Core]  <!-- UUID: a9f3d489-9dd3-4cf7-9ad7-f86c0606efca -->
+
+The documents herein specify the Spark Savings USDG Diamond PAU on X Layer.
+
+###### A.6.1.1.1.3.5.4.3.1.1 - Contract Addresses [Core]  <!-- UUID: 111e0514-25cb-4a73-bbbb-f3665d76cccd -->
+
+The documents herein define the addresses of the X Layer Spark Savings USDG Diamond PAU contracts.
+
+###### A.6.1.1.1.3.5.4.3.1.1.1 - Controller Contract [Core]  <!-- UUID: cad73ef2-a371-4b87-a7a6-044e2223419e -->
+
+`TBD`
+
+###### A.6.1.1.1.3.5.4.3.1.1.2 - ALM Proxy Contract [Core]  <!-- UUID: 7d1b7231-d29a-4f01-bcbe-334d393c3472 -->
+
+`TBD`
+
+###### A.6.1.1.1.3.5.4.3.1.1.3 - AccessControls Contract [Core]  <!-- UUID: eca4ec94-f07a-4291-877e-15e543a1a958 -->
+
+`TBD`
+
+###### A.6.1.1.1.3.5.4.3.1.1.4 - RateLimits Contract [Core]  <!-- UUID: ae4fe70d-9112-4c3b-9042-c9d24711bb38 -->
+
+`TBD`
+
+###### A.6.1.1.1.3.5.4.3.1.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
+
+`0x79b4055Eda153f739B5EA63C9B647c1a095059f5`
+
+###### A.6.1.1.1.3.5.4.3.1.1.6 - Spark Beacon Contract [Core]  <!-- UUID: 92751643-f020-472d-9bb5-4c86f3bd103a -->
+
+`0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0`
+
+###### A.6.1.1.1.3.5.4.3.1.2 - Roles and Permissions [Core]  <!-- UUID: 9102e2ff-f035-44d9-9207-4b9485c86431 -->
+
+The documents herein define the X Layer Spark Savings USDG Diamond PAU roles and permissions.
+
+###### A.6.1.1.1.3.5.4.3.1.2.1 - Diamond PAU Roles [Core]  <!-- UUID: c9c9e9f2-e51a-4c8c-93a5-a7f4dca30d9d -->
+
+The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The spUSDC PAU Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls` and `SETTER_ROLE` on spUSDG. The ALM Proxy holds `TAKER_ROLE` on spUSDG.
+
+###### A.6.1.1.1.3.5.4.3.1.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: 7a76a0bf-7378-4d9b-b203-2a101467cf69 -->
+
+The spUSDC PAU Administered Agent's roles are:
+
+- Admin: X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`).
+- Actors: Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`) and ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`).
+- Revoker: ALM Freezer Multisig (`0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431`).
+- Grantor: PAU Grantor Multisig (`0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514`).
+
+###### A.6.1.1.1.3.5.4.3.1.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: cd1704ad-17c0-47e2-871b-e991544d281f -->
+
+The Facets used by the Spark Savings USDG Diamond PAU on X Layer are specified in the documents herein. The Controller obtains these integrations from the X Layer Spark Beacon.
+
+###### A.6.1.1.1.3.5.4.3.1.3.1 - Spark Vault Facet [Core]  <!-- UUID: bf06b80b-2030-4fb6-af27-546842b4aa46 -->
+
+The Spark Savings USDG Diamond PAU uses the Spark Vault Facet (`SPARK_VAULT_FACET`) to take USDG from the Spark Savings USDG vault. Its address on X Layer is `0x3a35fF0B4D6375f8F3692562d378C1e5Ed482053`.
+
+###### A.6.1.1.1.3.5.4.3.1.3.2 - Transfer Asset Facet [Core]  <!-- UUID: a6657eb7-08c3-4121-b807-550a9934b725 -->
+
+The Spark Savings USDG Diamond PAU uses the Transfer Asset Facet (`TRANSFER_ASSET_FACET`) to transfer USDG from its ALM Proxy to the Spark Savings USDG vault. Its address on X Layer is `0xF0830c3B800a36ff3F3E9229e0443CD5b7779e0D`.
+
+###### A.6.1.1.1.3.5.4.3.1.4 - Operational Configuration [Core]  <!-- UUID: ea02e534-4343-434a-b60e-7230033bd2f0 -->
+
+The documents herein specify the custody and transfers of the X Layer Spark Savings USDG Diamond PAU.
+
+###### A.6.1.1.1.3.5.4.3.1.4.1 - USDG Custody and Transfers [Core]  <!-- UUID: 16b511d3-c905-40cf-900d-7c10b7eceea4 -->
+
+The Spark Savings USDG Diamond PAU holds X Layer USDG only. USDG moves only between the Spark Savings USDG vault and the Diamond PAU's ALM Proxy. Only the vault take and USDG transfer to the vault rate limit keys are configured.
+
+###### A.6.1.1.1.3.5.4.3.1.5 - Emergency Protocol [Core]  <!-- UUID: ee7a68b6-3d16-4def-9cf9-e33ea6377783 -->
+
+A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
+
 ### A.6.1.1.1.3.6 - Strategic Investments [Core]  <!-- UUID: a05cc5db-64e5-4279-84ed-e93d4aa67c38 -->
 
 The documents herein specify Spark's operational processes for undertaking and managing strategic investments, alongside details of existing strategic investments.
@@ -13635,6 +13861,54 @@ Spark's strategic investment will be undertaken with the following terms:
 ###### A.6.1.1.1.3.6.2.1.2 - Delegation of Authority [Core]  <!-- UUID: 483d37f0-0143-44cc-b470-63bbe7913f6d -->
 
 Spark Foundation, as legal owner of the interest in PRM LBS LTD, is empowered to exercise all rights and responsibilities related to the investment for the benefit of the Spark ecosystem, and according to generally accepted business practices as well as the Spark Foundation's own professional judgement.
+
+##### A.6.1.1.1.3.6.2.2 - SKY [Core]  <!-- UUID: 0150ec2a-8496-44a5-9200-ec73f40a168a -->
+
+SKY is the governance token of the Sky Protocol. Spark Assets Foundation holds SKY as a Strategic Investment, as permitted by [A.6.1.1.1.3.6.1.3 - Delegation of Authority](daf295c4-78eb-463c-a7db-3a012deec873).
+
+###### A.6.1.1.1.3.6.2.2.1 - Investment Terms [Core]  <!-- UUID: 7c799f85-da7e-43c2-a82c-7dacd0b95b79 -->
+
+Spark's strategic investment is undertaken on the following terms:
+
+- Buyer of record: Spark Assets Foundation
+- Seller: Galaxy Trading Asia Limited ("Galaxy"), under a forward transaction entered into on 29 November 2026
+- Investment amount: 5 million USDS from the Spark SubProxy
+- Purchase price: 5 million USD for the SKY acquired
+- Lockup and delivery: the SKY is locked up until delivered, in six equal deliveries, on 1 September 2027, 1 October 2027, 1 November 2027, 1 December 2027, 1 January 2028 and 1 February 2028 (each moved to the next New York business day where needed). Spark Assets Foundation pays the full purchase price up front, and the SKY is delivered on the settlement dates.
+- Holding before delivery: until each settlement date, Galaxy remains the legal and beneficial owner of the SKY not yet delivered, and is contractually obliged to hold at least that amount of SKY in wallets designated for the transaction, and not to sell, lend, pledge, borrow against or otherwise dispose of it other than by delivery to Spark Assets Foundation or by staking it in the LockstakeEngine.
+- Transfer restrictions: Spark Assets Foundation does not sell, transfer or otherwise dispose of its right to receive SKY under the forward, including at the direction of Spark governance. Moves between wallets and staking positions owned by Spark Assets Foundation are permitted.
+- No increase: Spark Assets Foundation does not request or accept any increase in the amount of SKY bought under the forward unless Spark governance approves it via the Root Edit Primitive.
+- Funding and settlement: a Spark Spell transfers the investment amount from the Spark SubProxy to the Spark Assets Foundation multisig specified in [A.6.1.1.1.3.6.2.2.2 - Custody](14608425-b88e-4938-b34c-8f0883205687). Spark Assets Foundation uses it only to pay for SKY on these terms, delivered to that multisig. If the forward terminates or is cancelled, or cannot be completed on these terms, Spark Assets Foundation returns to the Spark SubProxy any part of the investment amount that is not applied to the purchase or that is returned to it.
+
+###### A.6.1.1.1.3.6.2.2.2 - Custody [Core]  <!-- UUID: 14608425-b88e-4938-b34c-8f0883205687 -->
+
+Once delivered, the SKY, whether held in the Spark Assets Foundation multisig at 0x46dce51a3f4cbEa91F3A1BBD48Ca5079397d5847, which has a signing threshold of 4 of 5, or staked from that multisig, is legally and beneficially owned by Spark Assets Foundation. Before each settlement date under [A.6.1.1.1.3.6.2.2.1 - Investment Terms](7c799f85-da7e-43c2-a82c-7dacd0b95b79), the SKY not yet delivered is held by Galaxy, which remains its legal and beneficial owner subject to its contractual obligation to deliver the SKY to that multisig. The SKY is held separately from the assets of the Spark Liquidity Layer and the Spark SubProxy. Once the SKY is delivered, Galaxy retains no right to access or control the SKY or any staking position holding it. Rewards earned on the SKY are separate from the SKY itself and are dealt with under [A.6.1.1.1.3.6.2.2.3 - Staking And Rewards](e6b44969-ebba-4871-b3a1-acd4111a75b0), which directs USDS rewards to the Spark SubProxy.
+
+###### A.6.1.1.1.3.6.2.2.3 - Staking And Rewards [Core]  <!-- UUID: e6b44969-ebba-4871-b3a1-acd4111a75b0 -->
+
+Once delivered, the SKY is staked in the LockstakeEngine. Each staking position earns either USDS rewards or SKY rewards, depending on the reward farm it selects. Spark Assets Foundation claims the rewards earned. USDS rewards are transferred to the Spark SubProxy. SKY rewards are compounded into the staking position.
+
+Spark governance decides, via the Root Edit Primitive, whether the SKY is staked to earn USDS rewards, SKY rewards or both and, if both, the amount or proportion staked for each. Until Spark governance decides otherwise, all of the SKY is staked to earn USDS rewards.
+
+Before each settlement date, Galaxy stakes the SKY not yet delivered and earns the staking rewards on it. Galaxy, as calculation agent under the forward, determines the amount of those rewards, by reference to the amounts received by a holder of the same amount of SKY, and their form, and delivers them to Spark Assets Foundation on the settlement date. Spark Assets Foundation becomes the legal and beneficial owner of those rewards on delivery. Rewards delivered in USDS are transferred to the Spark SubProxy, and rewards delivered in SKY are held and staked as part of the SKY.
+
+###### A.6.1.1.1.3.6.2.2.4 - Vote Delegation [Core]  <!-- UUID: 4eb4828d-25e7-48a5-bfbc-328ac1908fb1 -->
+
+Spark governance decides, via the Root Edit Primitive, to which one or more delegates the voting power in connection with the SKY is delegated and, if to more than one, the amount or proportion delegated to each. Each staking position can delegate to only one delegate, so the SKY is held in as many staking positions as there are delegates. This section applies to the SKY once it is delivered to Spark Assets Foundation. Before delivery, while the SKY is held by Galaxy, Spark Assets Foundation does not control its voting power.
+
+Until Spark governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Aligned Delegates listed in [A.1.6.1.5 - List Of Recognized Aligned Delegates](79e4e209-2925-4074-95f5-28544117c680):
+
+- Cloaky
+- BLUE
+- Bonapublica
+
+###### A.6.1.1.1.3.6.2.2.5 - Disposal [Core]  <!-- UUID: f86cbcf2-f1bf-4786-8c20-8c0ed2825a7b -->
+
+Spark governance may direct the disposal of all or part of the SKY via the Root Edit Primitive, in accordance with [A.6.1.1.1.3.6.1.2 - Strategic Investment Approvals and Significant Decisions](66baa7af-73c7-493e-8fbb-66da8a2e8caf), subject to the transfer restrictions in [A.6.1.1.1.3.6.2.2.1 - Investment Terms](7c799f85-da7e-43c2-a82c-7dacd0b95b79).
+
+###### A.6.1.1.1.3.6.2.2.6 - Delegation Of Authority [Core]  <!-- UUID: f215780f-3012-4649-aa34-aea30c21d81a -->
+
+Spark Assets Foundation, as legal and beneficial owner, exercises its rights in respect of the SKY in accordance with this section and with decisions of Spark governance in connection with staking allocation, voting delegation and disposal.
 
 ### A.6.1.1.1.3.7 - Arkis Infrastructure [Core]  <!-- UUID: 9a2d76b9-95c7-4e11-b3b8-ed74f2188e4f -->
 
