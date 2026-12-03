@@ -7801,6 +7801,16 @@ The Sentinel roles are held at the following addresses:
 
 The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`.
 
+###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
+
+The Allocator role is held by the following entity at the corresponding address:
+
+| Entity | Address |
+| --- | --- |
+| Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
+
+Spark will also hold the Allocator role at `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` after Spark Governance approves this addition and the Curator executes it.
+
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 
 The vault timelocks for this Instance are defined in the subdocuments herein, following [A.2.2.10.1.1.1.3.3.1 - Vault Timelock Requirements](14aba6cb-eb34-4780-84c1-908666835569).
@@ -13626,6 +13636,54 @@ Spark's strategic investment will be undertaken with the following terms:
 ###### A.6.1.1.1.3.6.2.1.2 - Delegation of Authority [Core]  <!-- UUID: 483d37f0-0143-44cc-b470-63bbe7913f6d -->
 
 Spark Foundation, as legal owner of the interest in PRM LBS LTD, is empowered to exercise all rights and responsibilities related to the investment for the benefit of the Spark ecosystem, and according to generally accepted business practices as well as the Spark Foundation's own professional judgement.
+
+##### A.6.1.1.1.3.6.2.2 - SKY [Core]  <!-- UUID: 0150ec2a-8496-44a5-9200-ec73f40a168a -->
+
+SKY is the governance token of the Sky Protocol. Spark Assets Foundation holds SKY as a Strategic Investment, as permitted by [A.6.1.1.1.3.6.1.3 - Delegation of Authority](daf295c4-78eb-463c-a7db-3a012deec873).
+
+###### A.6.1.1.1.3.6.2.2.1 - Investment Terms [Core]  <!-- UUID: 7c799f85-da7e-43c2-a82c-7dacd0b95b79 -->
+
+Spark's strategic investment is undertaken on the following terms:
+
+- Buyer of record: Spark Assets Foundation
+- Seller: Galaxy Trading Asia Limited ("Galaxy"), under a forward transaction entered into on 29 November 2026
+- Investment amount: 5 million USDS from the Spark SubProxy
+- Purchase price: 5 million USD for the SKY acquired
+- Lockup and delivery: the SKY is locked up until delivered, in six equal deliveries, on 1 September 2027, 1 October 2027, 1 November 2027, 1 December 2027, 1 January 2028 and 1 February 2028 (each moved to the next New York business day where needed). Spark Assets Foundation pays the full purchase price up front, and the SKY is delivered on the settlement dates.
+- Holding before delivery: until each settlement date, Galaxy remains the legal and beneficial owner of the SKY not yet delivered, and is contractually obliged to hold at least that amount of SKY in wallets designated for the transaction, and not to sell, lend, pledge, borrow against or otherwise dispose of it other than by delivery to Spark Assets Foundation or by staking it in the LockstakeEngine.
+- Transfer restrictions: Spark Assets Foundation does not sell, transfer or otherwise dispose of its right to receive SKY under the forward, including at the direction of Spark governance. Moves between wallets and staking positions owned by Spark Assets Foundation are permitted.
+- No increase: Spark Assets Foundation does not request or accept any increase in the amount of SKY bought under the forward unless Spark governance approves it via the Root Edit Primitive.
+- Funding and settlement: a Spark Spell transfers the investment amount from the Spark SubProxy to the Spark Assets Foundation multisig specified in [A.6.1.1.1.3.6.2.2.2 - Custody](14608425-b88e-4938-b34c-8f0883205687). Spark Assets Foundation uses it only to pay for SKY on these terms, delivered to that multisig. If the forward terminates or is cancelled, or cannot be completed on these terms, Spark Assets Foundation returns to the Spark SubProxy any part of the investment amount that is not applied to the purchase or that is returned to it.
+
+###### A.6.1.1.1.3.6.2.2.2 - Custody [Core]  <!-- UUID: 14608425-b88e-4938-b34c-8f0883205687 -->
+
+Once delivered, the SKY, whether held in the Spark Assets Foundation multisig at 0x46dce51a3f4cbEa91F3A1BBD48Ca5079397d5847, which has a signing threshold of 4 of 5, or staked from that multisig, is legally and beneficially owned by Spark Assets Foundation. Before each settlement date under [A.6.1.1.1.3.6.2.2.1 - Investment Terms](7c799f85-da7e-43c2-a82c-7dacd0b95b79), the SKY not yet delivered is held by Galaxy, which remains its legal and beneficial owner subject to its contractual obligation to deliver the SKY to that multisig. The SKY is held separately from the assets of the Spark Liquidity Layer and the Spark SubProxy. Once the SKY is delivered, Galaxy retains no right to access or control the SKY or any staking position holding it. Rewards earned on the SKY are separate from the SKY itself and are dealt with under [A.6.1.1.1.3.6.2.2.3 - Staking And Rewards](e6b44969-ebba-4871-b3a1-acd4111a75b0), which directs USDS rewards to the Spark SubProxy.
+
+###### A.6.1.1.1.3.6.2.2.3 - Staking And Rewards [Core]  <!-- UUID: e6b44969-ebba-4871-b3a1-acd4111a75b0 -->
+
+Once delivered, the SKY is staked in the LockstakeEngine. Each staking position earns either USDS rewards or SKY rewards, depending on the reward farm it selects. Spark Assets Foundation claims the rewards earned. USDS rewards are transferred to the Spark SubProxy. SKY rewards are compounded into the staking position.
+
+Spark governance decides, via the Root Edit Primitive, whether the SKY is staked to earn USDS rewards, SKY rewards or both and, if both, the amount or proportion staked for each. Until Spark governance decides otherwise, all of the SKY is staked to earn USDS rewards.
+
+Before each settlement date, Galaxy stakes the SKY not yet delivered and earns the staking rewards on it. Galaxy, as calculation agent under the forward, determines the amount of those rewards, by reference to the amounts received by a holder of the same amount of SKY, and their form, and delivers them to Spark Assets Foundation on the settlement date. Spark Assets Foundation becomes the legal and beneficial owner of those rewards on delivery. Rewards delivered in USDS are transferred to the Spark SubProxy, and rewards delivered in SKY are held and staked as part of the SKY.
+
+###### A.6.1.1.1.3.6.2.2.4 - Vote Delegation [Core]  <!-- UUID: 4eb4828d-25e7-48a5-bfbc-328ac1908fb1 -->
+
+Spark governance decides, via the Root Edit Primitive, to which one or more delegates the voting power in connection with the SKY is delegated and, if to more than one, the amount or proportion delegated to each. Each staking position can delegate to only one delegate, so the SKY is held in as many staking positions as there are delegates. This section applies to the SKY once it is delivered to Spark Assets Foundation. Before delivery, while the SKY is held by Galaxy, Spark Assets Foundation does not control its voting power.
+
+Until Spark governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Aligned Delegates listed in [A.1.6.1.5 - List Of Recognized Aligned Delegates](79e4e209-2925-4074-95f5-28544117c680):
+
+- Cloaky
+- BLUE
+- Bonapublica
+
+###### A.6.1.1.1.3.6.2.2.5 - Disposal [Core]  <!-- UUID: f86cbcf2-f1bf-4786-8c20-8c0ed2825a7b -->
+
+Spark governance may direct the disposal of all or part of the SKY via the Root Edit Primitive, in accordance with [A.6.1.1.1.3.6.1.2 - Strategic Investment Approvals and Significant Decisions](66baa7af-73c7-493e-8fbb-66da8a2e8caf), subject to the transfer restrictions in [A.6.1.1.1.3.6.2.2.1 - Investment Terms](7c799f85-da7e-43c2-a82c-7dacd0b95b79).
+
+###### A.6.1.1.1.3.6.2.2.6 - Delegation Of Authority [Core]  <!-- UUID: f215780f-3012-4649-aa34-aea30c21d81a -->
+
+Spark Assets Foundation, as legal and beneficial owner, exercises its rights in respect of the SKY in accordance with this section and with decisions of Spark governance in connection with staking allocation, voting delegation and disposal.
 
 ### A.6.1.1.1.3.7 - Arkis Infrastructure [Core]  <!-- UUID: 9a2d76b9-95c7-4e11-b3b8-ed74f2188e4f -->
 

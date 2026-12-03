@@ -89,7 +89,7 @@ In the layers below the Immutable Documents are the Adaptive Documents, which ar
 
 #### A.1.2.1.1 - Document Identifiers [Core]  <!-- UUID: af7c725e-06c9-4c48-ac8a-c979eb004456 -->
 
-All Atlas Documents are distinguishable through their unique Document Identifier. The Document Identifier is the technical name of the Atlas Document, and it determines its position in the Document Tree of the Atlas. All Document Identifiers begin with a capital A, and the numbers and letters of the Document Identifiers are separated with dots, with each dot signifying that the Atlas Document is one layer deeper in the tree structure. The Document Identifiers help determine the position of each Atlas Document, and makes it easier to estimate the relationship between two different Atlas Documents.
+All Atlas Documents are distinguishable through their unique Document Identifier. The Document Identifier is the technical name of the Atlas Document, and it determines its position in the Document Tree of the Atlas. All Document Identifiers begin with a capital A, and the numbers and letters of the Document Identifiers are separated with dots, with each dot signifying that the Atlas Document is one layer deeper in the tree structure. The Document Identifiers help determine the position of each Atlas Document, and make it easier to estimate the relationship between two different Atlas Documents.
 
 ##### A.1.2.1.1.1 - Early Atlas Iteration Bootstrapping [Core]  <!-- UUID: 7aeb8c0d-d5b3-4f3c-954a-a0f734995425 -->
 
@@ -131,7 +131,7 @@ The Type property of Atlas Documents specifies the function, characteristic and 
 
 ##### A.1.2.1.2.5 - Components Property [Core]  <!-- UUID: 6ae438cd-3678-46a2-b323-1f44204b5759 -->
 
-The Components property of Atlas Documents contains an object that specifies the data components of the Atlas Document as nested properties. The Components of an Atlas Document is determined by its Type. Some Document Types have no Components, in which the object is just empty.
+The Components property of Atlas Documents contains an object that specifies the data components of the Atlas Document as nested properties. The Components of an Atlas Document are determined by its Type. Some Document Types have no Components, in which the object is just empty.
 
 An Atlas Document with Components must always have all of its components properly filled according to the requirements defined by its Type Specification. Some documents have custom logic for how their Components behave, and this custom logic is specified through a special reserved component property called 'Custom'. Atlas Documents of Types with specified custom logic components can have variable number of components, and different characteristics of each component, for each instance of the Type. Custom components are always appended to the end of the list of components.
 
@@ -189,7 +189,7 @@ The subdocuments herein are Type Specification Documents defining the standardiz
 
 "Type Components": If the Type has Components, they must be specified in this Component as a nested object.
 
-"Type Category": This Component must specify whether the Type is an Immutable Document, a Primary Document, a Supporting Document, or a Translation Document.
+"Type Category": This Component must specify whether the Type is an Immutable Document, a Primary Document, a Supporting Document, or an Accessory Document.
 
 "Document Identifier Rules": This Component must specify as human-readable text rules related to the Document Identifier for Atlas Documents of this Type, and their locations in the Document Trees.
 
@@ -6679,6 +6679,12 @@ The address of the Test NFAT Facility Contract on Ethereum Mainnet is `0x02Cb962
 - `name`: Pilot Test Allocation
 - `symbol`: $PTA
 
+###### A.1.14.6.3.1.3.1.1.1.2.1.3 - Freezer [Core]  <!-- UUID: 8203915d-2df1-4837-80ac-2ef88eddbb34 -->
+
+The Test NFAT Facility Freezer Multisig, as specified in [A.1.14.6.3.1.3.1.1.1.2.2.6 - Test NFAT Facility Freezer Multisig](49bdf660-7489-499f-aad1-31a1355d78c9), will be added as the freezer on the Test NFAT Facility Contract in the December 3, 2026 Executive Vote.
+
+The freezer can call `stop()` to halt the Test NFAT Facility Contract. Only a ward of the Test NFAT Facility Contract can call `start()` to resume it.
+
 ###### A.1.14.6.3.1.3.1.1.1.2.2 - NFAT Facility Diamond PAU [Core]  <!-- UUID: b2326892-7cd6-4752-ac35-d47e80c26992 -->
 
 The documents herein define the Diamond PAU that operates the Test NFAT Facility, as required by [A.2.2.10.1.1.1.4.1 - Facility Requirements](cb0160b9-d804-4a3d-a6e0-233dab98c2c5).
@@ -6757,7 +6763,7 @@ Operational GovOps Soter Labs can change the signers of the Test NFAT Facility R
 
 ###### A.1.14.6.3.1.3.1.1.1.2.2.6 - Test NFAT Facility Freezer Multisig [Core]  <!-- UUID: 49bdf660-7489-499f-aad1-31a1355d78c9 -->
 
-The Test NFAT Facility Freezer Multisig is registered as a Revoker on the AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e).
+The Test NFAT Facility Freezer Multisig is registered as a Revoker on the AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e). It will also be the freezer on the Test NFAT Facility Contract, as specified in [A.1.14.6.3.1.3.1.1.1.2.1.3 - Freezer](8203915d-2df1-4837-80ac-2ef88eddbb34).
 
 ###### A.1.14.6.3.1.3.1.1.1.2.2.6.1 - Address [Core]  <!-- UUID: 78cc09de-ce5b-4e4b-aac4-40339f777245 -->
 
@@ -6773,7 +6779,7 @@ The signers of the Test NFAT Facility Freezer Multisig are three (3) addresses c
 
 ###### A.1.14.6.3.1.3.1.1.1.2.2.6.4 - Usage Standards [Core]  <!-- UUID: 2a8bd875-400b-4751-8d89-76477b1be1b1 -->
 
-The signers of the Test NFAT Facility Freezer Multisig should exercise their authority to remove a compromised or malicious Actor from the AdministeredAgent in the event of an emergency. Each action executed by the Test NFAT Facility Freezer Multisig must be reported to the Sky community within a reasonable time frame.
+The signers of the Test NFAT Facility Freezer Multisig should exercise their authority to remove a compromised or malicious Actor from the AdministeredAgent in the event of an emergency. They should also call `stop()` on the Test NFAT Facility Contract when the Test NFAT Facility is compromised or at risk. Each action executed by the Test NFAT Facility Freezer Multisig must be reported to the Sky community within a reasonable time frame.
 
 ###### A.1.14.6.3.1.3.1.1.1.2.2.6.5 - Modification [Core]  <!-- UUID: d62117e6-c4dd-4786-974b-ba9162ffef53 -->
 
