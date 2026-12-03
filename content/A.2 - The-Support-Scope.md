@@ -1116,6 +1116,9 @@ The following Prime Agents are allocated reserved ranges of Reward Codes for use
 - Grove: `2000`–`2999`
 - Osero: `3000`–`3999`
 - Keel: `4000`–`4999`
+- Pattern: `5000`–`5999`
+- Obex: `6000`–`6999`
+- Launch Agent 7: `7000`–`7999`
 
 ###### A.2.2.9.1.2.1.2 - Distribution Reward Rate [Core]  <!-- UUID: 57384c49-e499-4c69-b22c-8e1f1dd34759 -->
 
@@ -3270,7 +3273,7 @@ A `Rate Limit ID` is a bytes32 key that uniquely identifies a rate limit. Rate L
 
 ###### A.2.2.10.1.1.1.2.1.7 - Maximum Exposure Tolerance [Core]  <!-- UUID: a1b58d9d-7529-463e-af49-cbe9d07b7435 -->
 
-Where the Atlas specifies a maximum exposure, actual exposure may exceed that maximum by up to 5%, provided the excess is solely attributable to accrued interest and not to new principal. A Prime Agent is responsible for claiming and returning accrued interest as necessary to keep exposure within the specified maximum.
+Where the Atlas specifies a maximum exposure, actual exposure may exceed that maximum by up to 5%, provided the excess is solely attributable to accrued interest and not to new principal. An Agent is responsible for claiming and returning accrued interest as necessary to keep exposure within the specified maximum.
 
 ###### A.2.2.10.1.1.1.2.2 - Liquidity Layer Role Definitions [Core]  <!-- UUID: 2ae4b91a-6900-41e8-9718-32805b956550 -->
 
@@ -3278,7 +3281,7 @@ The documents herein define the access-control roles of the Diamond Parallelized
 
 ###### A.2.2.10.1.1.1.2.2.1 - Default Admin Role [Core]  <!-- UUID: b76195f2-7494-43a4-919e-fa823303ad06 -->
 
-The Default Admin Role (`DEFAULT_ADMIN_ROLE`) is the administrative role of an Instance's `AccessControls` contract, authorized to grant and revoke all other roles. It is held by Sky Governance through the Prime Agent's SubProxy on Ethereum Mainnet and through the Prime Agent's Executor on other networks. Where a Diamond PAU has the Configurator enabled, the Configurator is also granted this role on that Instance's `AccessControls` contract and `RateLimits` contract, as specified in [A.2.2.10.1.1.1.2.4.1.2 - Enabled Diamond PAUs](9593a6c6-521b-4680-8119-cb1f08b9a3e3) for Ethereum Mainnet, [A.2.2.10.1.1.1.2.4.2.2 - Enabled Diamond PAUs](9feaea6e-405b-41ef-afc7-b10f2fc3bf1c) for Arbitrum, and [A.2.2.10.1.1.1.2.4.3.2 - Enabled Diamond PAUs](91731ccf-8a71-4c3f-a5d5-107dbf690478) for Base. This per-Instance role is distinct from the Beacon's own `DEFAULT_ADMIN_ROLE`, which is held by the Pause Proxy on Ethereum Mainnet and by the Governance Relay on Arbitrum and Base.
+The Default Admin Role (`DEFAULT_ADMIN_ROLE`) is the administrative role of an Instance's `AccessControls` contract, authorized to grant and revoke all other roles. It is held by Sky Governance through the Agent's SubProxy on Ethereum Mainnet and through the Agent's Executor on other networks. Where a Diamond PAU has the Configurator enabled, the Configurator is also granted this role on that Instance's `AccessControls` contract and `RateLimits` contract, as specified in [A.2.2.10.1.1.1.2.4.1.2 - Enabled Diamond PAUs](9593a6c6-521b-4680-8119-cb1f08b9a3e3) for Ethereum Mainnet, [A.2.2.10.1.1.1.2.4.2.2 - Enabled Diamond PAUs](9feaea6e-405b-41ef-afc7-b10f2fc3bf1c) for Arbitrum, and [A.2.2.10.1.1.1.2.4.3.2 - Enabled Diamond PAUs](91731ccf-8a71-4c3f-a5d5-107dbf690478) for Base. This per-Instance role is distinct from the Beacon's own `DEFAULT_ADMIN_ROLE`, which is held by the Pause Proxy on Ethereum Mainnet and by the Governance Relay on Arbitrum and Base.
 
 ###### A.2.2.10.1.1.1.2.2.2 - Controller Role [Core]  <!-- UUID: 4f77eb6c-4b2f-4fa0-a7c0-d58e9b76ce8e -->
 
@@ -3290,11 +3293,11 @@ The Allocator Role (`ALLOCATOR_ROLE`) is authorized to initiate allocation opera
 
 ###### A.2.2.10.1.1.1.2.2.4 - Actor [Core]  <!-- UUID: 636a39e4-5908-4fee-bae8-e0b11e0d9c55 -->
 
-An Actor is an address registered on the AdministeredAgent that is authorized to submit allocation operations to the Controller through the Allocator Role, as specified in [A.2.2.10.1.1.1.2.2.3 - Allocator Role](e7a97395-ddd5-4ae8-874f-1bb3f247446a). The Relayer Multisigs of a Prime Agent and of the Core Operator are registered as Actors.
+An Actor is an address registered on the AdministeredAgent that is authorized to submit allocation operations to the Controller through the Allocator Role, as specified in [A.2.2.10.1.1.1.2.2.3 - Allocator Role](e7a97395-ddd5-4ae8-874f-1bb3f247446a). The Relayer Multisigs of an Agent and of the Core Operator are registered as Actors.
 
 ###### A.2.2.10.1.1.1.2.2.5 - Revoker [Core]  <!-- UUID: cc7cb4b7-981e-44f5-a0d5-62e5b47d112e -->
 
-A Revoker is an address registered on the AdministeredAgent that is authorized to remove an Actor as a rapid-response measure, without affecting the Allocator Role held by the AdministeredAgent. The Freezer Multisig of a Prime Agent is registered as a Revoker, providing the emergency capability to remove a compromised or malicious Actor outside the standard governance process.
+A Revoker is an address registered on the AdministeredAgent that is authorized to remove an Actor as a rapid-response measure, without affecting the Allocator Role held by the AdministeredAgent. The Freezer Multisig of an Agent is registered as a Revoker, providing the emergency capability to remove a compromised or malicious Actor outside the standard governance process.
 
 ###### A.2.2.10.1.1.1.2.2.6 - Grantor [Core]  <!-- UUID: 82a04ab9-158e-4c6e-9f2a-04ef68c3a2f0 -->
 
@@ -3302,11 +3305,11 @@ A Grantor is an address registered on the AdministeredAgent that is authorized t
 
 ###### A.2.2.10.1.1.1.2.2.7 - Administered Agent Admin [Core]  <!-- UUID: d823b872-fe99-4856-9096-55335357d55e -->
 
-The Administered Agent Admin is an address registered on the AdministeredAgent with authority over its role configuration, able to add and remove the AdministeredAgent's Admins, Grantors, Actors, and Revokers. This role is distinct from the Default Admin Role, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06), which administers the Diamond PAU `AccessControls` contract; both are held by Sky Governance through the Prime Agent's SubProxy.
+The Administered Agent Admin is an address registered on the AdministeredAgent with authority over its role configuration, able to add and remove the AdministeredAgent's Admins, Grantors, Actors, and Revokers. This role is distinct from the Default Admin Role, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06), which administers the Diamond PAU `AccessControls` contract; both are held by Sky Governance through the Agent's SubProxy.
 
 ###### A.2.2.10.1.1.1.2.3 - Liquidity Layer Shared Contracts [Core]  <!-- UUID: a2677d19-1f2c-4361-bedc-34cb2e7eaab5 -->
 
-The documents herein define the shared contracts of the Diamond PAU implementation of the Allocation System. These contracts are shared across Prime Agent Instances rather than redeployed per Agent, and are controlled by Sky Governance. The documents herein are organized by chain.
+The documents herein define the shared contracts of the Diamond PAU implementation of the Allocation System. These contracts are shared across the Instances of all Agents rather than redeployed per Agent, and are controlled by Sky Governance. The documents herein are organized by chain.
 
 ###### A.2.2.10.1.1.1.2.3.1 - Ethereum Mainnet [Core]  <!-- UUID: c402a3e8-ca8b-4cc8-832c-407bf18d85a9 -->
 
@@ -3579,7 +3582,7 @@ Further details will be specified in a future iteration of the Atlas.
 
 ###### A.2.2.10.1.1.1.2.3.1.2.28 - Swap Asset Facet [Core]  <!-- UUID: 768c5e08-f749-41ac-b96a-a67bb87cd90d -->
 
-The Swap Asset Facet (`SwapAssetFacet`) swaps one asset for another between the ALM Proxies of two Diamond PAUs, at a one for one rate adjusted for token decimals, with a Rate Limit on each side of the swap. Its address on Ethereum Mainnet is `0xdEF461199cAd81c65AbA3Ab406743fC40c68C5B6`. The Swap Asset Facet will be approved on the Beacon in a future Executive Vote.
+The Swap Asset Facet (`SwapAssetFacet`) swaps one asset for another between the ALM Proxies of two Diamond PAUs, at a one for one rate adjusted for token decimals, with a Rate Limit on each side of the swap. Its address on Ethereum Mainnet is `0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79`. The Swap Asset Facet will be approved on the Beacon in a future Executive Vote.
 
 ###### A.2.2.10.1.1.1.2.3.1.2.28.1 - Highest Production Rate Limit For Swap Asset Facet [Core]  <!-- UUID: 5555f221-a8c2-426e-89bc-454f5fcd0765 -->
 
@@ -3587,11 +3590,11 @@ Further details will be specified in a future iteration of the Atlas.
 
 ###### A.2.2.10.1.1.1.2.3.1.3 - PAU Factory [Core]  <!-- UUID: cc980032-b7e4-41c5-ac4d-2f99f89f51dc -->
 
-The PAU Factory (`PAUFactory`) is the contract that deploys new Diamond PAU Instances. Its address on Ethereum Mainnet is `0x2ABf3A4d45Ad58c6e44897e117b4A173DfD76317`.
+The PAU Factory (`PAUFactory`) is the contract that deploys new Diamond PAU Instances. Its address on Ethereum Mainnet is `0x6DDe998F76DdbBb71AC0FB6232a31f857729081C`.
 
 ###### A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory [Core]  <!-- UUID: 833a0750-ff91-4fdc-95a8-af77df301dbc -->
 
-The Administered Agent Factory (`AdministeredAgentFactory`) is the contract that deploys the `AdministeredAgent` contracts that hold the Allocator Role on the Controller of a Diamond PAU Instance, with the Prime Agent's Relayer system registered as their Actors. Its address on Ethereum Mainnet is `0x73EE3d0398BaF9ef5731Eb35ea7BFa7B741067b4`.
+The Administered Agent Factory (`AdministeredAgentFactory`) is the contract that deploys the `AdministeredAgent` contracts that hold the Allocator Role on the Controller of a Diamond PAU Instance, with the Agent's Relayer system registered as their Actors. Its address on Ethereum Mainnet is `0x0A709F4cD17cB7786b4F715BdAD2d6360eA31Cea`.
 
 ###### A.2.2.10.1.1.1.2.3.1.5 - Configurator [Core]  <!-- UUID: 5e1f82c7-bcd6-46f8-aec0-3e767e55a93c -->
 
@@ -3608,6 +3611,16 @@ The Timelock (`PAS_TIMELOCK`) is the contract that delays certain changes to Bea
 ###### A.2.2.10.1.1.1.2.3.1.8 - PASMom [Core]  <!-- UUID: 781172a1-e2b2-4c7b-852a-3f8e89fec8ca -->
 
 The PASMom (`PAS_MOM`) is the contract that lets Sky Governance bypass the GSM Pause Delay to halt Configurator operations or pause the Timelock in an emergency, as specified in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71) and [A.2.2.10.1.1.1.2.4.1.3.6 - PASMom](88e11076-5fe1-42a5-b2ba-bdb1bc929ec8). Its address on Ethereum Mainnet is `0xD44B8d01D5207aA792C666d0A712A1A161CD6171`.
+
+###### A.2.2.10.1.1.1.2.3.1.9 - Earlier Factory Deployments [Core]  <!-- UUID: 486b6175-b99b-4de2-b629-9b0787ab16c3 -->
+
+Earlier deployments of the PAU Factory, the Administered Agent Factory and the PAU Assembler on Ethereum Mainnet are at the following addresses:
+
+- PAU Factory: `0x69A5d548830AC2A4Ba90A44a2C75BDA71f97fc66` and `0x2ABf3A4d45Ad58c6e44897e117b4A173DfD76317`
+- Administered Agent Factory: `0x2968c3b5478cF93B70aB1e24255d4EDBBd27a089` and `0x73EE3d0398BaF9ef5731Eb35ea7BFa7B741067b4`
+- PAU Assembler (`DefaultPAUAssembler`): `0xc812aAD3FaE2D3511C664374B601a9BeBFeCCa2E`
+
+These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.3.2 - Arbitrum [Core]  <!-- UUID: 87d0c824-01f9-4a1a-8163-148b91476147 -->
 
@@ -3627,11 +3640,11 @@ The CCTP Facet's mechanism is as specified in [A.2.2.10.1.1.1.2.3.1.2.3 - CCTP F
 
 ###### A.2.2.10.1.1.1.2.3.2.3 - PAU Factory [Core]  <!-- UUID: b4e986f3-b3a7-4483-ac7a-17ea8f792220 -->
 
-The PAU Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.3 - PAU Factory](cc980032-b7e4-41c5-ac4d-2f99f89f51dc). Its address on Arbitrum is `0x3968a022D955Bbb7927cc011A48601B65a33F346`.
+The PAU Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.3 - PAU Factory](cc980032-b7e4-41c5-ac4d-2f99f89f51dc). Its address on Arbitrum is `0x4FF22A2CcBa1F0f3b982b839AA777f67c6c919f6`.
 
 ###### A.2.2.10.1.1.1.2.3.2.4 - Administered Agent Factory [Core]  <!-- UUID: 8db42e70-ed35-4628-94ec-614482582b2d -->
 
-The Administered Agent Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory](833a0750-ff91-4fdc-95a8-af77df301dbc). Its address on Arbitrum is `0xCBA0C0a2a0B6Bb11233ec4EA85C5bFfea33e724d`.
+The Administered Agent Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory](833a0750-ff91-4fdc-95a8-af77df301dbc). Its address on Arbitrum is `0xB6425948aD24da14eDEA099c9941Ce79467a0893`.
 
 ###### A.2.2.10.1.1.1.2.3.2.5 - Configurator [Core]  <!-- UUID: 34423259-8fc5-4761-af8b-734332d2ada5 -->
 
@@ -3644,6 +3657,15 @@ The BeamState's role is as specified in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e3
 ###### A.2.2.10.1.1.1.2.3.2.7 - Timelock [Core]  <!-- UUID: c0642bfe-493c-489d-9f9f-9171dbb99d99 -->
 
 The Timelock's role is as specified in [A.2.2.10.1.1.1.2.3.1.7 - Timelock](f6791cf7-f3aa-49da-9691-73e480bf3328); its roles and their holders on Arbitrum are as specified in [A.2.2.10.1.1.1.2.4.2.3.2 - Timelock](4d5c2636-e5f6-4ac6-a5e6-9212aed5d825) instead. Its address on Arbitrum is `0x66d3653e66F7edb973549CFA3b46F22298B8f983`.
+
+###### A.2.2.10.1.1.1.2.3.2.8 - Earlier Factory Deployments [Core]  <!-- UUID: 9a31094c-0895-4b86-a3f1-d9a9fb8957cf -->
+
+Earlier deployments of the PAU Factory and the Administered Agent Factory on Arbitrum are at the following addresses:
+
+- PAU Factory: `0x3968a022D955Bbb7927cc011A48601B65a33F346`
+- Administered Agent Factory: `0xCBA0C0a2a0B6Bb11233ec4EA85C5bFfea33e724d`
+
+These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.3.3 - Base [Core]  <!-- UUID: d3fc5cd9-6aca-439a-847a-a440ee6bb2ba -->
 
@@ -3667,11 +3689,11 @@ The ERC-4626 Facet's mechanism is as specified in [A.2.2.10.1.1.1.2.3.1.2.7 - ER
 
 ###### A.2.2.10.1.1.1.2.3.3.3 - PAU Factory [Core]  <!-- UUID: 5eaf6c6c-52c0-416d-94e7-b467fe533f73 -->
 
-The PAU Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.3 - PAU Factory](cc980032-b7e4-41c5-ac4d-2f99f89f51dc). Its address on Base is `0x011A115b5498B85b3d12245A3a7296F77325B5C3`.
+The PAU Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.3 - PAU Factory](cc980032-b7e4-41c5-ac4d-2f99f89f51dc). Its address on Base is `0x7706C5621D04aD50FEab40349E6e75A6bf49F356`.
 
 ###### A.2.2.10.1.1.1.2.3.3.4 - Administered Agent Factory [Core]  <!-- UUID: 102b7264-c4ae-4f36-ad22-bbfc11707e92 -->
 
-The Administered Agent Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory](833a0750-ff91-4fdc-95a8-af77df301dbc). Its address on Base is `0xD711DbfD937a45e2C89CA0D4781cfa5BAb32e752`.
+The Administered Agent Factory's role is as specified in [A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory](833a0750-ff91-4fdc-95a8-af77df301dbc). Its address on Base is `0x1Ca3c439cc0a1b949E0756240dEE80CebCd35571`.
 
 ###### A.2.2.10.1.1.1.2.3.3.5 - Configurator [Core]  <!-- UUID: e5cf7362-7ea2-4a33-8373-565d56c7da67 -->
 
@@ -3684,6 +3706,15 @@ The BeamState's role is as specified in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e3
 ###### A.2.2.10.1.1.1.2.3.3.7 - Timelock [Core]  <!-- UUID: 72b0384e-0151-44f8-bd0f-c5d90d0fb037 -->
 
 The Timelock's role is as specified in [A.2.2.10.1.1.1.2.3.1.7 - Timelock](f6791cf7-f3aa-49da-9691-73e480bf3328); its roles and their holders on Base are as specified in [A.2.2.10.1.1.1.2.4.3.3.2 - Timelock](f890a7c2-17c0-4db4-9f73-f7c078a1061f) instead. Its address on Base is `0x2ACADc011b4fc13072F92231D1216c16deac5188`.
+
+###### A.2.2.10.1.1.1.2.3.3.8 - Earlier Factory Deployments [Core]  <!-- UUID: 69c37373-15ba-452e-b753-2b0f96761daa -->
+
+Earlier deployments of the PAU Factory and the Administered Agent Factory on Base are at the following addresses:
+
+- PAU Factory: `0x011A115b5498B85b3d12245A3a7296F77325B5C3`
+- Administered Agent Factory: `0xD711DbfD937a45e2C89CA0D4781cfa5BAb32e752`
+
+These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.4 - PAS [Core]  <!-- UUID: 989171ed-5424-42ee-83f4-199e1149699c -->
 
@@ -3751,31 +3782,31 @@ The Diamond PAUs with the Configurator enabled are defined in the subdocuments h
 
 ###### A.2.2.10.1.1.1.2.4.1.2.1 - Grove Diamond PAU [Core]  <!-- UUID: e9b6e62c-a902-431d-8691-abf052919813 -->
 
-The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Grove Diamond PAU `AccessControls` and `RateLimits` contracts. The Grove Diamond PAU `RateLimits` contract is paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.1 - Operator For The Grove Diamond PAU](da8d9885-3b28-478c-bbaa-ec88bdde91a9). The bounds within which cBEAMs may adjust rate limits on the Grove Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Grove Diamond PAU `AccessControls` and `RateLimits` contracts. The Grove Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.1 - Operator For The Grove Diamond PAU](da8d9885-3b28-478c-bbaa-ec88bdde91a9). The bounds within which cBEAMs may adjust rate limits on the Grove Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
 
 ###### A.2.2.10.1.1.1.2.4.1.2.2 - Osero Diamond PAU [Core]  <!-- UUID: 9606346b-a7d3-4acf-93e3-c5f188504b83 -->
 
-The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Osero Diamond PAU `AccessControls` and `RateLimits` contracts. The Osero Diamond PAU `RateLimits` contract is paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.2 - Operator For The Osero Diamond PAU](e896c546-06e1-4bf7-83a1-d91fc5cfa71a). The bounds within which cBEAMs may adjust rate limits on the Osero Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Osero Diamond PAU `AccessControls` and `RateLimits` contracts. The Osero Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.2 - Operator For The Osero Diamond PAU](e896c546-06e1-4bf7-83a1-d91fc5cfa71a). The bounds within which cBEAMs may adjust rate limits on the Osero Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
 
 ###### A.2.2.10.1.1.1.2.4.1.2.3 - Test NFAT Facility Diamond PAU [Core]  <!-- UUID: f61cfbba-2d0a-4c61-ae25-0bfc8ccd38da -->
 
-The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Test NFAT Facility Diamond PAU `AccessControls` and `RateLimits` contracts. The Test NFAT Facility Diamond PAU `RateLimits` contract is paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU](86f5b102-1029-4980-91f2-dbfc5bf8d2ae). The bounds within which cBEAMs may adjust rate limits on the Test NFAT Facility Diamond PAU `RateLimits` are:
+The Configurator will be granted `DEFAULT_ADMIN_ROLE` on the Test NFAT Facility Diamond PAU `AccessControls` and `RateLimits` contracts in the December 3, 2026 Executive Vote. The Test NFAT Facility Diamond PAU `RateLimits` contract and Controller will be paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU](86f5b102-1029-4980-91f2-dbfc5bf8d2ae) in the December 3, 2026 Executive Vote. The bounds within which cBEAMs may adjust rate limits on the Test NFAT Facility Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
 
 ###### A.2.2.10.1.1.1.2.4.1.2.4 - Spark Diamond PAU [Core]  <!-- UUID: d4f794f0-667c-4d44-ae21-9e28854877ad -->
 
-The Configurator will be granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts in a future Executive Vote. The Spark Diamond PAU `RateLimits` contract will be paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU](1e9b4e92-8097-4383-ae54-a7f22f4a114b). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
+The Configurator will be granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts in the December 3, 2026 Executive Vote. The Spark Diamond PAU `RateLimits` contract and Controller will be paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU](1e9b4e92-8097-4383-ae54-a7f22f4a114b) in the December 3, 2026 Executive Vote. The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
 
-- `hop`: will be specified in a future iteration of the Atlas
-- `maxChange`: will be specified in a future iteration of the Atlas
+- `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
+- `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
 
 ###### A.2.2.10.1.1.1.2.4.1.3 - BeamState [Core]  <!-- UUID: 2091d01d-461a-4a02-9e82-986cc51960d4 -->
 
@@ -3928,7 +3959,7 @@ Both are unaffected by whether the Timelock is paused, but are blocked while Con
 
 ###### A.2.2.10.1.1.1.2.4.1.4.2 - Public Communication [Core]  <!-- UUID: e1a96b57-9c5e-469f-b7ac-5dac028eb726 -->
 
-Each Operator maintains a single, ongoing Forum post, under its Prime Agent's Forum category, as an action log. Once a rate limit or controller action adjustment has been executed, the execution must be publicly communicated as a reply to that Forum post.
+Each Operator maintains a single, ongoing Forum post, under its Agent's Forum category, as an action log. Once a rate limit or controller action adjustment has been executed, the execution must be publicly communicated as a reply to that Forum post.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3 - Registered Operators [Core]  <!-- UUID: c9019bfd-424e-4284-b349-c8e5d9ed5c2d -->
 
@@ -3984,7 +4015,7 @@ Operational GovOps Soter Labs can change the signers of the Osero Operator Multi
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU [Core]  <!-- UUID: 86f5b102-1029-4980-91f2-dbfc5bf8d2ae -->
 
-The Test NFAT Facility Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, is the Test NFAT Facility Operator Multisig, as specified in the documents herein.
+The Test NFAT Facility Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, will be the Test NFAT Facility Operator Multisig, as specified in the documents herein. The Test NFAT Facility Operator Multisig will be registered as an Operator with the Configurator in the December 3, 2026 Executive Vote.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.3.1 - Test NFAT Facility Operator Multisig Address [Core]  <!-- UUID: 6ec36c2a-ac2e-40f8-8731-1c1d46bfbc87 -->
 
@@ -4008,7 +4039,7 @@ Operational GovOps Soter Labs can change the signers of the Test NFAT Facility O
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU [Core]  <!-- UUID: 1e9b4e92-8097-4383-ae54-a7f22f4a114b -->
 
-The Spark Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, will be the Spark Operator Multisig, as specified in the documents herein. The Spark Operator Multisig will be registered as an Operator with the Configurator in a future Executive Vote.
+The Spark Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits and execute its enabled controller actions through the Configurator, will be the Spark Operator Multisig, as specified in the documents herein. The Spark Operator Multisig will be registered as an Operator with the Configurator in the December 3, 2026 Executive Vote.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address [Core]  <!-- UUID: d957d6d2-71d3-4b10-a702-78ed11bff739 -->
 
@@ -4048,7 +4079,7 @@ The Controller for the Test NFAT Facility Diamond PAU, as specified in [A.1.14.6
 
 ###### A.2.2.10.1.1.1.2.4.1.4.4.4 - Controller For The Spark Diamond PAU [Core]  <!-- UUID: a5fc25de-7dca-4296-8afe-0db97d829ce0 -->
 
-The Controller for the Spark Diamond PAU will be registered with the Configurator in a future Executive Vote. Its address on Ethereum Mainnet will be specified in a future iteration of the Atlas. The following controller actions will be enabled:
+The Controller for the Spark Diamond PAU will be registered with the Configurator in the December 3, 2026 Executive Vote. Its address on Ethereum Mainnet is `0x27d6e586b81ec506B620D80Dfd59eB810dC1e988`. The following controller actions will be enabled:
 
 - `removeIntegrations`
 
@@ -4093,7 +4124,7 @@ The Diamond PAUs on Arbitrum with the Configurator enabled are defined in the su
 
 ###### A.2.2.10.1.1.1.2.4.2.2.1 - Spark Diamond PAU [Core]  <!-- UUID: 735c6e3b-0828-40a9-84df-81d39bd137be -->
 
-The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts on Arbitrum. The Spark Diamond PAU `RateLimits` contract is paired to the Operator specified in [A.2.2.10.1.1.1.2.4.2.4.3.1 - Operator For The Spark Diamond PAU](c8db987b-c15d-4374-8af1-dfc34624001a). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts on Arbitrum. The Spark Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.2.4.3.1 - Operator For The Spark Diamond PAU](c8db987b-c15d-4374-8af1-dfc34624001a). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.2.1.1 - Hop Default Value](fa19d030-49ef-4efa-a0a2-382c83c37161)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.2.1.2 - Max Change Default Value](88fbdb54-6e32-4d4a-b47b-36aea02a1e9a)
@@ -4146,7 +4177,7 @@ The Operators registered to the Arbitrum Configurator are defined in the subdocu
 
 ###### A.2.2.10.1.1.1.2.4.2.4.3.1 - Operator For The Spark Diamond PAU [Core]  <!-- UUID: c8db987b-c15d-4374-8af1-dfc34624001a -->
 
-The Spark Diamond PAU's Operator on Arbitrum, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, is the Spark Operator Multisig. It is deployed separately on Arbitrum at the same address as on Ethereum Mainnet, as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address](d957d6d2-71d3-4b10-a702-78ed11bff739). Its required number of signers, signers, and modification rules are as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.2 - Spark Operator Multisig Required Number Of Signers](6246d43d-a4d3-4593-b5e7-2dc89d2c21c8), [A.2.2.10.1.1.1.2.4.1.4.3.4.3 - Spark Operator Multisig Signers](2621a25a-6199-44a1-98bc-7175b2746a64), and [A.2.2.10.1.1.1.2.4.1.4.3.4.5 - Spark Operator Multisig Modification](b2504704-b869-4573-9c99-a394e7fdb614). The Spark Operator Multisig on Arbitrum must have the same signers and required number of signers as on Ethereum Mainnet. Any change to the signers or the required number of signers must be made on Ethereum Mainnet, Arbitrum, and Base.
+The Spark Diamond PAU's Operator on Arbitrum, the cBEAM authorized to adjust the Diamond PAU's rate limits and execute its enabled controller actions through the Configurator, is the Spark Operator Multisig. It is deployed separately on Arbitrum at the same address as on Ethereum Mainnet, as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address](d957d6d2-71d3-4b10-a702-78ed11bff739). Its required number of signers, signers, and modification rules are as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.2 - Spark Operator Multisig Required Number Of Signers](6246d43d-a4d3-4593-b5e7-2dc89d2c21c8), [A.2.2.10.1.1.1.2.4.1.4.3.4.3 - Spark Operator Multisig Signers](2621a25a-6199-44a1-98bc-7175b2746a64), and [A.2.2.10.1.1.1.2.4.1.4.3.4.5 - Spark Operator Multisig Modification](b2504704-b869-4573-9c99-a394e7fdb614). The Spark Operator Multisig on Arbitrum must have the same signers and required number of signers as on Ethereum Mainnet. Any change to the signers or the required number of signers must be made on Ethereum Mainnet, Arbitrum, and Base.
 
 ###### A.2.2.10.1.1.1.2.4.2.4.3.1.1 - Spark Operator Multisig Usage Standards [Core]  <!-- UUID: 9fb1b1fe-9ea8-46e8-8d81-71bef4602eaf -->
 
@@ -4190,7 +4221,7 @@ The Diamond PAUs on Base with the Configurator enabled are defined in the subdoc
 
 ###### A.2.2.10.1.1.1.2.4.3.2.1 - Spark Diamond PAU [Core]  <!-- UUID: e30ab84f-80f9-4933-b7f1-98c1adb8a001 -->
 
-The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts on Base. The Spark Diamond PAU `RateLimits` contract is paired to the Operator specified in [A.2.2.10.1.1.1.2.4.3.4.3.1 - Operator For The Spark Diamond PAU](085bf98e-d355-45b9-abc7-eb5ea50a29a4). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts on Base. The Spark Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.3.4.3.1 - Operator For The Spark Diamond PAU](085bf98e-d355-45b9-abc7-eb5ea50a29a4). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.3.1.1 - Hop Default Value](eec7a3cd-ec19-421e-9cc5-e4b1d0e051d4)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.3.1.2 - Max Change Default Value](ee33adfa-ad78-4161-b1bd-0703073c0ef4)
@@ -4250,7 +4281,7 @@ The Operators registered to the Base Configurator are defined in the subdocument
 
 ###### A.2.2.10.1.1.1.2.4.3.4.3.1 - Operator For The Spark Diamond PAU [Core]  <!-- UUID: 085bf98e-d355-45b9-abc7-eb5ea50a29a4 -->
 
-The Spark Diamond PAU's Operator on Base, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, is the Spark Operator Multisig. It is deployed separately on Base at the same address as on Ethereum Mainnet, as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address](d957d6d2-71d3-4b10-a702-78ed11bff739). Its required number of signers, signers, and modification rules are as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.2 - Spark Operator Multisig Required Number Of Signers](6246d43d-a4d3-4593-b5e7-2dc89d2c21c8), [A.2.2.10.1.1.1.2.4.1.4.3.4.3 - Spark Operator Multisig Signers](2621a25a-6199-44a1-98bc-7175b2746a64), and [A.2.2.10.1.1.1.2.4.1.4.3.4.5 - Spark Operator Multisig Modification](b2504704-b869-4573-9c99-a394e7fdb614). The Spark Operator Multisig on Base must have the same signers and required number of signers as on Ethereum Mainnet. Any change to the signers or the required number of signers must be made on Ethereum Mainnet, Arbitrum, and Base.
+The Spark Diamond PAU's Operator on Base, the cBEAM authorized to adjust the Diamond PAU's rate limits and execute its enabled controller actions through the Configurator, is the Spark Operator Multisig. It is deployed separately on Base at the same address as on Ethereum Mainnet, as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address](d957d6d2-71d3-4b10-a702-78ed11bff739). Its required number of signers, signers, and modification rules are as specified in [A.2.2.10.1.1.1.2.4.1.4.3.4.2 - Spark Operator Multisig Required Number Of Signers](6246d43d-a4d3-4593-b5e7-2dc89d2c21c8), [A.2.2.10.1.1.1.2.4.1.4.3.4.3 - Spark Operator Multisig Signers](2621a25a-6199-44a1-98bc-7175b2746a64), and [A.2.2.10.1.1.1.2.4.1.4.3.4.5 - Spark Operator Multisig Modification](b2504704-b869-4573-9c99-a394e7fdb614). The Spark Operator Multisig on Base must have the same signers and required number of signers as on Ethereum Mainnet. Any change to the signers or the required number of signers must be made on Ethereum Mainnet, Arbitrum, and Base.
 
 ###### A.2.2.10.1.1.1.2.4.3.4.3.1.1 - Spark Operator Multisig Usage Standards [Core]  <!-- UUID: 2a837abe-b271-49cc-b4dc-397b26f1a950 -->
 
@@ -4776,7 +4807,7 @@ The Swap Asset Facet's `completeSwap` function takes the asset to receive from t
 
 ###### A.2.2.10.1.1.1.2.5.3 - Rate Limit Management [Core]  <!-- UUID: 6f5bc654-a053-4b1f-9ada-6aa13d0a2109 -->
 
-The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Diamond PAU Instances using their `RateLimitID`s. Rate limits are maintained in line with the operating Prime Agent's strategy, market conditions, and security considerations.
+The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Diamond PAU Instances using their `RateLimitID`s. Rate limits are maintained in line with the operating Agent's strategy, market conditions, and security considerations.
 
 ###### A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query [Core]  <!-- UUID: 1cb17b82-a294-4942-8183-4d90b224a79d -->
 
@@ -7033,6 +7064,24 @@ Sky Governance hereby consents to this grant and authorizes the execution of the
 
 Each genesis capital allocation is subject to the Genesis Capital Backstop (see [A.3.7.1.6 - Genesis Capital Backstop](a9965d58-8cda-49fc-8a7f-f8cc2e0d6b98)).
 
+###### A.2.8.2.2.2.4.7 - Temporary Use Of Genesis Capital By Grove [Core]  <!-- UUID: be5a0c80-9d9c-43dc-acf8-76cd998d8284 -->
+
+The documents herein give Grove permission to use part of its Genesis Capital to fund an investment. The investment is specified in the Grove Artifact.
+
+###### A.2.8.2.2.2.4.7.1 - Transfer Authorization [Core]  <!-- UUID: 529ad9e9-5ab0-44a2-8026-8cb0fa17a179 -->
+
+Sky Governance hereby consents to the transfer of 5,000,000 USDS from the Grove SubProxy. The transfer is made to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in the Sky Core Spell included in the December 3, 2026 Executive Vote.
+
+###### A.2.8.2.2.2.4.7.2 - Genesis Capital In Use [Core]  <!-- UUID: 6b8e84f9-29fa-4deb-976d-00d62f931215 -->
+
+Genesis Capital In Use is the amount by which the USDS in the Grove SubProxy is below Grove's Eligible Genesis Capital of 25,000,000 USDS, as defined in [A.3.7.1.6.6 - Genesis Capital](18f3de06-064b-4b08-a855-4720240e37f5).
+
+After the transfer in [A.2.8.2.2.2.4.7.1 - Transfer Authorization](529ad9e9-5ab0-44a2-8026-8cb0fa17a179), the Genesis Capital In Use is 1,229,791 USDS.
+
+###### A.2.8.2.2.2.4.7.3 - End Of The Permission [Core]  <!-- UUID: 27ba788e-a24a-4b6c-9bbf-7480400f5129 -->
+
+Grove's permission to use Genesis Capital under [A.2.8.2.2.2.4.7 - Temporary Use Of Genesis Capital By Grove](be5a0c80-9d9c-43dc-acf8-76cd998d8284) ends when the Genesis Capital In Use is zero. Until then, USDS may be transferred out of the Grove SubProxy only for Grove Foundation grants authorized in [A.2.8.2.2.2.4.5.2 - Grove Foundation Grant Authorizations](db86fa15-45c6-4a44-9c2a-652fd3d227b0) and for Purchase Tranches as specified in [A.6.1.1.2.3.7 - GROVE Purchase Plan](d33f481e-7c93-4fd0-944b-1cdde5d863cb). This limit does not apply to transfers that the Sky Core Atlas requires, such as Monthly Settlement Cycle settlements and the Genesis Capital Backstop. Core GovOps states the Genesis Capital In Use in the Final Calculation of each Monthly Settlement Cycle until the permission ends.
+
 ###### A.2.8.2.2.2.5 - Intellectual Property [Core]  <!-- UUID: d276499a-2447-4dfb-a62b-4212c3d4b071 -->
 
 The subdocuments herein set out agreed terms with respect to intellectual property.
@@ -7532,6 +7581,10 @@ The founding team of Skybase has proposed a cash grant of 900,000 USDS to the Sk
 
 Sky Governance hereby consents to this grant. The transfer must be made to the Skybase Foundation Operational Multisig at `0x58B945c8Ce34BD8cEA3Fc0437626F9F87d58A621` in the Sky Core Spell unless otherwise agreed by Sky and Skybase.
 
+###### A.2.8.2.7.2.2.3.2.1 - Transfer Of USDS To Skybase Foundation Operational Multisig [Core]  <!-- UUID: 803a75d5-1f4f-42f4-b79b-7bfcc67ed174 -->
+
+The grant authorized in [A.2.8.2.7.2.2.3.2 - Skybase Foundation Grant Authorization: November 2026](6567f1e3-7c28-44ee-b46c-723f958b1817) was paid to the Skybase Foundation Operational Multisig from the Skybase SubProxy in one (1) transfer of 900,000 USDS, made in the Sky Core Spell of the November 5, 2026 Executive Vote.
+
 #### A.2.8.2.8 - Ecosystem Accord 8: Sky And Amatsu [Core]  <!-- UUID: 9d187ae2-1106-4b43-a6a6-ff54c329d0da -->
 
 The subdocuments herein record the terms of agreement between Sky and Amatsu as agreed in Ecosystem Accord 8.
@@ -7939,7 +7992,7 @@ Applications for the Resilience Fund must follow this template:
 - .x.1: [PoE]
 - .x.2: [Active Period]
 - .x.3: [Relevant Executive Proposal: Governance decision ratified by a governance vote]
-- .x4: [Signature hash]
+- .x.4: [Signature hash]
 
 ###### A.2.9.1.1.1.4.1.3 - Resilience Fund Proof Of Eligibility Digital Signature [Core]  <!-- UUID: c83e0e76-f5b2-43f1-9bef-14c6571e72e2 -->
 
@@ -8023,7 +8076,7 @@ The Payout Reimbursement Claim must contain the following elements:
 - Date of writ/subpoena/lawsuit
 - Supportive Documentation
     - Law firm’s proposal and invoice OR quote
-    - Copy of the Lawsuit/writ/ communication OR official requirement issued by a Court or Governmental Agency Supportive documentation is highly sensible. It is required to use encryption tools.
+    - Copy of the Lawsuit/writ/ communication OR official requirement issued by a Court or Governmental Agency. Supportive documentation is highly sensitive and must be handled with encryption tools.
 
 ###### A.2.9.1.1.1.4.2.2.2 - Resilience Fund Claim Approval Coverage Framework [Core]  <!-- UUID: fe131e29-a159-453e-a3e0-7577af4e147b -->
 
@@ -8033,7 +8086,7 @@ In consultation with the Resilience Technical Committee, the Core Facilitator mu
 
 The Core Facilitator will review the Payout Claim and if it contains all required elements and supportive documentation, will immediately transmit it to the Resilience Fund Technical Committee.
 
-###### A.2.9.1.1.1.4.2.2.4 - Resilience Fund Claim Approval Technical Commitee Review [Core]  <!-- UUID: 07cd5714-47aa-46ef-a162-ab96875631d6 -->
+###### A.2.9.1.1.1.4.2.2.4 - Resilience Fund Claim Approval Technical Committee Review [Core]  <!-- UUID: 07cd5714-47aa-46ef-a162-ab96875631d6 -->
 
 The Resilience Fund Technical Committee will verify the merits of the claim according to the following substantial criteria (non-exhaustive list):
 
