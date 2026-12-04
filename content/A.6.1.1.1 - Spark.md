@@ -7932,13 +7932,12 @@ The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
 
-The Allocator role is held by the following entity at the corresponding address:
+The Allocator role is held by the following entities at the corresponding addresses:
 
 | Entity | Address |
 | --- | --- |
 | Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
-
-Spark will also hold the Allocator role at `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` after Spark Governance approves this addition and the Curator executes it.
+| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 
