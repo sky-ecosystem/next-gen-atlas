@@ -3281,7 +3281,7 @@ The documents herein define the access-control roles of the Diamond Parallelized
 
 ###### A.2.2.10.1.1.1.2.2.1 - Default Admin Role [Core]  <!-- UUID: b76195f2-7494-43a4-919e-fa823303ad06 -->
 
-The Default Admin Role (`DEFAULT_ADMIN_ROLE`) is the administrative role of an Instance's `AccessControls` contract, authorized to grant and revoke all other roles. It is held by Sky Governance through the Agent's SubProxy on Ethereum Mainnet and through the Agent's Executor on other networks. Where a Diamond PAU has the Configurator enabled, the Configurator is also granted this role on that Instance's `AccessControls` contract and `RateLimits` contract, as specified in [A.2.2.10.1.1.1.2.4.1.2 - Enabled Diamond PAUs](9593a6c6-521b-4680-8119-cb1f08b9a3e3) for Ethereum Mainnet, [A.2.2.10.1.1.1.2.4.2.2 - Enabled Diamond PAUs](9feaea6e-405b-41ef-afc7-b10f2fc3bf1c) for Arbitrum, and [A.2.2.10.1.1.1.2.4.3.2 - Enabled Diamond PAUs](91731ccf-8a71-4c3f-a5d5-107dbf690478) for Base. This per-Instance role is distinct from the Beacon's own `DEFAULT_ADMIN_ROLE`, which is held by the Pause Proxy on Ethereum Mainnet and by the Governance Relay on Arbitrum and Base.
+The Default Admin Role (`DEFAULT_ADMIN_ROLE`) is the administrative role of a Diamond PAU's `AccessControls` contract, authorized to grant and revoke all other roles. It is held by Sky Governance through the Agent's SubProxy on Ethereum Mainnet and through the Agent's Executor on other networks. Where a Diamond PAU has the Configurator enabled, the Configurator is also granted this role on that Diamond PAU's `AccessControls` contract and `RateLimits` contract, as specified in [A.2.2.10.1.1.1.2.4.1.2 - Enabled Diamond PAUs](9593a6c6-521b-4680-8119-cb1f08b9a3e3) for Ethereum Mainnet, [A.2.2.10.1.1.1.2.4.2.2 - Enabled Diamond PAUs](9feaea6e-405b-41ef-afc7-b10f2fc3bf1c) for Arbitrum, and [A.2.2.10.1.1.1.2.4.3.2 - Enabled Diamond PAUs](91731ccf-8a71-4c3f-a5d5-107dbf690478) for Base. This role on each Diamond PAU is distinct from the Beacon's own `DEFAULT_ADMIN_ROLE`, which is held by the Pause Proxy on Ethereum Mainnet and by the Governance Relay on Arbitrum and Base.
 
 ###### A.2.2.10.1.1.1.2.2.2 - Controller Role [Core]  <!-- UUID: 4f77eb6c-4b2f-4fa0-a7c0-d58e9b76ce8e -->
 
@@ -3309,7 +3309,7 @@ The Administered Agent Admin is an address registered on the AdministeredAgent w
 
 ###### A.2.2.10.1.1.1.2.3 - Liquidity Layer Shared Contracts [Core]  <!-- UUID: a2677d19-1f2c-4361-bedc-34cb2e7eaab5 -->
 
-The documents herein define the shared contracts of the Diamond PAU implementation of the Allocation System. These contracts are shared across the Instances of all Agents rather than redeployed per Agent, and are controlled by Sky Governance. The documents herein are organized by chain.
+The documents herein define the shared contracts of the Diamond PAU implementation of the Allocation System. These contracts are shared across the Diamond PAUs of all Agents rather than redeployed per Agent, and are controlled by Sky Governance. The documents herein are organized by chain.
 
 ###### A.2.2.10.1.1.1.2.3.1 - Ethereum Mainnet [Core]  <!-- UUID: c402a3e8-ca8b-4cc8-832c-407bf18d85a9 -->
 
@@ -3317,13 +3317,13 @@ The Ethereum Mainnet deployment of the Liquidity Layer Shared Contracts is defin
 
 ###### A.2.2.10.1.1.1.2.3.1.1 - Beacon [Core]  <!-- UUID: 5b0627e8-102b-42ea-8d9b-38463591faf9 -->
 
-The Beacon (`Beacon`) is the registry that whitelists the Facets approved for use by Diamond PAU Instances; an Instance may only delegate calls to Facets registered on the Beacon. It is controlled by Sky Governance through the Pause Proxy. Its address on Ethereum Mainnet is `0x829dC2b7E94B1954F0764E573f2E0d45Afa28199`, and it is registered in the Chainlog under the key `PAU_BEACON`.
+The Beacon (`Beacon`) is the registry that whitelists the Facets approved for use by Diamond PAUs; a Diamond PAU may only delegate calls to Facets registered on the Beacon. It is controlled by Sky Governance through the Pause Proxy. Its address on Ethereum Mainnet is `0x829dC2b7E94B1954F0764E573f2E0d45Afa28199`, and it is registered in the Chainlog under the key `PAU_BEACON`.
 
 ###### A.2.2.10.1.1.1.2.3.1.2 - Facets [Core]  <!-- UUID: b7c73a0c-456d-4e75-93ac-8eec185ece31 -->
 
-The documents herein define the Facets approved, or to be approved, on the Beacon for use by Diamond PAU Instances on Ethereum Mainnet. Each Facet is shared across all such Instances. The set of approved Facets is maintained by Sky Governance.
+The documents herein define the Facets approved, or to be approved, on the Beacon for use by Diamond PAUs on Ethereum Mainnet. Each Facet is shared across all such Diamond PAUs. The set of approved Facets is maintained by Sky Governance.
 
-Each Facet's subdocuments include its highest production rate limit: the highest `maxAmount` and `slope` any Diamond PAU Instance has operated at in production for that Facet. This is a historical limit, not any Instance's currently configured rate limit. It documents a Facet's operational track record, as precedent when evaluating a new Instance's proposed rate limits for that Facet.
+Each Facet's subdocuments include its highest production rate limit: the highest `maxAmount` and `slope` that any rate limit for that Facet has had in production. This is a historical limit, not any Instance's currently configured rate limit. It documents a Facet's operational track record, as precedent when evaluating a new Instance's proposed rate limits for that Facet.
 
 ###### A.2.2.10.1.1.1.2.3.1.2.1 - Aave v3 Facet [Core]  <!-- UUID: c9ecd9c2-dd1b-426b-8e52-66a2b1892289 -->
 
@@ -3590,11 +3590,11 @@ Further details will be specified in a future iteration of the Atlas.
 
 ###### A.2.2.10.1.1.1.2.3.1.3 - PAU Factory [Core]  <!-- UUID: cc980032-b7e4-41c5-ac4d-2f99f89f51dc -->
 
-The PAU Factory (`PAUFactory`) is the contract that deploys new Diamond PAU Instances. Its address on Ethereum Mainnet is `0x6DDe998F76DdbBb71AC0FB6232a31f857729081C`.
+The PAU Factory (`PAUFactory`) is the contract that deploys new Diamond PAUs. Its address on Ethereum Mainnet is `0x6DDe998F76DdbBb71AC0FB6232a31f857729081C`.
 
 ###### A.2.2.10.1.1.1.2.3.1.4 - Administered Agent Factory [Core]  <!-- UUID: 833a0750-ff91-4fdc-95a8-af77df301dbc -->
 
-The Administered Agent Factory (`AdministeredAgentFactory`) is the contract that deploys the `AdministeredAgent` contracts that hold the Allocator Role on the Controller of a Diamond PAU Instance, with the Agent's Relayer system registered as their Actors. Its address on Ethereum Mainnet is `0x0A709F4cD17cB7786b4F715BdAD2d6360eA31Cea`.
+The Administered Agent Factory (`AdministeredAgentFactory`) is the contract that deploys the `AdministeredAgent` contracts that hold the Allocator Role on the Controller of a Diamond PAU, with the Agent's Relayer system registered as their Actors. Its address on Ethereum Mainnet is `0x0A709F4cD17cB7786b4F715BdAD2d6360eA31Cea`.
 
 ###### A.2.2.10.1.1.1.2.3.1.5 - Configurator [Core]  <!-- UUID: 5e1f82c7-bcd6-46f8-aec0-3e767e55a93c -->
 
@@ -3620,7 +3620,7 @@ Earlier deployments of the PAU Factory, the Administered Agent Factory and the P
 - Administered Agent Factory: `0x2968c3b5478cF93B70aB1e24255d4EDBBd27a089` and `0x73EE3d0398BaF9ef5731Eb35ea7BFa7B741067b4`
 - PAU Assembler (`DefaultPAUAssembler`): `0xc812aAD3FaE2D3511C664374B601a9BeBFeCCa2E`
 
-These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
+These contracts remain deployed. Diamond PAUs and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.3.2 - Arbitrum [Core]  <!-- UUID: 87d0c824-01f9-4a1a-8163-148b91476147 -->
 
@@ -3632,7 +3632,7 @@ The Beacon's role is as specified in [A.2.2.10.1.1.1.2.3.1.1 - Beacon](5b0627e8-
 
 ###### A.2.2.10.1.1.1.2.3.2.2 - Facets [Core]  <!-- UUID: 8e966e54-bc12-4e9a-b83f-065ed611e5d3 -->
 
-The Facets currently approved on the Beacon for use by Diamond PAU Instances on Arbitrum are defined in the subdocuments herein.
+The Facets currently approved on the Beacon for use by Diamond PAUs on Arbitrum are defined in the subdocuments herein.
 
 ###### A.2.2.10.1.1.1.2.3.2.2.1 - CCTP Facet [Core]  <!-- UUID: fe17841c-2898-4ce6-b1c4-2e64b0a7f91b -->
 
@@ -3665,7 +3665,7 @@ Earlier deployments of the PAU Factory and the Administered Agent Factory on Arb
 - PAU Factory: `0x3968a022D955Bbb7927cc011A48601B65a33F346`
 - Administered Agent Factory: `0xCBA0C0a2a0B6Bb11233ec4EA85C5bFfea33e724d`
 
-These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
+These contracts remain deployed. Diamond PAUs and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.3.3 - Base [Core]  <!-- UUID: d3fc5cd9-6aca-439a-847a-a440ee6bb2ba -->
 
@@ -3677,7 +3677,7 @@ The Beacon's role is as specified in [A.2.2.10.1.1.1.2.3.1.1 - Beacon](5b0627e8-
 
 ###### A.2.2.10.1.1.1.2.3.3.2 - Facets [Core]  <!-- UUID: 2f52b12c-4e4e-46cf-9682-6e5f219666b2 -->
 
-The Facets currently approved on the Beacon for use by Diamond PAU Instances on Base are defined in the subdocuments herein.
+The Facets currently approved on the Beacon for use by Diamond PAUs on Base are defined in the subdocuments herein.
 
 ###### A.2.2.10.1.1.1.2.3.3.2.1 - CCTP Facet [Core]  <!-- UUID: 9bbe1ce3-06fc-46f2-8012-c1d612d1e182 -->
 
@@ -3714,7 +3714,7 @@ Earlier deployments of the PAU Factory and the Administered Agent Factory on Bas
 - PAU Factory: `0x011A115b5498B85b3d12245A3a7296F77325B5C3`
 - Administered Agent Factory: `0xD711DbfD937a45e2C89CA0D4781cfa5BAb32e752`
 
-These contracts remain deployed. Diamond PAU Instances and `AdministeredAgent` contracts created by them remain valid.
+These contracts remain deployed. Diamond PAUs and `AdministeredAgent` contracts created by them remain valid.
 
 ###### A.2.2.10.1.1.1.2.4 - PAS [Core]  <!-- UUID: 989171ed-5424-42ee-83f4-199e1149699c -->
 
@@ -4321,7 +4321,7 @@ The documents herein define the operational processes of the Diamond PAU impleme
 
 ###### A.2.2.10.1.1.1.2.5.1 - Facet Management [Core]  <!-- UUID: 892588a3-c9ca-407d-a3d7-bbb25a57d4c6 -->
 
-The documents herein define the processes for adding and removing Facets available to Diamond PAU Instances.
+The documents herein define the processes for adding and removing Facets available to Diamond PAUs.
 
 ###### A.2.2.10.1.1.1.2.5.1.1 - Adding a Facet [Core]  <!-- UUID: 9b6c5e8f-2148-4e2c-8971-9f516a7910c3 -->
 
@@ -4807,11 +4807,11 @@ The Swap Asset Facet's `completeSwap` function takes the asset to receive from t
 
 ###### A.2.2.10.1.1.1.2.5.3 - Rate Limit Management [Core]  <!-- UUID: 6f5bc654-a053-4b1f-9ada-6aa13d0a2109 -->
 
-The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Diamond PAU Instances using their `RateLimitID`s. Rate limits are maintained in line with the operating Agent's strategy, market conditions, and security considerations.
+The documents herein define the protocol for querying, setting, and adjusting Rate Limits for Diamond PAUs using their Rate Limit IDs. Rate Limits are maintained in line with the operating Agent's strategy, market conditions, and security considerations.
 
-###### A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query [Core]  <!-- UUID: 1cb17b82-a294-4942-8183-4d90b224a79d -->
+###### A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query [Core]  <!-- UUID: 1cb17b82-a294-4942-8183-4d90b224a79d -->
 
-The following code implements the public view functions that query the current `RateLimits` for a specific key:
+The following code implements the public view functions that query the current Rate Limit for a specific key:
 
 ```solidity
 function getRateLimitData(bytes32 key) external view override returns (RateLimitData memory) {
@@ -4833,9 +4833,9 @@ function getCurrentRateLimit(bytes32 key) public view override returns (uint256)
 }
 ```
 
-###### A.2.2.10.1.1.1.2.5.3.2 - Set RateLimit [Core]  <!-- UUID: f671061e-11a0-4d3b-bb6e-9f4ee9a012a9 -->
+###### A.2.2.10.1.1.1.2.5.3.2 - Set Rate Limit [Core]  <!-- UUID: f671061e-11a0-4d3b-bb6e-9f4ee9a012a9 -->
 
-The following code sets the `RateLimit` for a specific key, restricted to the `DEFAULT_ADMIN_ROLE` holder, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06):
+The following code sets the Rate Limit for a specific key, restricted to the `DEFAULT_ADMIN_ROLE` holder, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06):
 
 ```solidity
 function setRateLimitData(
@@ -4865,9 +4865,9 @@ function setRateLimitData(bytes32 key, uint256 maxAmount, uint256 slope) externa
 }
 ```
 
-###### A.2.2.10.1.1.1.2.5.3.3 - Set Unlimited RateLimit [Core]  <!-- UUID: a85b7e8b-c4e9-44de-b717-efa4c8268d3b -->
+###### A.2.2.10.1.1.1.2.5.3.3 - Set Unlimited Rate Limit [Core]  <!-- UUID: a85b7e8b-c4e9-44de-b717-efa4c8268d3b -->
 
-The following code sets an unlimited `RateLimit` for a specific key, restricted to the `DEFAULT_ADMIN_ROLE` holder, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06):
+The following code sets an unlimited Rate Limit for a specific key, restricted to the `DEFAULT_ADMIN_ROLE` holder, as specified in [A.2.2.10.1.1.1.2.2.1 - Default Admin Role](b76195f2-7494-43a4-919e-fa823303ad06):
 
 ```solidity
 function setUnlimitedRateLimitData(bytes32 key) external override {
@@ -4875,9 +4875,9 @@ function setUnlimitedRateLimitData(bytes32 key) external override {
 }
 ```
 
-###### A.2.2.10.1.1.1.2.5.3.4 - Set Trigger For RateLimit Decrease [Core]  <!-- UUID: 39217368-efa1-4168-a231-b010d6e23dfa -->
+###### A.2.2.10.1.1.1.2.5.3.4 - Set Trigger For Rate Limit Decrease [Core]  <!-- UUID: 39217368-efa1-4168-a231-b010d6e23dfa -->
 
-The following code decreases the `RateLimit` for a specific key, restricted to the `CONTROLLER` role (the Controller contract), called as allocations consume the limit:
+The following code decreases the Rate Limit for a specific key, restricted to the `CONTROLLER` role (the Controller contract), called as allocations consume the limit:
 
 ```solidity
 function triggerRateLimitDecrease(bytes32 key, uint256 amountToDecrease)
@@ -4900,9 +4900,9 @@ function triggerRateLimitDecrease(bytes32 key, uint256 amountToDecrease)
 }
 ```
 
-###### A.2.2.10.1.1.1.2.5.3.5 - Set Trigger For RateLimit Increase [Core]  <!-- UUID: ee55aa72-1405-49cb-a7fe-3e8adc9ee64c -->
+###### A.2.2.10.1.1.1.2.5.3.5 - Set Trigger For Rate Limit Increase [Core]  <!-- UUID: ee55aa72-1405-49cb-a7fe-3e8adc9ee64c -->
 
-The following code increases the `RateLimit` for a specific key, restricted to the `CONTROLLER` role (the Controller contract), called as allocations return the limit:
+The following code increases the Rate Limit for a specific key, restricted to the `CONTROLLER` role (the Controller contract), called as allocations return the limit:
 
 ```solidity
 function triggerRateLimitIncrease(bytes32 key, uint256 amountToIncrease)
@@ -4925,11 +4925,11 @@ function triggerRateLimitIncrease(bytes32 key, uint256 amountToIncrease)
 
 ###### A.2.2.10.1.1.1.2.5.4 - Emergency Protocol [Core]  <!-- UUID: 874320e8-e7dd-430d-a1f4-30595aee6a9d -->
 
-The documents herein define the actions that can be taken in the event of an emergency within a Diamond PAU Instance's operations.
+The documents herein define the actions that can be taken in the event of an emergency within a Diamond PAU's operations.
 
 ###### A.2.2.10.1.1.1.2.5.4.1 - General Emergency Protocol [Core]  <!-- UUID: 5f5d6baf-6f74-455c-8f47-21f2f700a5b3 -->
 
-The documents herein define emergency actions that apply to a Diamond PAU Instance generally, rather than to a specific Facet.
+The documents herein define emergency actions that apply to a Diamond PAU generally, rather than to a specific Facet.
 
 ###### A.2.2.10.1.1.1.2.5.4.1.1 - Remove Compromised Actor As Freezer [Core]  <!-- UUID: 39b320a8-240c-487d-9c72-25b8a2457a4b -->
 
@@ -5128,7 +5128,7 @@ Morpho vaults may initially be deployed on Ethereum Mainnet, Base, and Robinhood
 
 Notwithstanding the other requirements of the Morpho Vault Curation Framework, Morpho vault exposure existing as of August 17, 2026, must be migrated to new vaults or upgraded to comply with the framework no later than the execution of the October 8, 2026 Executive Vote. Migration may be staged to account for underlying market utilization and existing vault configurations, but must be completed by that time.
 
-Following that deadline, noncompliant Morpho vault allocations are subject to the Instance Financial CRR specified in [A.3.2.2.1.1.1.1.3.8.2 - Noncompliant Morpho Vault Allocations](20aa9663-214b-46f5-8b37-53be387b996b).
+Following that deadline, noncompliant Morpho vault allocations are subject to the Instance Financial CRR specified in [A.3.2.2.1.1.1.1.3.5.2 - Noncompliant Morpho Vault Allocations](20aa9663-214b-46f5-8b37-53be387b996b).
 
 ###### A.2.2.10.1.1.1.3.5.1 - Grove Exception [Core]  <!-- UUID: d0c9f234-cc27-4575-86c5-3c2affb285af -->
 
@@ -5136,7 +5136,7 @@ For Grove's Morpho vault exposure, the deadline specified in [A.2.2.10.1.1.1.3.5
 
 ###### A.2.2.10.1.1.1.3.5.2 - Spark Exception [Core]  <!-- UUID: 33e0e235-0031-4b44-9f56-c19df46daa02 -->
 
-For Spark's Morpho vault exposure, and only for compliance with [A.2.2.10.1.1.1.3.3 - Timelock Requirements](1078548f-1086-49d2-bc01-f5727f088e41), the deadline specified in [A.2.2.10.1.1.1.3.5 - Transition And Compliance](41824fb1-a4e0-4f58-9095-0b3e646fb42c) is extended by three (3) weeks beyond the execution of the October 8, 2026 Executive Vote, to account for the timelock changes required on Spark's Morpho vaults. Until that extended deadline, an allocation to a Spark Morpho vault whose only noncompliance is with the Timelock Requirements is not subject to the Instance Financial CRR specified in [A.3.2.2.1.1.1.1.3.8.2 - Noncompliant Morpho Vault Allocations](20aa9663-214b-46f5-8b37-53be387b996b).
+For Spark's Morpho vault exposure, and only for compliance with [A.2.2.10.1.1.1.3.3 - Timelock Requirements](1078548f-1086-49d2-bc01-f5727f088e41), the deadline specified in [A.2.2.10.1.1.1.3.5 - Transition And Compliance](41824fb1-a4e0-4f58-9095-0b3e646fb42c) is extended by three (3) weeks beyond the execution of the October 8, 2026 Executive Vote, to account for the timelock changes required on Spark's Morpho vaults. Until that extended deadline, an allocation to a Spark Morpho vault whose only noncompliance is with the Timelock Requirements is not subject to the Instance Financial CRR specified in [A.3.2.2.1.1.1.1.3.5.2 - Noncompliant Morpho Vault Allocations](20aa9663-214b-46f5-8b37-53be387b996b).
 
 ###### A.2.2.10.1.1.1.3.6 - Morpho Vault Curation Governance Process [Core]  <!-- UUID: 4f81276e-01d0-4403-a91b-4604a00045ac -->
 
@@ -5702,6 +5702,10 @@ If the Allocation System Primitive is Activated, then the Prime Agent Artifact m
 
 For each Allocation Instance, the Prime Agent Artifact must specify: (1) the name of the Allocation Instance, (2) the address of the Allocation Instance, (3) the rate limit of the conduit for inflows and outflows, (4) any other technical parameters of the Allocation Instance (e.g. maximum slippage, oracles used), (5) data submission protocols, and (6) specification of emergency measures that can be used by Operational GovOps if Required Risk Capital or Asset Liability Management obligations are breached.
 
+###### A.2.2.10.1.2.6.1.1 - Use Of Allocation Instance Funds And Addresses [Core]  <!-- UUID: d4e77225-2dd1-49f8-aa19-0ae01dc03145 -->
+
+Funds transferred to an Allocation Instance, or to an address specified for an Allocation Instance, may be used only for that Allocation Instance as specified in the Prime Agent Artifact, whatever the source of the funds. The address specified for an Allocation Instance must, where possible, be a smart contract or an account dedicated to that Allocation Instance. Where the address is a general-purpose account of a counterparty, the Prime Agent Artifact must state why a dedicated address is not possible, the Core Council Risk Advisor must approve the address, and the rate limits for the address must reflect the risk that funds sent to it can be used for other purposes.
+
 ###### A.2.2.10.1.2.6.2 - Required Allocation Instance Allocation Strategy [Core]  <!-- UUID: 0e4a5264-1365-4e5c-9be4-dac85ed6b46b -->
 
 For each Allocation Instance, the Prime Agent Artifact must specify the strategy documents contained herein. These strategy documents must describe in detail how the Allocation Instance should be operated so that the Operational Executor Agent that the Prime Agent has contracted with can operate the Allocation Instance without further input from the Prime Agent or having to make "judgment calls". To the extent that the Prime Agent’s strategy cuts across different Allocation Instances, the Prime Agent may include a single set of strategy documents covering all Allocation Instances.
@@ -5880,7 +5884,7 @@ Ten percent (10%) of Step 1 Capital is allocated to the Fortification Foundation
 
 Ten percent (10%) of Step 1 Capital is allocated to the Core Council, which directs these funds across governance operations and development work. This allocation funds, without limitation, active Core Executor Agents, Core Executor Agents whose terms have ended in the last four (4) years, Aligned Delegates, the Core Governance Reward Primitive (see [A.2.2.11.1 - Core Governance Reward Primitive](b22d1c08-042a-4466-94fe-9d28951e4d4a)), and grants to the Sky Frontier Foundation (see [A.2.13.1.1 - Sky Frontier Foundation Grants](1f5d9b2d-d94d-4945-bcf5-74b9152de90c)). At the discretion of the Core Council, funds may be allocated to pay these recipients directly or to fund the Core Council Buffer (see [A.2.3.1.2.2.2.1 - Core Council Buffer](8b6781d7-f35c-4ffe-b8ed-299fa98e3da7)) and Aligned Delegates Buffer (see [A.2.3.1.2.2.2.2 - Aligned Delegates Buffer](05fa5c41-26ca-4c25-94dd-834ef72c318a)) for subsequent disbursement.
 
-The Core Council is authorized to direct grants from this allocation to the Sky Frontier Foundation without a separate governance decision for each grant.
+The Core Council is authorized to direct grants from this allocation to the Sky Frontier Foundation without a separate governance decision for each grant. Each grant is made in response to a request that the Sky Frontier Foundation posts on the Sky Forum at least one (1) week before the grant is made, specifying the amount requested and how the funds will be used to benefit the Sky Ecosystem.
 
 The specific allocation among the components of the Core Council Allocation, including the mechanism by which Core Executor Agents are elected to Core Executor Slots, will be specified in a future iteration of the Atlas.
 
@@ -6766,9 +6770,9 @@ The subdocuments herein set out the substantive terms of Ecosystem Accord 2.
 
 The subdocuments herein set out agreed terms with respect to tokenomics.
 
-###### A.2.8.2.2.2.1.1 - Total Token Supply [Core]  <!-- UUID: 63684d7c-09f4-48ab-9daa-f3bb0aac6f28 -->
+###### A.2.8.2.2.2.1.1 - Genesis Token Supply [Core]  <!-- UUID: 63684d7c-09f4-48ab-9daa-f3bb0aac6f28 -->
 
-The total token supply of each of the SPK and GROVE tokens shall be 10,000,000,000 (ten billion).
+10,000,000,000 (ten billion) of each of the SPK and GROVE tokens were minted at genesis.
 
 ###### A.2.8.2.2.2.1.2 - Token Allocations [Core]  <!-- UUID: cfac7e47-d20e-4b52-8d25-9ec418bd2c96 -->
 
@@ -7004,6 +7008,12 @@ The founding team of Spark has proposed a cash grant of 865,000 USDS to the Spar
 
 Sky Governance hereby consents to these grants and authorizes the execution of the associated funding payloads. The grants are paid from the Spark SubProxy in a Spark Spell included in the November 19, 2026 Executive Vote.
 
+###### A.2.8.2.2.2.4.5.1.8 - Spark Foundation Grant Authorization: January 2027 [Core]  <!-- UUID: ec521e04-963d-4ce0-adc7-ea663f55930b -->
+
+The founding team of Spark has proposed a cash grant of 865,000 USDS to the Spark Foundation from Spark's Prime Treasury to cover January 2027 Spark Foundation expenses. Additionally, the founding team of Spark has proposed a grant of 45,000 USDS to the Spark Asset Foundation from Spark's Prime Treasury to cover January 2027 Spark Asset Foundation expenses.
+
+Sky Governance hereby consents to these grants and authorizes the execution of the associated funding payloads. The grants are paid from the Spark SubProxy in a Spark Spell included in the December 17, 2026 Executive Vote.
+
 ###### A.2.8.2.2.2.4.5.2 - Grove Foundation Grant Authorizations [Core]  <!-- UUID: db86fa15-45c6-4a44-9c2a-652fd3d227b0 -->
 
 The documents herein record Sky Governance authorizations for grants to the Grove Foundation.
@@ -7059,6 +7069,12 @@ Sky Governance hereby consents to this grant and authorizes the execution of the
 The founding team of Grove has proposed a cash grant of 800,000 USDS to the Grove Foundation from Grove's Prime Treasury for November 2026. The purpose of this grant is to enable the Grove Foundation to fulfill its purpose of promoting the growth and development of Grove. This funding will support essential activities such as engineering and product development, community engagement and growth initiatives, research and governance contributions, infrastructure and operational maintenance, and administrative operations.
 
 Sky Governance hereby consents to this grant and authorizes the execution of the associated funding payload. The grant is paid to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in a Grove Spell included in the November 19, 2026 Executive Vote.
+
+###### A.2.8.2.2.2.4.5.2.7 - Grove Foundation Grant Authorization: December 2026 [Core]  <!-- UUID: 74f44fdc-22e1-40ae-b145-fa79bb576206 -->
+
+The founding team of Grove has proposed a cash grant of 800,000 USDS to the Grove Foundation from Grove's Prime Treasury for December 2026. The purpose of this grant is to enable the Grove Foundation to fulfill its purpose of promoting the growth and development of Grove. This funding will support essential activities such as engineering and product development, community engagement and growth initiatives, research and governance contributions, infrastructure and operational maintenance, and administrative operations.
+
+Sky Governance hereby consents to this grant and authorizes the execution of the associated funding payload. The grant is paid to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in a Grove Spell included in the December 17, 2026 Executive Vote.
 
 ###### A.2.8.2.2.2.4.6 - Genesis Capital Backstop [Core]  <!-- UUID: 20e8467f-561c-4020-bd26-e6c1601fb64d -->
 
@@ -9161,7 +9177,7 @@ At all times, at least 10% of the Purpose System funds must be used for more dir
 
 ## A.2.13 - Ecosystem Entity Grants [Article]  <!-- UUID: 7be35f96-8230-41d6-aab4-0a76bd705a25 -->
 
-This Article defines the Ecosystem Entity Grants, which aim to fund the Sky Frontier Foundation and the Fortification Foundation.
+This Article defines the Ecosystem Entity Grants, which aim to fund the Sky Frontier Foundation and the Fortification Foundation, and the rules that apply to them.
 
 ### A.2.13.1 - Ecosystem Entity Grants [Section]  <!-- UUID: 5d5759e4-8077-4af5-9a1a-eaeab5088dd7 -->
 
@@ -9203,3 +9219,72 @@ The approved and disbursed August 2025 grant to the Fortification Foundation is 
 - Transaction Hash: `0x9dff3cf283969f0d6b54347829463aabbcad43e79ebb7ad20c5154e951586e3f`
 - USDS amount: 10,000,000
 - SKY amount: 200,000,000
+
+### A.2.13.2 - Ecosystem Entity Rules [Section]  <!-- UUID: 60229790-25d2-460f-83bd-3b1a739f7d76 -->
+
+The documents herein specify rules that apply to the Sky Frontier Foundation and the Fortification Foundation (collectively, the "Ecosystem Entities"), consistent with the terms on which the Ecosystem Entities were established (https://forum.skyeco.com/t/sky-ecosystem-entities-and-the-treasury-management-function/26985). Sky Governance has determined that it is in the best interests of the Sky Ecosystem for the Ecosystem Entities to act in accordance with these rules.
+
+The rules apply to conduct on or after December 10, 2026, and to all SKY that an Ecosystem Entity holds or controls, regardless of when or how that SKY was acquired.
+
+#### A.2.13.2.1 - SKY Holdings Rule [Core]  <!-- UUID: 5bbd5b60-f213-49ce-add5-910cbc89ddd8 -->
+
+An Ecosystem Entity may not sell, distribute or transfer SKY that it holds or controls, directly or through any entity it controls, including SKY deposited in the SKY Staking Mechanism and SKY held through liquidity positions, and may use that SKY only to earn SKY Staking Rewards (see [A.4.4.1.2 - SKY Staking Rewards](a98a1bfe-5713-43f5-a8bd-83c5808900b8)) and as collateral for borrowing through the SKY Staking Mechanism, consistent with the terms on which the Ecosystem Entities were established (https://forum.skyeco.com/t/sky-ecosystem-entities-and-the-treasury-management-function/26985).
+
+The following are not sales, distributions or transfers for the purposes of this document:
+
+- depositing SKY in the SKY Staking Mechanism;
+- moving SKY between addresses that the Ecosystem Entity controls and that are listed in [A.2.13.2.4.0.6.1 - Current Ecosystem Entity Addresses](215976e6-b626-46c3-8d2c-9ed19b9beddb) or that it identified on the Sky Forum as addresses it controls before the move;
+- withdrawing liquidity from a liquidity position to such an address;
+- transferring SKY to the Sky Pause Proxy; and
+- purchases and sales of SKY by the Uniswap V2 USDS/SKY pool (`0x2621CC0B3F3c079c1Db0E80794AA24976F0b9e3c`) through the USDS/SKY LP tokens that the Sky Frontier Foundation received in [A.2.13.1.1.1 - August 2025 Grant](ecc26bbd-ee6c-4ede-a3da-176cb8857d87).
+
+The liquidation of SKY deposited as collateral in the SKY Staking Mechanism is a sale for the purposes of this document.
+
+A sale of SKY by the Fortification Foundation in extreme circumstances where the continuity of the Sky Ecosystem as a functioning, trusted ecosystem is at stake and no other option is available is not a breach of this rule.
+
+#### A.2.13.2.2 - Voting Rule [Core]  <!-- UUID: 06f3d4c2-a289-4cf6-9300-2e30cd0e1f3d -->
+
+Except as specified in [A.2.13.2.2.1 - Emergency Voting](88cac778-b92b-44d6-8999-058ca14c955b), an Ecosystem Entity may not vote in Sky Governance, including in Executive Votes and Governance Polls, with SKY that it holds or controls, directly or through any entity it controls, and may not delegate the voting power of that SKY, including SKY deposited in the SKY Staking Mechanism, to an Aligned Delegate or any other person.
+
+##### A.2.13.2.2.1 - Emergency Voting [Core]  <!-- UUID: 88cac778-b92b-44d6-8999-058ca14c955b -->
+
+An Ecosystem Entity may vote with, or delegate the voting power of, SKY that it holds or controls in a Governance Poll or Executive Vote that has been designated as a response to a governance attack as follows:
+
+1. The Core Facilitator posts on the Sky Forum, in connection with an emergency situation declared under [A.1.9.1.5.5 - Emergency Declaration Procedure](8ce1adeb-ec38-40ba-9a0d-bc0e0db4fece), designating the Governance Poll or Executive Vote as a response to a governance attack and explaining why.
+2. Core GovOps then posts on the Sky Forum its agreement with the designation.
+
+The Ecosystem Entity may vote or delegate under this document only after both posts have been made. This document does not apply to a Governance Poll or Executive Vote that would transfer funds to an Ecosystem Entity or change the rules that apply to it. When that Governance Poll ends, or the Spell of that Executive Vote is executed or expires, the Ecosystem Entity must withdraw any delegation it made under this document.
+
+#### A.2.13.2.3 - Disclosure Rule [Core]  <!-- UUID: a51de445-e993-4e67-a767-04f50732e00b -->
+
+An Ecosystem Entity must disclose on the Sky Forum any transaction involving SKY that it holds or controls, directly or through any entity it controls, within five (5) business days after the transaction.
+
+The disclosure must specify:
+
+- the amount of SKY involved;
+- the addresses involved;
+- where applicable, the counterparty, the price and the use of any proceeds; and
+- whether the transaction complies with [A.2.13.2.1 - SKY Holdings Rule](5bbd5b60-f213-49ce-add5-910cbc89ddd8).
+
+This document does not apply to purchases and sales of SKY by the Uniswap V2 USDS/SKY pool described in [A.2.13.2.1 - SKY Holdings Rule](5bbd5b60-f213-49ce-add5-910cbc89ddd8).
+
+#### A.2.13.2.4 - Ecosystem Entity Addresses [Active Data Controller]  <!-- UUID: 449e5836-80fb-4255-a24c-e46b51ed50a7 -->
+
+The addresses that each Ecosystem Entity controls and through which it holds or controls SKY, including its positions in the SKY Staking Mechanism, are defined as Active Data in [A.2.13.2.4.0.6.1 - Current Ecosystem Entity Addresses](215976e6-b626-46c3-8d2c-9ed19b9beddb). An Ecosystem Entity identifies an address on the Sky Forum as an address that it controls before it moves SKY to that address, and Core GovOps then adds the address to the list.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Core GovOps.
+- The Update Process must follow the protocol for 'Direct Edit'.
+
+##### A.2.13.2.4.0.6.1 - Current Ecosystem Entity Addresses [Active Data]  <!-- UUID: 215976e6-b626-46c3-8d2c-9ed19b9beddb -->
+
+The current Ecosystem Entity addresses are:
+
+- Sky Frontier Foundation:
+  - Safe: `0xca5183FB9997046fbd9bA8113139bf5a5Af122A0`
+  - SKY Staking Mechanism position: `0x832C0F94cCaCaf7bc48849875aBD35fE06082D72`
+  - SKY Staking Mechanism position: `0x3D25235b7c414cB67BF09561a33fd6CE62c11DCf`
+- Fortification Foundation:
+  - Safe: `0x483413ccCD796Deddee88E4d3e202425d5E891C6`
+  - SKY Staking Mechanism position: `0x5055E390b2e9fBa6fc7F597610988E9174CCe6E8`
