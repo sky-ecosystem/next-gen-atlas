@@ -240,6 +240,8 @@ Additional types of RRC reflecting other risk factors, including legal risk and 
 
 If Instance Financial RRC, Instance Smart Contract RRC, or Instance Administrative RRC for an Instance cannot be calculated then the Instance Total CRR is 100%.
 
+This does not apply while the [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870) is in force; the CRR of an allocation is then specified therein.
+
 ##### A.3.2.1.1.4 - Instance Financial RRC [Core]  <!-- UUID: ba1d5c0e-399f-47a6-b5d4-b3f5477d5787 -->
 
 The documents herein define the conceptual framework for determining the Instance Financial RRC required to protect Sky from financial risk arising from an Instance of the Allocation System Primitive.
@@ -247,6 +249,8 @@ The documents herein define the conceptual framework for determining the Instanc
 ###### A.3.2.1.1.4.1 - Introduction [Core]  <!-- UUID: 622580fb-1153-4ef7-8196-4e643f2178b7 -->
 
 The conceptual framework for financial risk is designed to ensure that Prime Agents hold sufficient capital to cover potential losses on their investments in case of an extreme market event. The Financial Risk Framework is based on the Basel Accords developed by the Committee on Bank Supervision, including Basel II, Basel III, and Basel IV. These frameworks are then adapted to reflect the differences between traditional finance and decentralized finance.
+
+Where a risk model measures losses through simulation, the Instance Financial CRR is the Expected Shortfall of losses at a 97.5% confidence level, consistent with the Fundamental Review of the Trading Book under Basel IV. Expected Shortfall is a coherent risk measure, and it captures the severity of losses beyond the confidence level.
 
 ###### A.3.2.1.1.4.2 - Financial Risk Categories [Core]  <!-- UUID: 3d1f35bf-4342-45cd-b151-090b241c7ba1 -->
 
@@ -274,11 +278,11 @@ The documents herein define fully implemented asset-class-specific risk models.
 
 ###### A.3.2.1.1.4.3.1.1 - Lending Markets [Core]  <!-- UUID: b2c5ee5d-81f6-4066-94b5-e9d1b781cbc9 -->
 
-The model for lending markets focuses on Credit Risk by incorporating asset volatility and liquidity factors. This model can be applied to lending markets such as SparkLend, Aave, Morpho, Fluid, and Maple. The implementation of the model for lending markets is specified in [A.3.2.2.1.1.1.1 - Lending Markets](d4e9c9e0-eeab-4399-99a0-5f72ff0d0e43).
+The model for lending markets measures the bad debt that remains after liquidations in simulated market stress. It combines Market Risk, through the joint simulation of collateral prices, and Liquidity Risk, through the market impact of liquidations and the competing liquidations of other lending protocols. This model can be applied to lending markets such as SparkLend, Aave, Morpho, and Maple. The implementation of the model for lending markets is specified in [A.3.2.2.1.1.1.1 - Lending Markets](d4e9c9e0-eeab-4399-99a0-5f72ff0d0e43).
 
 ###### A.3.2.1.1.4.3.1.2 - Real World Assets [Core]  <!-- UUID: 72076b08-d4f4-4cbf-af6d-379363cade39 -->
 
-The model for Real World Assets is based on the direct application of existing frameworks to evaluate the risk of tokenized Real World Assets. The implementation of the model for Real World Assets is specified in [A.3.2.2.1.1.1.5 - Real World Assets](79c20bfd-f724-482e-8aae-52c962b8268a).
+The model for Real World Assets is based on the direct application of existing frameworks to evaluate the risk of tokenized Real World Assets. The implementation of the model for Real World Assets is specified in [A.3.2.2.1.1.1.4 - Real World Assets](79c20bfd-f724-482e-8aae-52c962b8268a).
 
 ###### A.3.2.1.1.4.3.2 - Pending Risk Models [Core]  <!-- UUID: 81ca88bf-3f6a-4d10-a3e2-d47cf6636d7d -->
 
@@ -290,15 +294,15 @@ The model for perpetual positions uses a modified Credit Risk model to evaluate 
 
 ###### A.3.2.1.1.4.3.2.2 - Direct Exposures [Core]  <!-- UUID: 38580dc9-dc5b-4842-88a2-7ab6eb3fcb14 -->
 
-The model for direct exposures combines Market Risk and Liquidity Risk to evaluate the risk of direct asset holdings of volatile cryptoassets, such as ETH, stETH, and WBTC. The implementation of the model for direct exposures is specified in [A.3.2.2.1.1.1.3 - Direct Exposures](69d0776b-786c-408b-b76a-860ea60b6b9a).
+The model for direct exposures combines Market Risk and Liquidity Risk to evaluate the risk of direct asset holdings of volatile cryptoassets, such as ETH, stETH, and WBTC. The implementation of the model for direct exposures will be specified in a future iteration of the Atlas. Until then, a 25% CRR applies to volatile cryptoassets, such as ETH, stETH, and WBTC, held idle in a wallet controlled by a Prime Agent. Idle stablecoins are treated as specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 ###### A.3.2.1.1.4.3.2.3 - Bond-Like Instruments [Core]  <!-- UUID: 1d4cd705-2892-4b59-82e8-609c4649652d -->
 
-The model for bond-like instruments uses a modified Credit Risk model to evaluate the risk of cryptoassets with duration risk, such as Pendle’s PT-tokens. The implementation of the model for bond-like instruments is specified in [A.3.2.2.1.1.1.4 - Bond-Like Instruments](da1a154c-6db8-4012-91a7-31ea4e73e95d).
+The model for bond-like instruments uses a modified Credit Risk model to evaluate the risk of cryptoassets with duration risk, such as Pendle’s PT-tokens. The implementation of the model for bond-like instruments is specified in [A.3.2.2.1.1.1.3 - Bond-Like Instruments](da1a154c-6db8-4012-91a7-31ea4e73e95d).
 
 ###### A.3.2.1.1.4.3.2.4 - Cash Stablecoins [Core]  <!-- UUID: 0658e6cd-d785-498a-94c4-71cfbc319c24 -->
 
-The model for Cash Stablecoins is based on identifying stablecoins, such as USDC and USDT, that do not present significant Market Risk, Credit Risk, or Liquidity Risk. The implementation of the model for Cash Stablecoins is specified in [A.3.2.2.1.1.1.6 - Cash Stablecoins](3c0a9e8b-4a0b-4059-87a4-155deaee0486).
+The model for Cash Stablecoins is based on identifying stablecoins, such as USDC and USDT, that do not present significant Market Risk, Credit Risk, or Liquidity Risk. The implementation of the model for Cash Stablecoins will be specified in a future iteration of the Atlas. The CRR for Cash Stablecoins is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 ##### A.3.2.1.1.5 - Instance Smart Contract RRC [Core]  <!-- UUID: 4b4ea578-28b4-481c-9abd-d34c5a4f383c -->
 
@@ -477,209 +481,242 @@ The documents herein define the calculation of Instance Financial RRC for lendin
 
 ###### A.3.2.2.1.1.1.1.1 - Process For Calculating Instance Financial RRC [Core]  <!-- UUID: 0442fb55-5abb-4fa8-8f50-9a6f0bf6b86f -->
 
-The documents herein define the process for calculating Instance Financial RRC for lending markets.
+The documents herein define the process for calculating Instance Financial RRC for lending markets. The process consists of six steps, performed in order, as specified in [A.3.2.2.1.1.1.1.1.1 - Simulate Price Scenarios](9cdc8245-d8be-447e-b293-0b3293a03e91) through [A.3.2.2.1.1.1.1.1.6 - Calculate Required Risk Capital](fc471b5a-6741-4f50-aa69-302a34479526). The process is implemented by the Collateralized Onchain Risk Engine (CORE) model. The CORE model simulates the joint evolution of collateral prices, executes the liquidations that a rational liquidator would take against the liquidity available at the time, and measures the bad debt that remains at the end of the simulation horizon.
 
-###### A.3.2.2.1.1.1.1.1.1 - Calculate Probability Of Default [Core]  <!-- UUID: 6766c25f-3e67-41e0-8b66-5af444c40572 -->
+The CRR produced by this process is the CORE CRR, and the Instance Financial RRC is calculated from it as specified in [A.3.2.2.1.1.1.1.1.6 - Calculate Required Risk Capital](fc471b5a-6741-4f50-aa69-302a34479526). The CORE CRR applies from May 1, 2027, as specified in [A.3.2.2.1.4.8 - Phase 7 CRR](5d00af91-8c00-44fc-93d3-da150b7d43c7).
 
-The first step is calculating the Probability Of Default $PD$. $PD$ is calculated using the following formula:
+###### A.3.2.2.1.1.1.1.1.1 - Simulate Price Scenarios [Core]  <!-- UUID: 9cdc8245-d8be-447e-b293-0b3293a03e91 -->
 
-$$
-\text{PD} = N(-d_1) + N(-d_2) \left( \frac{\sum_{i=1}^n \text{LT}_i V_0^i}{\sum_{j=1}^m D_0^j} \right)^{-2a}
-$$
+The first step is to simulate price scenarios for every collateral and debt asset of the lending market. The scenarios are generated jointly for all assets, as specified in the documents herein.
 
-Here $N$ is the normal cumulative probability distribution function.
+###### A.3.2.2.1.1.1.1.1.1.1 - Return Basis [Core]  <!-- UUID: a43787d4-ed3e-4e38-8498-43470952df7e -->
 
-The parameters of this formula are specified in the subdocuments herein.
+Daily log returns are calculated close-to-close on a continuous calendar in UTC. The daily close of an asset is the last Chainlink price of each calendar day. If no price is reported on a day, the last available price is carried forward.
 
-###### A.3.2.2.1.1.1.1.1.1.1 - Leverage Adjusted Drift To Risk Ratio [Core]  <!-- UUID: 0fcaf411-74e1-4b99-be50-40eb36bd6566 -->
+###### A.3.2.2.1.1.1.1.1.1.2 - Modeled Underlyings And Token Mapping [Core]  <!-- UUID: 78fd31f2-6175-48e9-90de-e28cdcf159ba -->
 
-The Leverage Adjusted Drift To Risk Ratio $a$ is calculated as follows:
+A token is either an underlying or a derivative of one. Each underlying has its own price model, as specified in the documents herein. The price of a derivative is the price of its underlying multiplied by the exponential of a basis, as specified in [A.3.2.2.1.1.1.1.1.1.7 - Derivative Token Basis](564a5e18-222f-4e5b-bd7e-97cf55a1ed5c).
 
-$$
-a = \frac{\sum_{i=1}^n w_U^i (r_c^i + r_s^i) - \sum_{j=1}^m w_D^j (r_d^j + r_s^j) + \rho_{UD} \sigma_U \sigma_D - \sigma_U^2}{\sigma_U^2 + \sigma_D^2 - 2 \rho_{UD} \sigma_U \sigma_D}
-$$
+A family groups the tokens that track one native asset: the asset itself, its 1:1 wrapped and bridged versions, and its liquid staking tokens (LSTs) and liquid restaking tokens (LRTs). The families and their members, in order, are:
 
-###### A.3.2.2.1.1.1.1.1.1.2 - Distance To Default [Core]  <!-- UUID: b449741c-0144-406e-9d18-eabb050bcba0 -->
+- BTC: BTC, WBTC, cbBTC, LBTC, tBTC.
+- ETH: ETH, WETH, stETH, wstETH, cbETH, rETH, weETH, rsETH, ezETH.
+- HYPE: HYPE, WHYPE, kHYPE, stHYPE.
 
-The Distance To Default $d_1$ is calculated using the following formula:
+A token belongs to a family if its symbol, compared without regard to case, is listed above. The underlying of a family is the first member, in the listed order, with sufficient price history.
 
-$$
-d_1 = \frac{\ln\left( \frac{\sum_{i=1}^n \text{LT}_i V_0^i}{\sum_{j=1}^m D_0^j} \right) + \left( \sum_{i=1}^n w_U^i (r_c^i + r_s^i) - \sum_{j=1}^m w_D^j (r_d^j + r_s^j) + \rho_{UD} \sigma_U \sigma_D - \sigma_U^2 \right) T}{\sqrt{\sigma_U^2 + \sigma_D^2 - 2 \rho_{UD} \sigma_U \sigma_D} \sqrt{T}}
-$$
+Each member of a family is mapped to one of the following treatments:
 
-###### A.3.2.2.1.1.1.1.1.1.3 - Downward Adjusted Distance To Default [Core]  <!-- UUID: 6eedb98a-0238-421a-9f8d-613859ddfcef -->
+| Treatment | Applies To | Basis |
+| --- | --- | --- |
+| Identity | Members whose price feed matches the underlying's | Zero |
+| Peg | Wrapped and bridged tokens, and rebasing LSTs | Mean-reverting |
+| Accruing | Exchange-rate LSTs and LRTs | Mean-reverting, after removing a linear staking-yield drift |
 
-The Downward Adjusted Distance To Default $d_2$ is calculated using the following formula:
+Any token outside a family, such as XRP, SOL, or LINK, is its own underlying. Stablecoins are not simulated.
 
-$$
-d_2 = \frac{\ln\left( \frac{\sum_{i=1}^n \text{LT}_i V_0^i}{\sum_{j=1}^m D_0^j} \right) - \left( \sum_{i=1}^n w_U^i (r_c^i + r_s^i) - \sum_{j=1}^m w_D^j (r_d^j + r_s^j)+ \rho_{UD} \sigma_U \sigma_D - \sigma_U^2 \right) T}{\sqrt{\sigma_U^2 + \sigma_D^2 - 2 \rho_{UD} \sigma_U \sigma_D} \sqrt{T}}
-$$
+A token outside these families with less than 250 days of price history, or a token in one of these families with less than 60 days of history overlapping its underlying, is not simulated. Instead, the CORE CRR of each lending market that includes the token is set by the Core Council Risk Advisor in its best judgment. Each CORE CRR set in this way must be logged by the Core Council Risk Advisor, together with the reasoning for it. Whether a CORE CRR was set in this way is disclosed as specified in [A.3.2.2.1.1.1.1.1.8 - Disclosure](304deaf7-bf69-413e-ad46-9b8da4b10c37).
 
-###### A.3.2.2.1.1.1.1.1.1.4 - Total Variance Of Underlying Asset Portfolio [Core]  <!-- UUID: d7f84a30-53f6-425c-afba-3ffc59e03e0f -->
+###### A.3.2.2.1.1.1.1.1.1.3 - Diffusive Model [Core]  <!-- UUID: 71aed356-8255-4ea2-9064-356055363ab8 -->
 
-The Total Variance Of Underlying Asset Portfolio $\sigma_U^2$ is calculated using the following formula:
+The diffusive model captures the day-to-day volatility of each underlying's price, including the tendency of volatile days to follow volatile days.
 
-$$
-\sigma_U^2 = \sum_{i,k=1}^n w_U^i w_U^k \sigma_V^i \sigma_V^k \rho_{V,ik}
-$$
+The diffusive component of each underlying is an autoregressive mean of order zero or one with a (1,1) conditional variance model selected from GARCH, GJR-GARCH, and EGARCH, with Student-t or Hansen skewed-t innovations. The specification is estimated by maximum likelihood and selected by the Bayesian Information Criterion on the last 1,095 days of jump-cleaned returns.
 
-###### A.3.2.2.1.1.1.1.1.1.5 - Total Variance Of Debt Portfolio [Core]  <!-- UUID: 1db43b96-d2eb-4563-87ad-d5046c21b66c -->
+A specification that cannot be simulated is rejected, and the next-best specification is used. If no specification is admissible, the estimation window is extended by a factor of 1.5.
 
-The Total Variance Of Debt Portfolio $\sigma_D^2$ is calculated using the following formula:
+###### A.3.2.2.1.1.1.1.1.1.4 - Jump Model [Core]  <!-- UUID: ffdf5e70-fbf7-4883-be6a-c32081343625 -->
 
-$$
-\sigma_D^2 = \sum_{j,l=1}^m w_D^j w_D^l \sigma_D^j \sigma_D^l \rho_{D,jl}
-$$
+The jump model captures sudden large price moves that the diffusive model does not.
 
-###### A.3.2.2.1.1.1.1.1.1.6 - Correlation Between Asset Portfolio And Debt Portfolio [Core]  <!-- UUID: ae1dbcb9-828d-40c0-8ad8-96b3072dad4e -->
+Jumps in the price of each underlying are estimated on its full price history since 2017, or since the start of its trading history if later. A day is flagged as a jump day if its standardized residual exceeds 4 in absolute value under the robust iterative filter of Laurent, Lecourt and Palm. Jump sizes follow a double-exponential distribution with separate parameters for upward and downward jumps.
 
-The Correlation Between Asset Portfolio And Debt Portfolio $\rho_{UD}$ is calculated using the following formula:
+If an underlying has fewer than three jump days in one direction, it uses the jump distribution of its proxy for that direction, rescaled by the ratio of return standard deviations, with the rescaling capped at 2.5. The proxy of ETH is BTC, and the proxy of HYPE and of every other underlying is ETH. BTC has no proxy.
 
-$$
-\rho_{UD} = \frac{\sum_{i=1}^n \sum_{j=1}^m w_U^i w_D^j \sigma_V^i \sigma_D^j \rho_{VD,ij}}{\sqrt{\sigma_U^2 \sigma_D^2}}
-$$
+###### A.3.2.2.1.1.1.1.1.1.5 - Jump Volatility Feed [Core]  <!-- UUID: 434b29e4-46ca-4778-a7a9-4ed1402cfa90 -->
 
-###### A.3.2.2.1.1.1.1.1.1.7 - Weight Of Asset In Underlying Asset Portfolio [Core]  <!-- UUID: c614e705-59c8-40bd-aa15-c8d61c0ead4f -->
+After a large price jump, volatility tends to stay elevated. The jump volatility feed carries the effect of a jump into the volatility of the following days.
 
-The weight of asset $i$ in the underlying asset portfolio $w_U^i$ is calculated using the following formula:
+On a jump day, the conditional variance is updated with an effective standardized residual calculated as follows:
 
 $$
-w_U^i = \frac{\text{LT}_i V_0^i}{\sum_{k=1}^n \text{LT}_k V_0^k}
+z_{\text{eff}} = \text{sign}(z) \cdot \sqrt{(1 - \kappa) + \kappa \cdot z^2}
 $$
 
-###### A.3.2.2.1.1.1.1.1.1.8 - Weight Of Debt Instrument In Debt Portfolio [Core]  <!-- UUID: c5605290-8c64-4ed0-8fab-f2824488c4c9 -->
+Here $z$ is the standardized residual of the day, including the jump, and $\kappa$ is the jump feed parameter. The jump feed parameter is estimated by minimizing the QLIKE loss of one-day variance forecasts over the 14 days following each jump, pooled across underlyings with at least three jump days, and requires at least ten jump days in total. The same rule applies within the simulation.
 
-The weight of debt instrument $j$ in the debt portfolio $w_D^j$ is calculated using the following formula:
+###### A.3.2.2.1.1.1.1.1.1.6 - Cross-Asset Dependence [Core]  <!-- UUID: 0ad173c0-3452-448c-9374-e568e05488d9 -->
 
-$$
-w_D^j = \frac{D_0^j}{\sum_{l=1}^m D_0^l}
-$$
+Crypto prices tend to move together, especially in stress. The cross-asset dependence model captures how the prices of different assets move jointly.
 
-###### A.3.2.2.1.1.1.1.1.1.9 - Return On Asset [Core]  <!-- UUID: 9f322c61-92d7-4ff5-aa9b-523e124c8748 -->
+The diffusive shocks of all assets are coupled through a Student-t copula. The correlation matrix is estimated pairwise from Kendall's tau $\tau$ on the standardized residuals, converted as $\rho = \sin(\pi \tau / 2)$, and repaired to the nearest positive semi-definite matrix. The degrees of freedom of the copula are estimated by profile maximum likelihood.
 
-The Return On Asset $r_c^i$ of an asset $i$ is the yield earned for supplying the asset in the lending market.
+A day on which an underlying jumps is a common jump event if another underlying moves by at least 2.5 standard deviations in the same direction on that day. The simulation draws common jump events by replaying a historical common jump event in full, including the jump size of every participating asset. An underlying with no price history on the day of a replayed common jump event takes the move of its proxy on that day, rescaled as specified in [A.3.2.2.1.1.1.1.1.1.4 - Jump Model](ffdf5e70-fbf7-4883-be6a-c32081343625). Jumps on other days are drawn independently for each underlying.
 
-###### A.3.2.2.1.1.1.1.1.1.10 - Asset Yield [Core]  <!-- UUID: e0fea8fd-3925-463b-ab0d-3ff9fee1298d -->
+###### A.3.2.2.1.1.1.1.1.1.7 - Derivative Token Basis [Core]  <!-- UUID: 564a5e18-222f-4e5b-bd7e-97cf55a1ed5c -->
 
-The Asset Yield $r_s^i$ of an asset $i$ is the income yield of the asset and would include any dividends or interest paid by the asset and/or asset issuer, including staking rewards for yield-bearing assets.
+Wrapped, staked and other derivative tokens usually trade close to their underlying but can drift or depeg. The basis model captures the gap between such a token's price and its underlying.
 
-###### A.3.2.2.1.1.1.1.1.1.11 - Cost Of Debt [Core]  <!-- UUID: 5051029f-8e9c-4234-9951-c6a95fc0cddb -->
+The log-basis of a Peg or Accruing token against its underlying is modeled as a deterministic drift plus a mean-reverting autoregressive process with Student-t innovations and double-exponential depeg jumps. The basis is estimated on the last 365 days. Its standardized residuals enter the copula specified in [A.3.2.2.1.1.1.1.1.1.6 - Cross-Asset Dependence](0ad173c0-3452-448c-9374-e568e05488d9).
 
-The Cost Of Debt $r_d^j$ of a debt instrument $j$ is the interest rate on the debt.
+###### A.3.2.2.1.1.1.1.1.1.8 - Simulation Parameters [Core]  <!-- UUID: b9055127-5e60-4d20-9148-db44d2308b0a -->
 
-###### A.3.2.2.1.1.1.1.1.1.12 - Debt Yield [Core]  <!-- UUID: 022a0b3b-18db-4440-9868-be62ad2f6d47 -->
+The CORE model's simulation uses the following parameters:
 
-The Debt Yield $r_s^j$ of a debt instrument $j$ is the income yield on the debt asset. It includes any dividends or interest paid by the debt asset and/or debt asset issuer, including staking rewards for yield-bearing debt assets.
+- Number of scenarios: 10,000
+- Time horizon: 14 days
+- Time step: 1 day
+- Maximum daily volatility: 50%
 
-###### A.3.2.2.1.1.1.1.1.1.13 - Correlation Coefficient [Core]  <!-- UUID: 0663022c-c7bf-49db-800c-c186e9819455 -->
+Prices start from the last observed price of each asset.
 
-The correlation coefficient $\rho$ between two instruments is the correlation of block-weighted log returns of those assets over the last 365 days. In the documents herein, the correlation coefficient is followed by subscripts indicating the relevant instruments. For example, $\rho_{UD}$ is the correlation between the underlying asset portfolio $U$ and the debt portfolio $D$ as specified in [A.3.2.2.1.1.1.1.1.1.6 - Correlation Between Asset Portfolio And Debt Portfolio](ae1dbcb9-828d-40c0-8ad8-96b3072dad4e). The subscript may begin with $V$ or $D$ to indicate whether the relevant instruments are part of the asset portfolio or debt portfolio. For example, $\rho_{VD,ij}$ is the correlation coefficient between the asset $i$ and the debt instrument $j$.
+###### A.3.2.2.1.1.1.1.1.2 - Calculate Market Impact [Core]  <!-- UUID: 268bd2ef-adc3-466d-9772-ef6b0c233690 -->
 
-###### A.3.2.2.1.1.1.1.1.1.14 - Liquidation Threshold [Core]  <!-- UUID: ce774017-be30-4482-8df7-361875cb771d -->
+The second step is to calibrate the market impact of selling collateral. Order books are observed once a day and used to calibrate a market impact law. The simulation applies the market impact law, as specified in the documents herein.
 
-The Liquidation Threshold $LT_i$ is the value of the debt as a percentage of the collateral value at which the lender may liquidate the collateral to satisfy the debt.
+###### A.3.2.2.1.1.1.1.1.2.1 - Order Book Construction [Core]  <!-- UUID: 4650dd16-168e-4f7a-853d-942bef3d1d8f -->
 
-###### A.3.2.2.1.1.1.1.1.1.15 - Asset Value [Core]  <!-- UUID: 63b212be-2bde-43b3-ba61-7ebf9c442137 -->
+The bid order books of all observed venues are pooled into a single bid book per underlying, in USD notional. Wrapped and derivative tokens are mapped to the book of their underlying.
 
-The Asset Value $V_0^i$ of an asset $i$ is the market value of that asset.
+###### A.3.2.2.1.1.1.1.1.2.2 - Slippage [Core]  <!-- UUID: c18bf42b-e22a-41f7-8de9-7942b5912834 -->
 
-###### A.3.2.2.1.1.1.1.1.1.16 - Debt Value [Core]  <!-- UUID: 65032e2b-5da8-4fed-b893-20b18e13383b -->
-
-The Debt Value $D_0^i$ of a debt instrument is the notional value of the debt.
-
-###### A.3.2.2.1.1.1.1.1.1.17 - Time Horizon [Core]  <!-- UUID: 9dc1abf3-365b-4ed5-b4aa-fdbb9024e0e2 -->
-
-The Time Horizon $T$ is the time horizon in years over which the Probability Of Default is being estimated. The value of the $T$ parameter is `1`.
-
-###### A.3.2.2.1.1.1.1.1.2 - Calculate Loss Given Default [Core]  <!-- UUID: c9bd4928-d054-4e89-9a98-720c439b0db3 -->
-
-The second step is calculating the Loss Given Default $LGD$. $LGD$ is calculated using the following formula:
+The slippage of a sale of size $q$ is calculated by consuming the pooled bid book from the top until the size is filled:
 
 $$
-LGD = min(1 - \frac{(1 - LP) * (1 - S)}{LT}, 0)
+\text{slip}(q) = 1 - \frac{P(q)}{p_0}
 $$
 
-Here $min$ is the mathematical minimum function that returns the lower of the two specified parameters.
+Here $P(q)$ is the volume-weighted average execution price and $p_0$ is the top-of-book price.
 
-The parameters of this formula are specified in the subdocuments herein. All of these parameters should be specified as decimal numbers. For example, 3% should be specified as `0.03`.
+###### A.3.2.2.1.1.1.1.1.2.3 - Market Impact Law [Core]  <!-- UUID: 510ae254-d38f-4d18-bdd7-c84e70bf184c -->
 
-###### A.3.2.2.1.1.1.1.1.2.1 - Liquidation Penalty [Core]  <!-- UUID: bce9331b-04ca-4c50-9783-098739fc72c8 -->
-
-The Liquidation Penalty $LP$ is the contractually agreed upon liquidation penalty if the asset is liquidated to satisfy the debt.
-
-###### A.3.2.2.1.1.1.1.1.2.2 - Slippage [Core]  <!-- UUID: f2612a0d-6bf8-470b-b5b6-884567e1317b -->
-
-The Slippage $S$ is the estimated slippage for liquidating the entire position in one block. The estimated slippage should not exceed 25%.
-
-###### A.3.2.2.1.1.1.1.1.2.3 - Liquidation Threshold [Core]  <!-- UUID: f1d3990a-f398-454f-82ed-272052d1ad08 -->
-
-The Liquidation Threshold $LT$ is the value of the debt as a percentage of the collateral value at which the lender may liquidate the collateral to satisfy the debt.
-
-###### A.3.2.2.1.1.1.1.1.3 - Calculate Asset Correlation Coefficient [Core]  <!-- UUID: bbf43294-09c2-413a-b0a4-745cb72d1cd8 -->
-
-The third step is to calculate the Asset Correlation Coefficient $R$. $R$ is calculated as follows:
+The market impact of a sale of size $q$ is calculated as follows:
 
 $$
-R = a \times \left(1 - e^{-K \times PD}\right) + b \times \left(1 - \left(1 - e^{-K \times PD}\right)\right)
+I(q) = Y \cdot \sigma_d \cdot \left( \frac{q}{\text{ADV}} \right)^{\delta}
 $$
 
-Here $e$ is the base of the natural logarithm.
+Here $\sigma_d$ is the daily volatility, $\text{ADV}$ is the average daily volume, and $Y$ and $\delta$ are fitted daily to the slippage curve on a log-spaced grid of sale sizes. The exponent $\delta$ is not lower than 0.5.
 
-The parameters of this formula are specified in the subdocuments herein.
+###### A.3.2.2.1.1.1.1.1.2.4 - Impact Decay [Core]  <!-- UUID: bec080ef-5c72-4918-af97-25887a602afb -->
 
-###### A.3.2.2.1.1.1.1.1.3.1 - Lower Bound [Core]  <!-- UUID: 68c5da4f-9c4e-4206-a582-99be9833481f -->
+A fixed fraction of the market impact of each sale is permanent. The remainder decays exponentially with a fixed half-life as the order book refills.
 
-The Lower Bound $a$ is an estimate of the correlation between assets during "calm" periods. It is set of `0.13`.
+###### A.3.2.2.1.1.1.1.1.3 - Simulate Liquidations [Core]  <!-- UUID: 43d39bbe-98cf-46ac-817e-fd7b56ea2bfd -->
 
-###### A.3.2.2.1.1.1.1.1.3.2 - Upper Bound [Core]  <!-- UUID: 71136e6a-d0f5-443b-b834-40d39234e707 -->
+The third step is to simulate liquidations. In each scenario and on each day, every borrower position is marked to the simulated prices, and the liquidations that a rational liquidator would execute are executed, as specified in the documents herein.
 
-The Upper Bound $b$ is an estimate of the correlation between assets during "stressful" market environments. It is set to `0.33`.
+###### A.3.2.2.1.1.1.1.1.3.1 - Token Treatment [Core]  <!-- UUID: 5c3b2e67-def9-4be1-ab04-7cd4e604181d -->
 
-###### A.3.2.2.1.1.1.1.1.3.3 - Sensitivity Coefficient [Core]  <!-- UUID: 3b7924b2-1236-43cb-b0f0-ebe06f573b78 -->
+Each token held by a borrower is treated as follows:
 
-The Sensitivity Factor `K` is a tuning parameter indicating how quickly the correlations transition between $a$ and $b$. It is set to `10`.
+- A token with a simulated price path is marked to that path, can be seized, and is sold subject to market impact.
+- A stablecoin or savings wrapper is held at a constant USD value, is never seized, and is recovered at par.
+- A token with a simulated price path but no order book is unsellable and has zero recovery.
 
-###### A.3.2.2.1.1.1.1.1.4 - Calculate Capital Requirement Without Buffers [Core]  <!-- UUID: 152bc5d8-7642-424c-b5fc-9242479f705e -->
+###### A.3.2.2.1.1.1.1.1.3.2 - Close-Factor Regimes [Core]  <!-- UUID: 1a584c9e-3cba-4a35-b8dc-45ab5a4f3339 -->
 
-The fourth step is to calculate the Capital Requirement Without Buffers $K$. $K$ is calculated as follows:
-
-$$
-K = \left[ LGD \times N\left( \frac{N^{-1}(PD) + \sqrt{R} \cdot N^{-1}(0.999)}{\sqrt{1-R}} \right) - PD \times LGD \right]
-$$
-
-Here $N$ is the cumulative normal probability distribution function and $N^{-1}$ is the inverse cumulative normal probability distribution function.
-
-###### A.3.2.2.1.1.1.1.1.5 - Calculate Required Risk Capital [Core]  <!-- UUID: fc471b5a-6741-4f50-aa69-302a34479526 -->
-
-The final step is to calculate the Instance Financial RRC $RRC$. $RRC$ is calculated as follows:
+In isolated-pair lending markets, a liquidation repays the debt required to restore the position to its liquidation threshold:
 
 $$
-\text{RRC} = K \times \frac{1}{CR} \times \text{EAD} \times \text{ECR}
+R_{\text{req}} = \frac{LT \cdot CV - D}{LT \cdot (1 + b) - 1}
 $$
 
-The parameters of this formula are specified in the subdocuments herein.
+Here $LT$ is the liquidation threshold, $CV$ is the collateral value, $D$ is the debt, and $b$ is the liquidation bonus.
 
-###### A.3.2.2.1.1.1.1.1.5.1 - Capital Ratio [Core]  <!-- UUID: 4a1d377d-eb0e-481a-a447-9ff3630b8787 -->
+In cross-margined lending markets, including Aave and SparkLend, a liquidation may repay 50% of the debt if the health factor is above 0.95, and 100% of the debt if the health factor is at or below 0.95.
 
-The Capital Ratio $CR$ is the capital ratio without additional buffers. It is set to `8.75%`.
+###### A.3.2.2.1.1.1.1.1.3.3 - Liquidator Profitability Constraint [Core]  <!-- UUID: 89532484-254f-4660-8a9f-9be0a9192346 -->
 
-###### A.3.2.2.1.1.1.1.1.5.2 - Exposure At Default [Core]  <!-- UUID: 49ed449e-6caf-4b70-9b9f-eef294f80c0e -->
+A liquidation is executed only if it is profitable for the liquidator after the liquidation bonus, swap fee, slippage, and gas cost:
 
-The Exposure At Default $EAD$ is the total amount of funds from the Allocation System that have been deployed into the decentralized lending protocol.
+$$
+(1 - f - \text{slip}) \cdot (1 + b) \cdot R_{\text{req}} - R_{\text{req}} - \text{gas} \geq 0
+$$
 
-###### A.3.2.2.1.1.1.1.1.5.3 - Effective Capital Ratio [Core]  <!-- UUID: 3b4c7006-0bb1-4885-9c57-e97abf3d59e9 -->
+Here $f$ is the swap fee. If the constraint is not met, the position is not liquidated on that day and carries into the next day.
 
-The Effective Capital Ratio $ECR$ is the capital ratio included additional capital buffers established by Sky Governance as part of the Risk Framework. There are currently no additional capital buffers so the $ECR$ is equal to the $CR$, which is `8.75%`.
+###### A.3.2.2.1.1.1.1.1.3.4 - Cross-Protocol Liquidation Pressure [Core]  <!-- UUID: 2a4f3b18-176d-4116-a369-84e309762923 -->
+
+For each collateral asset, a liquidation wall is constructed: the total collateral across all surveyed lending protocols that becomes liquidatable at each level of price decline. In each scenario, the liquidation wall is converted into a daily sell volume that consumes the order book before the liquidations of the lending market are executed.
+
+The contribution of the lending market itself is subtracted from the liquidation wall. A position contributes to the liquidation wall only if its debt is predominantly outside the token family of its collateral.
+
+If no liquidation wall is available for an asset, a conservative envelope is applied instead. The mode applied to each lending market must be disclosed, as specified in [A.3.2.2.1.1.1.1.1.8 - Disclosure](304deaf7-bf69-413e-ad46-9b8da4b10c37).
+
+###### A.3.2.2.1.1.1.1.1.4 - Calculate Bad Debt At Horizon [Core]  <!-- UUID: e512ca05-d258-4381-9739-f47f150e8fe0 -->
+
+The fourth step is to calculate bad debt at the end of the time horizon specified in [A.3.2.2.1.1.1.1.1.1.8 - Simulation Parameters](b9055127-5e60-4d20-9148-db44d2308b0a). For each scenario $s$ and each position $w$ whose health factor is below 1 at the end of the time horizon, the bad debt is calculated as follows:
+
+$$
+\text{BadDebt}(s, w) = \max\left(0, D_{\text{rem}} - C_{\text{rem}}\right)
+$$
+
+Here $D_{\text{rem}}$ is the remaining debt and $C_{\text{rem}}$ is the remaining collateral, marked to the simulated price at the end of the time horizon. No slippage is applied at the end of the time horizon.
+
+###### A.3.2.2.1.1.1.1.1.5 - Calculate Capital Ratio Requirement [Core]  <!-- UUID: e510ea1c-2ef6-4922-b2bb-0e350ff49ef8 -->
+
+The fifth step is to calculate the CORE CRR. For each daily run, the CRR of the lending market is the Expected Shortfall at the confidence level specified in [A.3.2.2.1.1.1.1.1.5.1 - Confidence Level](c15820d0-938a-4c37-8017-994eef623f68) of the ratio of total bad debt to the total supply of the lending market, across the scenarios. The total bad debt in a scenario is the sum over all positions of the bad debt calculated in [A.3.2.2.1.1.1.1.1.4 - Calculate Bad Debt At Horizon](e512ca05-d258-4381-9739-f47f150e8fe0). Bad debt is shared among the suppliers of a lending market in proportion to their supply, so the Prime Agent bears this ratio on its Exposure At Default, as specified in [A.3.2.2.1.1.1.1.1.6 - Calculate Required Risk Capital](fc471b5a-6741-4f50-aa69-302a34479526). The CORE CRR is the average of the daily CRRs, as specified in [A.3.2.2.1.1.1.1.1.5.2 - Smoothing](c6abf9bb-0963-4b58-b8a2-c85db563200b):
+
+$$
+\text{CORE CRR} = \overline{\text{ES}_{\alpha,\, s}\left( \frac{\sum_{w} \text{BadDebt}(s, w)}{\text{Supply}} \right)}
+$$
+
+###### A.3.2.2.1.1.1.1.1.5.1 - Confidence Level [Core]  <!-- UUID: c15820d0-938a-4c37-8017-994eef623f68 -->
+
+The confidence level $\alpha$ of the Expected Shortfall is the confidence level specified in [A.3.2.1.1.4.1 - Introduction](622580fb-1153-4ef7-8196-4e643f2178b7).
+
+###### A.3.2.2.1.1.1.1.1.5.2 - Smoothing [Core]  <!-- UUID: c6abf9bb-0963-4b58-b8a2-c85db563200b -->
+
+The CORE CRR is the equally weighted average of the CRRs of the daily runs over the last 30 days. If fewer than 30 daily runs are available for a lending market, the average is taken over the available runs.
+
+###### A.3.2.2.1.1.1.1.1.5.3 - Morpho Vaults [Core]  <!-- UUID: e6515007-8cad-492a-9611-5c3b2de45a42 -->
+
+The CORE CRR of a Morpho vault is the exposure-weighted average of the CORE CRRs of the markets to which the vault allocates. An idle market, which has no collateral asset and a liquidation loan-to-value of zero, has a CORE CRR of 0%. If any other market to which the vault allocates has no CORE CRR, the CORE CRR of the vault is unavailable, as specified in [A.3.2.2.1.1.1.1.1.5.4 - Unavailable CORE CRR](68880426-1981-4ad0-919e-8d8b7114f534).
+
+###### A.3.2.2.1.1.1.1.1.5.4 - Unavailable CORE CRR [Core]  <!-- UUID: 68880426-1981-4ad0-919e-8d8b7114f534 -->
+
+A CORE CRR is unavailable for an allocation if the CORE model does not price it, or if its latest CORE CRR is more than three days old.
+
+###### A.3.2.2.1.1.1.1.1.6 - Calculate Required Risk Capital [Core]  <!-- UUID: fc471b5a-6741-4f50-aa69-302a34479526 -->
+
+The final step is to calculate the Instance Financial RRC. It is calculated as follows:
+
+$$
+\text{RRC} = \text{CRR} \times \text{EAD} \times \text{CBM}
+$$
+
+Here $\text{CRR}$ is the CORE CRR. The other parameters of this formula are specified in the subdocuments herein.
+
+###### A.3.2.2.1.1.1.1.1.6.1 - Exposure At Default [Core]  <!-- UUID: 49ed449e-6caf-4b70-9b9f-eef294f80c0e -->
+
+The Exposure At Default $EAD$ is the amount the Prime Agent has supplied to the lending market from the Allocation System. For SparkLend, the exposure is measured per reserve.
+
+###### A.3.2.2.1.1.1.1.1.6.2 - Capital Buffer Multiplier [Core]  <!-- UUID: 3b4c7006-0bb1-4885-9c57-e97abf3d59e9 -->
+
+The Capital Buffer Multiplier $CBM$ reflects additional capital buffers established by Sky Governance as part of the Risk Framework. There are currently no additional capital buffers, so the $CBM$ is `1`.
+
+###### A.3.2.2.1.1.1.1.1.7 - Model Recalibration [Core]  <!-- UUID: c2ce2867-2364-438b-ad55-bbf9d39e7187 -->
+
+The parameters of the CORE model that are estimated from data, including the parameters of the diffusive model, the jump model, the jump feed parameter, the copula, and the market impact law, are re-estimated as part of the daily run. A change in the CORE CRR caused by re-estimation is a change in market or external variables under [A.3.2.2.6.1 - Updates Due To Changed Market Parameters](86134cd1-f754-4637-8796-f239ec00e434).
+
+A change to the specification of the CORE model, including the candidate models, the time horizon, the confidence level, the smoothing, the token treatment, or any other fixed parameter or rule of the model, such as the market impact decay, the conservative envelope, or the venues and lending protocols it observes, is a change in methodology under [A.3.2.2.6.2 - Updates Due To Changed Methodology Or Governance Parameters](088cba75-a83b-4f85-8923-d98c36ff8714).
+
+###### A.3.2.2.1.1.1.1.1.8 - Disclosure [Core]  <!-- UUID: 304deaf7-bf69-413e-ad46-9b8da4b10c37 -->
+
+The Core Council Risk Advisor must publish, as specified in [A.3.2.2.1.1.1.1.5 - Reference Implementation](e96da090-34ff-4445-a1d3-22cc69be2e51), for each lending market, the CORE CRR, the date of the latest daily run, the number of daily runs included in the average, whether the liquidation wall or the conservative envelope was applied, and whether the CORE CRR was set by the Core Council Risk Advisor in its best judgment because a token has insufficient price history. The published values must be updated with each daily run.
 
 ###### A.3.2.2.1.1.1.1.2 - Covered Protocols [Core]  <!-- UUID: 881a9eee-1d05-4394-b0eb-cad2f9c1b181 -->
 
-The calculation of Instance Financial RRC for lending markets is applicable to the following protocols:
+The calculation of Instance Financial RRC for lending markets is applicable to the following protocols and lending arrangements:
 
 - Aave v2
 - Aave v3
 - SparkLend
 - Morpho
 - Maple
+- Offchain lending through Anchorage Digital
+- Galaxy Warehouse
 
 The application by a Prime Agent of the Risk Framework for lending markets to any protocols not listed above must be approved by the Core Executor Agents. The Core Executor Agents shall consult with the Core Council Risk Advisor in making this determination. Any such approval must be posted to the Sky Forum under the category for the Prime Agent.
 
@@ -689,62 +726,25 @@ The documents herein define exceptions to the calculation of Instance Financial 
 
 ###### A.3.2.2.1.1.1.1.3.1 - Maple [Core]  <!-- UUID: d3000c93-d5d5-4a9e-b8c7-484aa3d16633 -->
 
-The Instance Financial CRR for Maple SyrupUSDC is 3%.
+The CRR for Maple SyrupUSDC is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 The maximum exposure a Prime Agent may have to Maple SyrupUSDC will be specified in a future iteration of the Atlas.
 
-###### A.3.2.2.1.1.1.1.3.2 - Fluid [Core]  <!-- UUID: ef7403c9-8663-4759-b5aa-9496eca1f475 -->
+###### A.3.2.2.1.1.1.1.3.2 - Kamino [Core]  <!-- UUID: 836668a9-235b-458d-80fa-91a9d08c84b4 -->
 
-The Instance Financial CRR for Fluid is 3% of the amount of funds supplied to Fluid that are borrowed.
-
-###### A.3.2.2.1.1.1.1.3.3 - Ethena-Related Assets [Core]  <!-- UUID: e831249e-f81a-496a-b9b9-17229c2683dd -->
-
-The portion of exposure to lending markets that is backed by Ethena-related assets is not subject to the standard Instance Financial RRC calculation. Instead, an alternative calculation method applies: the Instance Financial CRR for indirect Ethena exposure through lending markets should be applied for this portion. See [A.3.2.2.1.1.1.2.1 - Near-Term Treatment](92727d50-1ca0-48a9-93a0-0e504e845654). This portion of exposure is calculated based on the proportional debt amount backed by Ethena-related assets, weighted by the collateral amount times liquidation threshold.
-
-###### A.3.2.2.1.1.1.1.3.4 - Aave And SparkLend [Core]  <!-- UUID: 5ac25db9-6567-4b83-88a2-59e295db6ed8 -->
-
-Because Aave and SparkLend liquidate a maximum of 50% of a user’s position, the Slippage parameter for Aave and SparkLend should be the estimated slippage for liquidating half of the position in one block. See [A.3.2.2.1.1.1.1.1.2.2 - Slippage](f2612a0d-6bf8-470b-b5b6-884567e1317b).
-
-###### A.3.2.2.1.1.1.1.3.5 - Kamino [Core]  <!-- UUID: 836668a9-235b-458d-80fa-91a9d08c84b4 -->
-
-The CRR for Kamino is:
-
-- 4.98% for USDG on JLP market
-- 4.94% for USDC on JLP market
-- 4.91% for USDT on JLP market
-- 4.87% for PYUSD on JLP market
-- 1.60% for USDG on Main market
-- 1.58% for USDC on Main market
-- 1.48% for EURC on Main market
-- 0.91% for PYUSD on Main market
-- 0.78% for USDT on Main market
-- 0.77% for USDS on Main market
-- 2.12% for USDC on Maple market
-- 0.75% for USDS on Maple market
+The CRR for Kamino is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 The maximum exposure a Prime Agent may have to Kamino may not exceed 25,000,000 USDS.
 
-###### A.3.2.2.1.1.1.1.3.6 - Drift [Core]  <!-- UUID: 05036471-be13-42e6-b278-7ae128de708b -->
+###### A.3.2.2.1.1.1.1.3.3 - Drift [Core]  <!-- UUID: 05036471-be13-42e6-b278-7ae128de708b -->
 
-The CRR for Drift is:
-
-- 3.51% for USDe on Main market
-- 3.49% for USDC on Main market
-- 2.67% for EURC on Main market
-- 2.26% for sUSDe on Main market
-- 2.24% for USDY on Main market
-- 1.90% for USDT on Main market
-- 1.84% for AUSD on Main market
-- 1.82% for syrupUSDC on Main market
-- 1.59% for PYUSD on Main market
-- 1.55% for USDS on Main market
-- 1.52% for USDC on JLP market
+The CRR for Drift is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 The maximum exposure a Prime Agent may have to Drift may not exceed 25,000,000 USDS.
 
-###### A.3.2.2.1.1.1.1.3.7 - Anchorage [Core]  <!-- UUID: 3f49b256-b18d-4a2a-b5a9-f55318455a3c -->
+###### A.3.2.2.1.1.1.1.3.4 - Anchorage [Core]  <!-- UUID: 3f49b256-b18d-4a2a-b5a9-f55318455a3c -->
 
-Offchain lending through Anchorage Digital has a CRR of 3%. The maximum exposure is 500,000,000 USD. The terms of this offchain lending must conform to the following specifications:
+The CRR for offchain lending through Anchorage Digital is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). The maximum exposure is 500,000,000 USD. The terms of this offchain lending must conform to the following specifications:
 
 - Collateral Asset: Native BTC
 - Initial LTV: 80% (125% collateralization ratio)
@@ -753,34 +753,28 @@ Offchain lending through Anchorage Digital has a CRR of 3%. The maximum exposure
 - Liquidation LTV: 90% (111.1% collateralization ratio)
 - Maturity Date: Approximately 6-month duration
 
-###### A.3.2.2.1.1.1.1.3.8 - Morpho Vaults [Core]  <!-- UUID: 6cef23c7-aaae-493d-bd76-a2909c25970a -->
+###### A.3.2.2.1.1.1.1.3.5 - Morpho Vaults [Core]  <!-- UUID: 6cef23c7-aaae-493d-bd76-a2909c25970a -->
 
 The documents herein define the Instance Financial CRR applied to specific Morpho vault allocations.
 
-###### A.3.2.2.1.1.1.1.3.8.1 - Morpho Grove x Steakhouse High Yield USDC Vault [Core]  <!-- UUID: f3df0565-407c-43bb-9b3e-52bbc5223a26 -->
+###### A.3.2.2.1.1.1.1.3.5.1 - Morpho Grove x Steakhouse High Yield USDC Vault [Core]  <!-- UUID: f3df0565-407c-43bb-9b3e-52bbc5223a26 -->
 
-The CRRs for the following market allocations in the vault are:
+The CRR for the following market allocation in the vault is:
 
-- PT-USDe / USDC – LLTV: 91.5%
-    - CRR = 4%
-- PT-sUSDe / USDC – LLTV: 91.5%
-    - CRR = 4%
-- PT-cUSD0 / USDC – LLTV: 91.5%
-    - CRR = 1%
 - mF-One / USDC – LLTV: 91.5%
     - CRR = 100%
 
-###### A.3.2.2.1.1.1.1.3.8.2 - Noncompliant Morpho Vault Allocations [Core]  <!-- UUID: 20aa9663-214b-46f5-8b37-53be387b996b -->
+###### A.3.2.2.1.1.1.1.3.5.2 - Noncompliant Morpho Vault Allocations [Core]  <!-- UUID: 20aa9663-214b-46f5-8b37-53be387b996b -->
 
 Following the deadline specified in [A.2.2.10.1.1.1.3.5 - Transition And Compliance](41824fb1-a4e0-4f58-9095-0b3e646fb42c), the Instance Financial CRR for any allocation to a Morpho vault that does not comply with [A.2.2.10.1.1.1.3 - Morpho Vault Curation Framework](915a36c0-754c-41f9-ada1-2fec0816f7b8) is 100%.
 
-###### A.3.2.2.1.1.1.1.3.9 - Uniswap V3 [Core]  <!-- UUID: 200cd606-26e9-427e-b965-976e7140a976 -->
+###### A.3.2.2.1.1.1.1.3.6 - Uniswap V3 [Core]  <!-- UUID: 200cd606-26e9-427e-b965-976e7140a976 -->
 
-Allocation to the AUSD / USDC Uniswap v3 pool via FalconX on Monad has a CRR of 3%. Total combined FalconX allocations must not exceed 100,000,000 USDS.
+The CRR for an allocation to the AUSD / USDC Uniswap v3 pool via FalconX on Monad is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). Total combined FalconX allocations must not exceed 100,000,000 USDS.
 
-###### A.3.2.2.1.1.1.1.3.10 - Galaxy Warehouse [Core]  <!-- UUID: edbd7845-ac1e-4a48-a725-89632e225849 -->
+###### A.3.2.2.1.1.1.1.3.7 - Galaxy Warehouse [Core]  <!-- UUID: edbd7845-ac1e-4a48-a725-89632e225849 -->
 
-The Instance Financial CRR for Galaxy Warehouse is 2%. The maximum exposure is 1,000,000,000 USD.
+The CRR for Galaxy Warehouse is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). The maximum exposure is 1,000,000,000 USD.
 
 ###### A.3.2.2.1.1.1.1.4 - Unauthorized Exposures [Core]  <!-- UUID: 6a103b6f-53ef-4666-870c-92cfbff6d099 -->
 
@@ -788,193 +782,15 @@ An underlying asset of a lending market in which a Prime Agent has invested that
 
 ###### A.3.2.2.1.1.1.1.5 - Reference Implementation [Core]  <!-- UUID: e96da090-34ff-4445-a1d3-22cc69be2e51 -->
 
-A reference implementation of the calculation of Instance Financial RRC for lending markets is included herein.
+The reference implementation of the CORE model specified in [A.3.2.2.1.1.1.1.1 - Process For Calculating Instance Financial RRC](0442fb55-5abb-4fa8-8f50-9a6f0bf6b86f) is the software, maintained by the Core Council Risk Advisor, that implements the CORE model. The Core Council Risk Advisor publishes the CORE CRRs and the data from model runs and calibrations at https://core.blockanalitica.com/. The reference implementation itself is not yet public and will be published as open source at a future date.
 
-```python
-import math
+Each version of the reference implementation must be published together with the date from which it applies.
 
-from scipy.stats import norm
+The CORE CRR of an allocation is the CORE CRR calculated and published in the daily run of the reference implementation.
 
-# Constants
-RISK_FREE_RATE = 0.04  # SOFR
-TIME_HORIZON = 1  # 1 year
+The Atlas establishes the constraints that the reference implementation must satisfy. The Core Council Risk Advisor must ensure that each version of the reference implementation satisfies them. Any aspect of the CORE model that the Atlas does not constrain is at the discretion of the Core Council Risk Advisor, who may change it in a new version of the reference implementation. Changing a constraint is a change in methodology as specified in [A.3.2.2.1.1.1.1.1.7 - Model Recalibration](c2ce2867-2364-438b-ad55-bbf9d39e7187).
 
-
-class FinancialRRCModel:
-    def __init__(self):
-        # For demo purposes, we hardcode a dummy correlation map
-        self.token_correlation_map = {
-            "TOKENA": {"TOKENB": 0.5},
-            "TOKENB": {"TOKENA": 0.5},
-        }
-
-    def _calculate_effective_volatility(self, list_1, list_2):
-        """
-        Calculate the effective variance between two sets of positions.
-        """
-        effective_variance = 0.0
-        for sym1, pos1 in list_1.items():
-            for sym2, pos2 in list_2.items():
-                if sym1 == sym2:
-                    corr = 1.0
-                else:
-                    corr = self.token_correlation_map.get(sym1, {}).get(
-                        sym2, self.token_correlation_map.get(sym2, {}).get(sym1, 0.0)
-                    )
-                effective_variance += (
-                    pos1["share"]
-                    * pos2["share"]
-                    * pos1["volatility_30d"]
-                    * pos2["volatility_30d"]
-                    * corr
-                )
-        return effective_variance
-
-    def _estimate_rrc_for_position(self, wallet_data):
-        """
-        Estimate the required-risk capital (RRC) for a given wallet_data dict.
-        """
-        # 1) compute effective volatilities
-        var_coll = self._calculate_effective_volatility(
-            wallet_data["collateral_positions"],
-            wallet_data["collateral_positions"],
-        )
-        var_debt = self._calculate_effective_volatility(
-            wallet_data["debt_positions"],
-            wallet_data["debt_positions"],
-        )
-        vol_coll = math.sqrt(var_coll)
-        vol_debt = math.sqrt(var_debt)
-
-        # 2) correlation collateral↔debt
-        cov_cd = self._calculate_effective_volatility(
-            wallet_data["collateral_positions"],
-            wallet_data["debt_positions"],
-        )
-        corr_cd = cov_cd / (vol_coll * vol_debt) if vol_coll * vol_debt > 0 else 0.0
-
-        # 3) drift terms
-        eff_coll_rate = sum(
-            p["share"] * p["supply_apy_30d"]
-            for p in wallet_data["collateral_positions"].values()
-        )
-        eff_borrow_rate = sum(
-            p["share"] * p["borrow_apy_30d"]
-            for p in wallet_data["debt_positions"].values()
-        )
-        eff_stake_rate = sum(
-            p["share"] * p["staking_apy_30d"]
-            for p in wallet_data["collateral_positions"].values()
-        )
-
-        drift_cd = (
-            eff_coll_rate + eff_stake_rate - eff_borrow_rate + (var_debt - var_coll) / 2
-        )
-
-        vol_cd = math.sqrt(
-            max(var_coll + var_debt - 2 * corr_cd * vol_coll * vol_debt, 0)
-        )
-
-        # 4) Black-Cox inputs
-        a = (drift_cd - vol_cd**2 / 2) / (vol_cd**2) if vol_cd > 0 else 0.0
-        L = wallet_data["collateral_usd_lt"]
-        D = wallet_data["debt_usd"]
-        log_term = math.log(L / D) if L > 0 and D > 0 else float("-inf")
-        denom = vol_cd * math.sqrt(TIME_HORIZON) if vol_cd > 0 else 1e-10
-
-        d1 = (log_term + (drift_cd - vol_cd**2 / 2) * TIME_HORIZON) / denom
-        d2 = (log_term - (drift_cd - vol_cd**2 / 2) * TIME_HORIZON) / denom
-
-        # 5) Probability of Default
-        try:
-            pd = norm.cdf(-d1) + norm.cdf(-d2) * (L / D) ** (-2 * a)
-        except OverflowError:
-            pd = 1.0
-        pd = max(0.0, min(pd, 1.0))
-
-        # 6) Loss Given Default
-        recovery = sum(
-            p["share"]
-            * (1 - p["liquidation_penalty"])
-            * (1 - p["slippage"])
-            / p["liquidation_threshold"]
-            for p in wallet_data["collateral_positions"].values()
-        )
-        lgd = max(0.0, min(1 - recovery, 1.0))
-
-        # 7) Exposure at Default
-        ead = sum(
-            debt["debt_usd"]
-            * math.exp((RISK_FREE_RATE + debt["borrow_apy_30d"]) * TIME_HORIZON)
-            for debt in wallet_data["debt_positions"].values()
-        )
-
-        # 8) Asset Correlation Coefficient
-        a_acc, b_acc, c_acc = 0.13, 10, 0.33
-        exp_term = math.exp(-b_acc * pd)
-        acc = a_acc * (1 - exp_term) / (1 - math.exp(-b_acc)) + c_acc * (
-            1 - (1 - exp_term) / (1 - math.exp(-b_acc))
-        )
-
-        # 9) Credit risk weight
-        default_threshold = (
-            norm.ppf(max(pd, 1e-10)) + math.sqrt(acc) * norm.ppf(0.999)
-        ) / math.sqrt(1 - acc)
-        credit_risk = max(lgd * norm.cdf(default_threshold) - lgd * pd, 0)
-
-        # 10) RRC
-        rrc = credit_risk * ead
-        return rrc
-
-
-# -------- DEMO USAGE --------
-
-if __name__ == "__main__":
-    # 1) Build a dummy wallet_data structure
-    wallet_data = {
-        "collateral_positions": {
-            "TOKENA": {
-                "share": 0.6,
-                "volatility_30d": 0.2,
-                "supply_apy_30d": 0.05,
-                "staking_apy_30d": 0.02,
-                "liquidation_penalty": 0.1,
-                "liquidation_threshold": 0.8,
-                "slippage": 0.01,
-            },
-            "TOKENB": {
-                "share": 0.4,
-                "volatility_30d": 0.25,
-                "supply_apy_30d": 0.04,
-                "staking_apy_30d": 0.015,
-                "liquidation_penalty": 0.12,
-                "liquidation_threshold": 0.85,
-                "slippage": 0.015,
-            },
-        },
-        "debt_positions": {
-            "TOKENA": {
-                "share": 0.7,
-                "volatility_30d": 0.2,
-                "borrow_apy_30d": 0.06,
-                "debt_usd": 100_000,
-            },
-            "TOKENB": {
-                "share": 0.3,
-                "volatility_30d": 0.25,
-                "borrow_apy_30d": 0.07,
-                "debt_usd": 50_000,
-            },
-        },
-        "collateral_usd_lt": 200_000,
-        "debt_usd": 150_000,
-    }
-
-    # 2) Instantiate and run
-    model = FinancialRRCModel()
-    rrc = model._estimate_rrc_for_position(wallet_data)
-    print(f"Estimated Required Risk Capital (RRC): ${rrc:,.2f}")
-```
+Each daily run must be reproducible: rerunning it with the same inputs and the same random seed must produce the same result. The random seed of each run is set by a rule published with the reference implementation. The inputs and outputs of each daily run must be published, except third-party data whose license does not permit publication, which must be identified by source and retained by the Core Council Risk Advisor.
 
 ###### A.3.2.2.1.1.1.2 - Perpetual Positions [Core]  <!-- UUID: 69fac7fa-6168-4b74-99cc-28b557826556 -->
 
@@ -982,7 +798,7 @@ The implementation of the model for perpetual positions will be specified in a f
 
 ###### A.3.2.2.1.1.1.2.1 - Near-Term Treatment [Core]  <!-- UUID: 92727d50-1ca0-48a9-93a0-0e504e845654 -->
 
-In the near term pending development of the implementation of the model for perpetual positions, the Instance Financial CRRs specified in the documents herein will apply.
+In the near term pending development of the implementation of the model for perpetual positions, the treatment specified in the documents herein will apply.
 
 ###### A.3.2.2.1.1.1.2.1.1 - Ethena [Core]  <!-- UUID: f999239e-8676-4772-b201-2e00920b2bfb -->
 
@@ -990,79 +806,27 @@ The near-term treatment for Ethena is specified in the documents herein.
 
 ###### A.3.2.2.1.1.1.2.1.1.1 - Ethena Capital Ratio Requirement [Core]  <!-- UUID: 7ce05a43-e3ec-4c54-a11e-30e56526cfdd -->
 
-Ethena Exposures consist of Direct Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.1 - Direct Ethena Exposures](e0fa035c-e8f3-4cd2-8ca1-a6afbd1825eb)), Indirect Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.2 - Indirect Ethena Exposures](d549b42d-a62e-4a5c-98a8-0ddc72aa6a67)), and Pendle Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.3 - Pendle Ethena Exposures](4094c159-9132-454a-81be-361a461b5098)). The Instance Financial CRR for Ethena Exposures is specified in the documents herein.
+Ethena Exposures consist of Direct Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.1 - Direct Ethena Exposures](e0fa035c-e8f3-4cd2-8ca1-a6afbd1825eb)), Indirect Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.2 - Indirect Ethena Exposures](d549b42d-a62e-4a5c-98a8-0ddc72aa6a67)), and Pendle Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.3 - Pendle Ethena Exposures](4094c159-9132-454a-81be-361a461b5098)). The CRR for Ethena Exposures is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870), except where the documents herein require a 100% CRR.
 
 ###### A.3.2.2.1.1.1.2.1.1.1.1 - Direct Ethena Exposures [Core]  <!-- UUID: e0fa035c-e8f3-4cd2-8ca1-a6afbd1825eb -->
 
-Direct Ethena Exposures are exposures from directly holding USDe and sUSDe. Direct Ethena Exposures have a 3% Instance Financial CRR.
+Direct Ethena Exposures are exposures from directly holding USDe and sUSDe.
 
 ###### A.3.2.2.1.1.1.2.1.1.1.2 - Indirect Ethena Exposures [Core]  <!-- UUID: d549b42d-a62e-4a5c-98a8-0ddc72aa6a67 -->
 
-Indirect Ethena Exposures are exposures from lending against Ethena related assets through lending markets. Indirect Ethena Exposures have Instance Financial CRR as specified in the documents herein.
+Indirect Ethena Exposures are exposures from lending against Ethena related assets through lending markets.
 
-For Indirect Ethena Exposure through lending markets, only the portion of the exposure to the lending market that is backed by Ethena related assets is subject to the Instance Financial CRR specified in the documents herein. The Instance Financial CRR for the remaining portion of the exposure is calculated based on the nature of the assets backing the exposure.
-
-###### A.3.2.2.1.1.1.2.1.1.1.2.1 - Lending Ethena Related Assets Against Ethena Related Collateral [Core]  <!-- UUID: cfa615fb-9927-4059-873a-7c824a517835 -->
-
-For Ethena related assets lent against Ethena related collateral (e.g. lending USDe or sUSDe against PT-USDe or PT-sUSDe), the Instance Financial CRR is 3%.
-
-###### A.3.2.2.1.1.1.2.1.1.1.2.2 - Lending Non-Ethena Related Assets Against Ethena Related Collateral [Core]  <!-- UUID: dadc95a6-c8ef-4abb-b9a5-d51bf2c0bf29 -->
-
-For non-Ethena related assets lent against Ethena related collateral (e.g. lending USDC against PT-USDe or PT-sUSDe), the Instance Financial CRR is 4%.
+For Indirect Ethena Exposure through lending markets, only the portion of the exposure to the lending market that is backed by Ethena related assets is an Indirect Ethena Exposure. This portion of exposure is calculated based on the proportional debt amount backed by Ethena-related assets, weighted by the collateral amount times liquidation threshold.
 
 ###### A.3.2.2.1.1.1.2.1.1.1.3 - Pendle Ethena Exposures [Core]  <!-- UUID: 4094c159-9132-454a-81be-361a461b5098 -->
 
-Pendle Ethena Exposures are exposures from directly holding PT-USDe or PT-sUSDe. The Instance Financial CRR for Pendle Ethena Exposures is specified in the documents herein.
+Pendle Ethena Exposures are exposures from directly holding PT-USDe or PT-sUSDe. The documents herein define the cases in which Pendle Ethena Exposures require a 100% CRR.
 
 ###### A.3.2.2.1.1.1.2.1.1.1.3.1 - Maturity Greater Than Six Months [Core]  <!-- UUID: ee9246d9-7500-4cd6-a934-0d2312d9e2a6 -->
 
 Pendle Ethena Exposures with more than six (6) months to maturity require 100% Instance Total CRR.
 
-###### A.3.2.2.1.1.1.2.1.1.1.3.2 - Maturity Less Than Or Equal To Six Months [Core]  <!-- UUID: 6ed19cc0-5447-4df9-a9c1-45c8730f5f44 -->
-
-Pendle Ethena Exposures with less than or equal to six (6) months to maturity have Instance Financial CRR calculated as follows:
-
-`Instance Financial CRR = initialValue - ((currentTime - startTime) * decayRatePerSecond)`
-
-The parameters of this formula are defined in the documents herein.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.1 - Initial Value [Core]  <!-- UUID: 5d2d2430-2fd5-4418-a688-e8f091eb44b9 -->
-
-The Initial Value `initialValue` is the Instance Financial CRR when the PT has exactly six (6) months to maturity. The `initialValue` is 10%.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.2 - Current Time [Core]  <!-- UUID: 340be283-72fe-4b51-9d75-d7f3c28fdab2 -->
-
-The Current Time `currentTime` is the timestamp of the current Ethereum block.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.3 - Start Time [Core]  <!-- UUID: 461eef24-5b4d-44b2-8281-a8c86bc4bc40 -->
-
-The Start Time `startTime` is the timestamp of the block exactly six (6) months before the expiration timestamp of the PT.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.4 - Decay Rate Per Second [Core]  <!-- UUID: cda560ff-5b25-44e1-bad4-e6ccfefdf7eb -->
-
-The Decay Rate Per Second `decayRatePerSecond` is calculated as follows:
-
-`decayRatePerSecond = totalDecay / totalDuration`
-
-The parameters of this formula are defined in the documents herein.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.4.1 - Total Decay [Core]  <!-- UUID: c5530d25-b8ef-4ebe-9b38-7b2a29014ff3 -->
-
-The Total Decay `totalDecay` is equal to the Initial Value minus the Final Value.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.4.1.1 - Final Value [Core]  <!-- UUID: 900ecd08-64b7-4f37-8539-f4e822f11d98 -->
-
-The Final Value is the Instance Financial CRR when the PT is at maturity. Since the PT is convertible into the underlying asset at this point it is equal to the Instance Financial CRR for Direct Ethena Exposures specified in [A.3.2.2.1.1.1.2.1.1.1.1 - Direct Ethena Exposures](e0fa035c-e8f3-4cd2-8ca1-a6afbd1825eb).
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.4.2 - Total Duration [Core]  <!-- UUID: 0e21a4c4-cd66-4ace-9dcd-6015fc9e4966 -->
-
-The Total Duration `totalDuration` is equal to the Expiration Time minus the Start Time.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.2.4.2.1 - Expiration Time [Core]  <!-- UUID: 537db44c-1b07-49bd-8b26-0174e3a2f34a -->
-
-The Expiration Time is the expiration timestamp of the PT.
-
-###### A.3.2.2.1.1.1.2.1.1.1.3.3 - Concentration Limit [Core]  <!-- UUID: 6f850537-5e8a-4e57-95c8-f57a099ed8f3 -->
+###### A.3.2.2.1.1.1.2.1.1.1.3.2 - Concentration Limit [Core]  <!-- UUID: 6f850537-5e8a-4e57-95c8-f57a099ed8f3 -->
 
 Any investments made by Prime Agents in Pendle Ethena Exposures in excess of 20% of their total Allocation System Investments require 100% Instance Total CRR.
 
@@ -1100,7 +864,7 @@ The near-term treatment for Superstate is specified in the documents herein.
 
 ###### A.3.2.2.1.1.1.2.1.2.1 - Superstate Capital Ratio Requirement [Core]  <!-- UUID: ffca1065-7f92-4815-8a65-52bdbc82c558 -->
 
-Superstate Exposures are exposures from holding USCC. Superstate Exposures have a 4.5% Instance Financial CRR.
+Superstate Exposures are exposures from holding USCC. The CRR for Superstate Exposures is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 ###### A.3.2.2.1.1.1.2.1.2.2 - Superstate Aggregate Exposure Limits [Core]  <!-- UUID: f5348df6-6161-454d-a8d4-bd02d2acc354 -->
 
@@ -1134,40 +898,29 @@ The Initial Deployment is the first deployment of capital by a Prime Agent into 
 
 Subsequent Deployments are deployments of capital by a Prime Agent into Superstate Exposures after its Initial Deployment (see [A.3.2.2.1.1.1.2.1.2.3.1 - Superstate Initial Deployment Limit](3fd57a2e-3e2a-41c1-a9f7-cfbe58799837)). Each Subsequent Deployment may not exceed 50,000,000 USDS and requires approval from the Core Council Risk Advisor on behalf of the Core Council.
 
-###### A.3.2.2.1.1.1.3 - Direct Exposures [Core]  <!-- UUID: 69d0776b-786c-408b-b76a-860ea60b6b9a -->
-
-The implementation of the model for direct exposures will be specified in a future iteration of the Atlas. The near-term treatment of these assets are specified in the subdocuments herein.
-
-###### A.3.2.2.1.1.1.3.1 - Near-Term Treatment [Core]  <!-- UUID: f4d20c04-8a62-43b1-b806-7559e8182bfb -->
-
-In the near term pending development of the implementation of the model for direct exposures, a 25% Instance Financial CRR will be applied to all direct exposures. In the near term, direct exposures will be considered to be any assets held idle in a wallet controlled by a Prime Agent.
-
-###### A.3.2.2.1.1.1.4 - Bond-Like Instruments [Core]  <!-- UUID: da1a154c-6db8-4012-91a7-31ea4e73e95d -->
+###### A.3.2.2.1.1.1.3 - Bond-Like Instruments [Core]  <!-- UUID: da1a154c-6db8-4012-91a7-31ea4e73e95d -->
 
 The implementation of the model for bond-like instruments will be specified in a future iteration of the Atlas. The near-term treatment of these assets are specified in the subdocuments herein.
 
-###### A.3.2.2.1.1.1.4.1 - Near-Term Treatment [Core]  <!-- UUID: a479643e-fbd3-4c9b-aba0-40f4657a8011 -->
+###### A.3.2.2.1.1.1.3.1 - Near-Term Treatment [Core]  <!-- UUID: a479643e-fbd3-4c9b-aba0-40f4657a8011 -->
 
-In the near term pending development of the implementation of the model for bond-like exposures, the following Instance Financial CRRs will apply:
-
-- PT-USDS - 0% Instance Financial CRR
-- All other bond-like exposures - 4% Instance Financial CRR
+The CRR for bond-like instruments is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 In the near term, only Pendle PT tokens will be eligible for investment under this provision.
 
-###### A.3.2.2.1.1.1.5 - Real World Assets [Core]  <!-- UUID: 79c20bfd-f724-482e-8aae-52c962b8268a -->
+###### A.3.2.2.1.1.1.4 - Real World Assets [Core]  <!-- UUID: 79c20bfd-f724-482e-8aae-52c962b8268a -->
 
 The documents herein define the calculation of Instance Financial RRC for Real World Assets.
 
-###### A.3.2.2.1.1.1.5.1 - Methodology [Core]  <!-- UUID: b95825a2-9293-434d-bc06-459fee6aecde -->
+###### A.3.2.2.1.1.1.4.1 - Methodology [Core]  <!-- UUID: b95825a2-9293-434d-bc06-459fee6aecde -->
 
 The documents herein define common methodologies that are applicable to the entirety of the process for calculating Instance Financial RRC for Real World Assets.
 
-###### A.3.2.2.1.1.1.5.1.1 - Basis In Basel Framework [Core]  <!-- UUID: 95695429-cc27-403d-ad12-4ecf89203637 -->
+###### A.3.2.2.1.1.1.4.1.1 - Basis In Basel Framework [Core]  <!-- UUID: 95695429-cc27-403d-ad12-4ecf89203637 -->
 
 The process for calculating Instance Financial RRC for Real World Assets is based on the Basel Framework developed by the Basel Committee on Bank Supervision. See [https://www.bis.org/basel_framework/index.htm](https://www.bis.org/basel_framework/index.htm).
 
-###### A.3.2.2.1.1.1.5.1.2 - Citations To Basel Framework [Core]  <!-- UUID: 0c97534b-d4f4-4a42-854c-b39993c95f02 -->
+###### A.3.2.2.1.1.1.4.1.2 - Citations To Basel Framework [Core]  <!-- UUID: 0c97534b-d4f4-4a42-854c-b39993c95f02 -->
 
 Citations are made throughout the process for calculating Instance Financial RRC for Real World Assets to relevant provisions from the Basel Framework.
 
@@ -1177,15 +930,15 @@ When reference is made to a range of documents, a hyphen may be used. For exampl
 
 Similarly, discrete sets of documents may be referenced using a comma. For example, `CRE40-41, 45` refers to Credit Risk Standards, Chapters 40 to 41 and 45.
 
-###### A.3.2.2.1.1.1.5.1.3 - Banking Book [Core]  <!-- UUID: 96a9c07c-6a3e-4a03-87a9-d6c72ffac340 -->
+###### A.3.2.2.1.1.1.4.1.3 - Banking Book [Core]  <!-- UUID: 96a9c07c-6a3e-4a03-87a9-d6c72ffac340 -->
 
 In the process for calculating Instance Financial RRC for Real World Assets, all exposures are treated as if they were part of the banking book.
 
-###### A.3.2.2.1.1.1.5.2 - Process For Calculating Instance Financial RRC [Core]  <!-- UUID: 58cc9f0b-0d88-4027-bae4-a33cb839e748 -->
+###### A.3.2.2.1.1.1.4.2 - Process For Calculating Instance Financial RRC [Core]  <!-- UUID: 58cc9f0b-0d88-4027-bae4-a33cb839e748 -->
 
 The documents herein define the process for calculating Instance Financial RRC for Real World Assets.
 
-###### A.3.2.2.1.1.1.5.2.1 - Identify Exposure Types [Core]  <!-- UUID: dbc4c20e-faa4-429d-8289-f38318d443f1 -->
+###### A.3.2.2.1.1.1.4.2.1 - Identify Exposure Types [Core]  <!-- UUID: dbc4c20e-faa4-429d-8289-f38318d443f1 -->
 
 The first step is identifying the Exposure Type that an exposure fits under. The Exposure Types are:
 
@@ -1197,15 +950,15 @@ The first step is identifying the Exposure Type that an exposure fits under. The
 - Commodities (see `MAR21.13`)
 - Foreign Exchange (see `MAR21.14`)
 
-###### A.3.2.2.1.1.1.5.2.2 - Calculate Exposure At Default Including Credit Risk Mitigation [Core]  <!-- UUID: db4ae988-b240-4506-b040-4712afc76fb2 -->
+###### A.3.2.2.1.1.1.4.2.2 - Calculate Exposure At Default Including Credit Risk Mitigation [Core]  <!-- UUID: db4ae988-b240-4506-b040-4712afc76fb2 -->
 
 The second step is calculating the Exposure at Default including Credit Risk Mitigation as specified in the documents herein.
 
-###### A.3.2.2.1.1.1.5.2.2.1 - Calculation Of Exposure At Default [Core]  <!-- UUID: ec8879e3-71b8-450d-985f-b1edf14f8b4d -->
+###### A.3.2.2.1.1.1.4.2.2.1 - Calculation Of Exposure At Default [Core]  <!-- UUID: ec8879e3-71b8-450d-985f-b1edf14f8b4d -->
 
 Exposure At Default is calculated as specified in the documents herein.
 
-###### A.3.2.2.1.1.1.5.2.2.1.1 - Exposure At Default Equal To Book Value [Core]  <!-- UUID: 9e047432-7a9f-4dc0-8172-4085c603d9ba -->
+###### A.3.2.2.1.1.1.4.2.2.1.1 - Exposure At Default Equal To Book Value [Core]  <!-- UUID: 9e047432-7a9f-4dc0-8172-4085c603d9ba -->
 
 For the following Exposure Types, Exposure At Default is equal to book value:
 
@@ -1216,21 +969,21 @@ For the following Exposure Types, Exposure At Default is equal to book value:
 - Commodities
 - Foreign Exchange
 
-###### A.3.2.2.1.1.1.5.2.2.1.2 - Exposure At Default Equal To Book Value Multiplied By Credit Conversion Factor [Core]  <!-- UUID: 9868d6c9-17ec-44da-8898-b59a1ae579e0 -->
+###### A.3.2.2.1.1.1.4.2.2.1.2 - Exposure At Default Equal To Book Value Multiplied By Credit Conversion Factor [Core]  <!-- UUID: 9868d6c9-17ec-44da-8898-b59a1ae579e0 -->
 
 For the following Exposure Types, Exposure At Default is equal to book value multiplied by the Credit Conversion Factor (see `CRE51`):
 
 - Off-Balance Sheet Items
 
-###### A.3.2.2.1.1.1.5.2.2.2 - Adjustment For Credit Risk Mitigation [Core]  <!-- UUID: da454ffd-494a-4806-acb5-93653b1b8b11 -->
+###### A.3.2.2.1.1.1.4.2.2.2 - Adjustment For Credit Risk Mitigation [Core]  <!-- UUID: da454ffd-494a-4806-acb5-93653b1b8b11 -->
 
-The Exposure At Default calculated in [A.3.2.2.1.1.1.5.2.2.1 - Calculation Of Exposure At Default](ec8879e3-71b8-450d-985f-b1edf14f8b4d) is then adjusted for Credit Risk Mitigation (see `CRE22`) to arrive at an adjusted Exposure At Default used for the remainder of the calculations.
+The Exposure At Default calculated in [A.3.2.2.1.1.1.4.2.2.1 - Calculation Of Exposure At Default](ec8879e3-71b8-450d-985f-b1edf14f8b4d) is then adjusted for Credit Risk Mitigation (see `CRE22`) to arrive at an adjusted Exposure At Default used for the remainder of the calculations.
 
-###### A.3.2.2.1.1.1.5.2.3 - Determine Risk Weights [Core]  <!-- UUID: a1ff2a3d-7131-425c-80c5-a887a4259f12 -->
+###### A.3.2.2.1.1.1.4.2.3 - Determine Risk Weights [Core]  <!-- UUID: a1ff2a3d-7131-425c-80c5-a887a4259f12 -->
 
 The third step is calculating the Risk Weights as specified in the documents herein.
 
-###### A.3.2.2.1.1.1.5.2.3.1 - On-Balance Sheet Or Off-Balance Sheet Items [Core]  <!-- UUID: 0144ae72-c945-4f62-998c-e533a5f32858 -->
+###### A.3.2.2.1.1.1.4.2.3.1 - On-Balance Sheet Or Off-Balance Sheet Items [Core]  <!-- UUID: 0144ae72-c945-4f62-998c-e533a5f32858 -->
 
 Credit Risk for On-Balance Sheet or Off-Balance Sheet Items is calculated based on the relevant provisions in the Basel Framework as follows:
 
@@ -1260,18 +1013,18 @@ Credit Risk for On-Balance Sheet or Off-Balance Sheet Items is calculated based 
 | Both issuing and confirming banks of short-term self-liquidating trade letters of credit arising from the movement of goods | `CRE20.99` |
 | Commitments that are unconditionally cancellable at any time by the bank without prior notice | `CRE20.100` |
 
-###### A.3.2.2.1.1.1.5.2.3.2 - Securitization Tranches [Core]  <!-- UUID: 5f70b7dd-4a76-4204-9bd6-9e6ce2864f82 -->
+###### A.3.2.2.1.1.1.4.2.3.2 - Securitization Tranches [Core]  <!-- UUID: 5f70b7dd-4a76-4204-9bd6-9e6ce2864f82 -->
 
 Risk Weights for Securitization Tranches (see `CRE40-41, 45`) are calculated as follows:
 
 - If the Securitization Tranche is rated, then the Securitisation - External Ratings Based Approach should be applied (see `CRE42`).
 - If the Securitization Tranche is not rated, then the Securitisation - Standard Approach should be applied (see `CRE41`).
 
-###### A.3.2.2.1.1.1.5.2.3.3 - Derivatives Or Securities Financing Transactions [Core]  <!-- UUID: 3622ac1e-4ed9-41ba-ba91-0396e1b30b67 -->
+###### A.3.2.2.1.1.1.4.2.3.3 - Derivatives Or Securities Financing Transactions [Core]  <!-- UUID: 3622ac1e-4ed9-41ba-ba91-0396e1b30b67 -->
 
 Counterparty Credit Risk for Derivatives or Securities Financing Transactions is calculated based on the relevant provisions in the Basel Framework (see `CRE50-52`). In addition, if the instrument is an Over The Counter derivative, Credit Valuation Adjustment capital is applied as well (see `MAR50`).
 
-###### A.3.2.2.1.1.1.5.2.3.4 - Funds / Collective Investment Undertakings / Exchange Traded Funds [Core]  <!-- UUID: 56ef98fa-582e-4c60-87f2-34400bad72fe -->
+###### A.3.2.2.1.1.1.4.2.3.4 - Funds / Collective Investment Undertakings / Exchange Traded Funds [Core]  <!-- UUID: 56ef98fa-582e-4c60-87f2-34400bad72fe -->
 
 Risk Weights for Funds / Collective Investment Undertakings / Exchange Traded Funds (see `CRE60`) are calculated as follows:
 
@@ -1279,78 +1032,57 @@ Risk Weights for Funds / Collective Investment Undertakings / Exchange Traded Fu
 - If look-through is not feasible but the mandate information is available, apply the Mandate Based Approach (see `CRE60.6-7`)
 - If look-through is not feasible and the mandate information is not available, apply the fallback conservative approach (see `CRE60.8`)
 
-###### A.3.2.2.1.1.1.5.2.3.5 - Commodities [Core]  <!-- UUID: 75db9d5b-c245-4574-8705-2cd5d4dde0b1 -->
+###### A.3.2.2.1.1.1.4.2.3.5 - Commodities [Core]  <!-- UUID: 75db9d5b-c245-4574-8705-2cd5d4dde0b1 -->
 
 Market Risk for Commodities is calculated based on the relevant provisions in the Basel Framework (see `MAR21.13`).
 
-###### A.3.2.2.1.1.1.5.2.3.6 - Foreign Exchange [Core]  <!-- UUID: 11b18384-63d6-478c-bc14-9f1ec495c1cb -->
+###### A.3.2.2.1.1.1.4.2.3.6 - Foreign Exchange [Core]  <!-- UUID: 11b18384-63d6-478c-bc14-9f1ec495c1cb -->
 
 Market Risk for Foreign Exchange is calculated based on the relevant provisions in the Basel Framework (see `MAR21.14`).
 
-###### A.3.2.2.1.1.1.5.2.4 - Aggregate Risk Weighted Assets [Core]  <!-- UUID: cb6e24c8-5e69-41ae-b600-4d9a7261f172 -->
+###### A.3.2.2.1.1.1.4.2.4 - Aggregate Risk Weighted Assets [Core]  <!-- UUID: cb6e24c8-5e69-41ae-b600-4d9a7261f172 -->
 
 The fourth step is calculating Aggregate Risk Weighted Assets ("RWA").
 
-###### A.3.2.2.1.1.1.5.2.4.1 - Calculate Risk Weighted Assets [Core]  <!-- UUID: 34a37582-aa59-4c04-92d6-3cc758e9e92e -->
+###### A.3.2.2.1.1.1.4.2.4.1 - Calculate Risk Weighted Assets [Core]  <!-- UUID: 34a37582-aa59-4c04-92d6-3cc758e9e92e -->
 
-Credit RWA, Market RWA, Counterparty Credit Risk RWA, and Credit Valuation Adjustment RWA are calculated by multiplying the Exposure At Default (see [A.3.2.2.1.1.1.5.2.2 - Calculate Exposure At Default Including Credit Risk Mitigation](db4ae988-b240-4506-b040-4712afc76fb2)) by the applicable Risk Weights (see [A.3.2.2.1.1.1.5.2.3 - Determine Risk Weights](a1ff2a3d-7131-425c-80c5-a887a4259f12)).
+Credit RWA, Market RWA, Counterparty Credit Risk RWA, and Credit Valuation Adjustment RWA are calculated by multiplying the Exposure At Default (see [A.3.2.2.1.1.1.4.2.2 - Calculate Exposure At Default Including Credit Risk Mitigation](db4ae988-b240-4506-b040-4712afc76fb2)) by the applicable Risk Weights (see [A.3.2.2.1.1.1.4.2.3 - Determine Risk Weights](a1ff2a3d-7131-425c-80c5-a887a4259f12)).
 
-###### A.3.2.2.1.1.1.5.2.4.2 - Calculate Aggregate Risk Weighted Assets [Core]  <!-- UUID: fabb3382-d2eb-4cba-9e54-3fd5b83ea47c -->
+###### A.3.2.2.1.1.1.4.2.4.2 - Calculate Aggregate Risk Weighted Assets [Core]  <!-- UUID: fabb3382-d2eb-4cba-9e54-3fd5b83ea47c -->
 
 Aggregate RWA is calculated as the sum of (1) Credit RWA, (2) Market RWA, (3) Counterparty Credit RWA, and (4) Credit Valuation Adjustment RWA.
 
-###### A.3.2.2.1.1.1.5.2.5 - Apply Leverage Adjustment [Core]  <!-- UUID: 6047795b-9a0e-4410-b794-76083388281e -->
+###### A.3.2.2.1.1.1.4.2.5 - Apply Leverage Adjustment [Core]  <!-- UUID: 6047795b-9a0e-4410-b794-76083388281e -->
 
-The fifth step is to adjust the Aggregate RWA specified in [A.3.2.2.1.1.1.5.2.4 - Aggregate Risk Weighted Assets](cb6e24c8-5e69-41ae-b600-4d9a7261f172) for leverage (see `CRE99.128-133`)
+The fifth step is to adjust the Aggregate RWA specified in [A.3.2.2.1.1.1.4.2.4 - Aggregate Risk Weighted Assets](cb6e24c8-5e69-41ae-b600-4d9a7261f172) for leverage (see `CRE99.128-133`)
 
-###### A.3.2.2.1.1.1.5.2.6 - Determine Required Risk Capital [Core]  <!-- UUID: 70013695-3823-407a-9603-b38795ba9899 -->
+###### A.3.2.2.1.1.1.4.2.6 - Determine Required Risk Capital [Core]  <!-- UUID: 70013695-3823-407a-9603-b38795ba9899 -->
 
-The final step is to multiply the adjusted Aggregate RWA specified in [A.3.2.2.1.1.1.5.2.5 - Apply Leverage Adjustment](6047795b-9a0e-4410-b794-76083388281e) by an 8% capital ratio to arrive at Instance Financial RRC.
+The final step is to multiply the adjusted Aggregate RWA specified in [A.3.2.2.1.1.1.4.2.5 - Apply Leverage Adjustment](6047795b-9a0e-4410-b794-76083388281e) by an 8% capital ratio to arrive at Instance Financial RRC.
 
-###### A.3.2.2.1.1.1.5.3 - Exceptions [Core]  <!-- UUID: 748f6364-f63b-4601-8f43-345ae3398224 -->
+###### A.3.2.2.1.1.1.4.3 - Investment Restrictions [Core]  <!-- UUID: 748f6364-f63b-4601-8f43-345ae3398224 -->
 
-The documents herein define exceptions to the calculation of Instance Financial RRC for specific Real World Assets. These exceptions will be removed in a future iteration of the Atlas.
+The documents herein define restrictions on investments in specific Real World Assets. These restrictions will be removed in a future iteration of the Atlas.
 
-###### A.3.2.2.1.1.1.5.3.1 - Instance Financial CRRs For Specific Assets [Core]  <!-- UUID: 672d377f-067e-4742-a987-b2c6258f9c99 -->
+###### A.3.2.2.1.1.1.4.3.1 - Restrictions On Investments In JTRSY And JAAA On Avalanche [Core]  <!-- UUID: 66506235-0e6c-4fa9-8e22-5eb4f19cb330 -->
 
-The following Instance Financial CRRs apply to specific assets listed:
-
-- BUIDL, JTRSY on Ethereum Mainnet, and USTB - 0% Instance Financial CRR
-- JTRSY on Avalanche - 0.5% Instance Financial CRR
-- JAAA on Ethereum Mainnet - 1.6% Instance Financial CRR
-- JAAA on Avalanche - 1.6% Instance Financial CRR
-- STAC on Ethereum Mainnet - 1.6% Instance Financial CRR
-- GACLO-1 on Ethereum Mainnet - 0.85% Instance Financial CRR
-- ACRDX on Plume - 9.99% Instance Financial CRR
-- ACRDX on Ethereum Mainnet - 9.99% Instance Financial CRR
-
-###### A.3.2.2.1.1.1.5.3.1.1 - Additional Restrictions On Investments In JTRSY And JAAA On Avalanche [Core]  <!-- UUID: 66506235-0e6c-4fa9-8e22-5eb4f19cb330 -->
-
-Investments in JTRSY and JAAA on Avalanche are subject to the following additional restrictions:
+Investments in JTRSY and JAAA on Avalanche are subject to the following restrictions:
 
 - The initial deployment of capital into JTRSY and JAAA on Avalanche may not exceed 20 million USDS in total;
 - Each additional deployment of capital into JTRSY or JAAA must be approved by the Core Council Risk Advisor;
 - Until audits of Centrifuge v3 are approved by the Protocol Security Workstream Lead, the Prime must be below a 90% Encumbrance Ratio on a pro forma basis assuming that each additional deployment of capital into JTRSY and JAAA requires 100% Instance Total CRR; and
 - Total investments in JTRSY and JAAA on Avalanche may not exceed 250 million USDS.
 
-###### A.3.2.2.1.1.1.5.3.1.2 - Additional Restrictions On Investments In ACRDX On Plume And Ethereum Mainnet [Core]  <!-- UUID: 8cbfb295-019d-4ac6-af19-1a1fead233b0 -->
+###### A.3.2.2.1.1.1.4.3.2 - Restrictions On Investments In ACRDX On Plume And Ethereum Mainnet [Core]  <!-- UUID: 8cbfb295-019d-4ac6-af19-1a1fead233b0 -->
 
 Total ACRDX exposure may not increase beyond 50.97 million USDS and should be reduced to zero over time.
 
-###### A.3.2.2.1.1.1.5.3.2 - Restrictions On Investments On Plume [Core]  <!-- UUID: c5d70220-4797-4df9-8977-4998d4a57888 -->
+###### A.3.2.2.1.1.1.4.3.3 - Restrictions On Investments On Plume [Core]  <!-- UUID: c5d70220-4797-4df9-8977-4998d4a57888 -->
 
 Investments on Plume are subject to the following restrictions:
 
 - Assets other than RWAs on Plume or being bridged to Plume require 100% Instance Total CRR; and
 - Total investments on Plume may not exceed 125 million USDS.
-
-###### A.3.2.2.1.1.1.6 - Cash Stablecoins [Core]  <!-- UUID: 3c0a9e8b-4a0b-4059-87a4-155deaee0486 -->
-
-The implementation of the model for Cash Stablecoins will be specified in a future iteration of the Atlas. The near-term treatment of these assets are specified in the subdocuments herein.
-
-###### A.3.2.2.1.1.1.6.1 - Near-Term Treatment [Core]  <!-- UUID: 8aee612b-fe36-4c6b-adee-2e0762579a40 -->
-
-In the near term pending development of the implementation of the model for Cash Stablecoins, a 0% Instance Financial CRR will be applied to Cash Stablecoins. In the near term, only USDS, sUSDS, Dai, sDai, USDC, USDT, and pyUSD (either held directly or through decentralized exchanges such as Curve) will be eligible for investment under this provision.
 
 ##### A.3.2.2.1.2 - Instance Smart Contract RRC Implementation [Core]  <!-- UUID: e6cfa64f-68c0-4dac-8cec-a5f9bfcb9080 -->
 
@@ -1967,19 +1699,15 @@ def calculate_rrc_coverage(
 
 The documents herein define exceptions to the calculation of Instance Smart Contract CRR for specific asset classes or protocols.
 
-###### A.3.2.2.1.2.4.1 - BUIDL, JTRSY, USTB, And JAAA [Core]  <!-- UUID: 52c23a24-aedf-4a1e-abf3-23b819ec9fc5 -->
-
-In the short term, investments in BUIDL, JTRSY, USTB, and JAAA have Instance Smart Contract CRR and Instance Administrative CRR of zero.
-
-###### A.3.2.2.1.2.4.2 - Legal Recourse Assets [Core]  <!-- UUID: 717b33c3-708e-4acf-acb4-7be5d5039a2f -->
+###### A.3.2.2.1.2.4.1 - Legal Recourse Assets [Core]  <!-- UUID: 717b33c3-708e-4acf-acb4-7be5d5039a2f -->
 
 The exposure for investments in Legal Recourse Assets is calculated as specified in the documents herein.
 
-###### A.3.2.2.1.2.4.2.1 - Definition [Core]  <!-- UUID: 48216554-13d2-460d-b7c5-539167946528 -->
+###### A.3.2.2.1.2.4.1.1 - Definition [Core]  <!-- UUID: 48216554-13d2-460d-b7c5-539167946528 -->
 
 Legal Recourse Assets ("LRAs") are Real World Assets where legal recourse can be used to recover the assets even if the smart contract is technically hacked or exploited.
 
-###### A.3.2.2.1.2.4.2.2 - Exposure Calculation [Core]  <!-- UUID: 522e7dc2-9f9d-40f8-a24f-21a688099f15 -->
+###### A.3.2.2.1.2.4.1.2 - Exposure Calculation [Core]  <!-- UUID: 522e7dc2-9f9d-40f8-a24f-21a688099f15 -->
 
 The exposure for investments in Legal Recourse Assets is calculated according to the following formula:
 
@@ -1987,7 +1715,7 @@ The exposure for investments in Legal Recourse Assets is calculated according to
 
 The parameters of this formula are defined in the documents herein.
 
-###### A.3.2.2.1.2.4.2.2.1 - Equivalent Loss [Core]  <!-- UUID: dbe94efe-061f-4821-9494-aea27a8c80bf -->
+###### A.3.2.2.1.2.4.1.2.1 - Equivalent Loss [Core]  <!-- UUID: dbe94efe-061f-4821-9494-aea27a8c80bf -->
 
 Equivalent Loss is an estimate of the loss that the holder of a Legal Recourse Asset would experience if they had to use legal recourse to recover the assets, based on a combination of expected time to recovery and litigation financing costs. It is calculated according to the following formula:
 
@@ -1995,37 +1723,25 @@ Equivalent Loss is an estimate of the loss that the holder of a Legal Recourse A
 
 The parameters of this formula are defined in the documents herein.
 
-###### A.3.2.2.1.2.4.2.2.1.1 - Raw Exposure [Core]  <!-- UUID: 60833a59-f7f8-45db-92c0-a3bc71ea5375 -->
+###### A.3.2.2.1.2.4.1.2.1.1 - Raw Exposure [Core]  <!-- UUID: 60833a59-f7f8-45db-92c0-a3bc71ea5375 -->
 
-Raw Exposure is specified in [A.3.2.2.1.2.4.2.2.3 - Raw Exposure](87fe863b-801d-4415-a3d2-8b4fb977b6c2).
+Raw Exposure is specified in [A.3.2.2.1.2.4.1.2.3 - Raw Exposure](87fe863b-801d-4415-a3d2-8b4fb977b6c2).
 
-###### A.3.2.2.1.2.4.2.2.1.2 - Expected Frozen Duration [Core]  <!-- UUID: 1e07154c-2a3f-40ff-b96b-476558bc0002 -->
+###### A.3.2.2.1.2.4.1.2.1.2 - Expected Frozen Duration [Core]  <!-- UUID: 1e07154c-2a3f-40ff-b96b-476558bc0002 -->
 
 Expected Frozen Duration is the estimated time, in years or fractions thereof, that the Legal Recourse Asset would remain frozen after a hack or technical exploit before the holder would be able to recover the underlying assets through legal recourse. The value of the Expected Frozen Duration is 0.5.
 
-###### A.3.2.2.1.2.4.2.2.1.3 - Litigation Financing Costs [Core]  <!-- UUID: 061ee579-9c4f-4f59-b5cf-401ff4c11f72 -->
+###### A.3.2.2.1.2.4.1.2.1.3 - Litigation Financing Costs [Core]  <!-- UUID: 061ee579-9c4f-4f59-b5cf-401ff4c11f72 -->
 
 Litigation Financing Costs are the annual costs of borrowing against the right to receive the future recovery of the assets underlying the Legal Recourse Asset through legal recourse. The value of the Litigation Financing Costs is 20%.
 
-###### A.3.2.2.1.2.4.2.2.2 - Effective Age [Core]  <!-- UUID: c06bbc44-09c0-43f9-b443-39c2802a4a78 -->
+###### A.3.2.2.1.2.4.1.2.2 - Effective Age [Core]  <!-- UUID: c06bbc44-09c0-43f9-b443-39c2802a4a78 -->
 
 The Effective Age is calculated as specified in [A.3.2.2.1.2.2.4.3 - Effective Age](a8db99b2-f072-4132-9ee2-c8ebcc2b3609) except that the Effective Age cannot exceed one (1) year.
 
-###### A.3.2.2.1.2.4.2.2.3 - Raw Exposure [Core]  <!-- UUID: 87fe863b-801d-4415-a3d2-8b4fb977b6c2 -->
+###### A.3.2.2.1.2.4.1.2.3 - Raw Exposure [Core]  <!-- UUID: 87fe863b-801d-4415-a3d2-8b4fb977b6c2 -->
 
 The Raw Exposure is the total exposure to the particular Allocation System opportunity.
-
-###### A.3.2.2.1.2.4.3 - Ethena [Core]  <!-- UUID: 4d4f4c60-4941-41c8-8164-c1f35c4574c8 -->
-
-In the short term, Direct Ethena Exposures (see [A.3.2.2.1.1.1.2.1.1.1.1 - Direct Ethena Exposures](e0fa035c-e8f3-4cd2-8ca1-a6afbd1825eb)) automatically have Instance Smart Contract CRR and Instance Administrative CRR of zero. In the long term, given the similarity of these assets to Real World Assets, adapted frameworks for Smart Contract Risk and Administrative Risk for these exposures must be developed. See [A.3.2.2.1.2.4.2 - Legal Recourse Assets](717b33c3-708e-4acf-acb4-7be5d5039a2f).
-
-###### A.3.2.2.1.2.4.4 - Superstate [Core]  <!-- UUID: d129279e-73a5-4f55-9cc8-3950a05c3fc1 -->
-
-In the short term, Superstate Exposures (see [A.3.2.2.1.1.1.2.1.2.1 - Superstate Capital Ratio Requirement](ffca1065-7f92-4815-8a65-52bdbc82c558)) automatically have Instance Smart Contract CRR and Instance Administrative CRR of zero. In the long term, given the similarity of these assets to Real World Assets, adapted frameworks for Smart Contract Risk and Administrative Risk for these exposures must be developed. See [A.3.2.2.1.2.4.2 - Legal Recourse Assets](717b33c3-708e-4acf-acb4-7be5d5039a2f).
-
-###### A.3.2.2.1.2.4.5 - Fluid [Core]  <!-- UUID: 442c47ef-0fef-4d10-9b5c-12b163795cdd -->
-
-The Smart Contract Risk Rating for Fluid is `25`.
 
 ##### A.3.2.2.1.3 - Instance Administrative RRC Calculation [Core]  <!-- UUID: 277d6712-25ff-4566-a42b-38d7e860ae76 -->
 
@@ -2081,35 +1797,152 @@ The second step in calculating the Instance Administrative RRC with respect to a
 
 The documents herein define exceptions to the calculation of Instance Administrative CRR for specific asset classes or protocols.
 
-###### A.3.2.2.1.3.3.1 - BUIDL, JTRSY, USTB, And JAAA [Core]  <!-- UUID: 095464ba-2301-4bb6-b342-e840bdd3c018 -->
+###### A.3.2.2.1.3.3.1 - Legal Recourse Assets [Core]  <!-- UUID: e5cf1f62-b8e7-405d-9e3e-46e2e4cbcfd1 -->
 
-The Administrative CRR for BUIDL, JTRSY, USTB, and JAAA is calculated as specified in [A.3.2.2.1.2.4.1 - BUIDL, JTRSY, USTB, And JAAA](52c23a24-aedf-4a1e-abf3-23b819ec9fc5).
+The exposure for investments in Legal Recourse Assets is calculated as specified in [A.3.2.2.1.2.4.1 - Legal Recourse Assets](717b33c3-708e-4acf-acb4-7be5d5039a2f).
 
-###### A.3.2.2.1.3.3.2 - Legal Recourse Assets [Core]  <!-- UUID: e5cf1f62-b8e7-405d-9e3e-46e2e4cbcfd1 -->
+##### A.3.2.2.1.4 - CRR Phase-In Plan [Core]  <!-- UUID: f8ab70ef-f6b9-4bfd-a23c-4b8200a87870 -->
 
-The exposure for investments in Legal Recourse Assets is calculated as specified in [A.3.2.2.1.2.4.2 - Legal Recourse Assets](717b33c3-708e-4acf-acb4-7be5d5039a2f).
+The documents herein define the CRR Phase-In Plan, which increases the Capital Ratio Requirements applicable to allocations of Prime Agents to improve the capitalization of Sky. The CRR Phase-In Plan applies from November 1, 2026 at 00:00 UTC. Phase 7 is the end state of the CRR Phase-In Plan, in which the Phase-In Plan CRR of an allocation is based on its CORE CRR, as specified in [A.3.2.2.1.4.8 - Phase 7 CRR](5d00af91-8c00-44fc-93d3-da150b7d43c7). Phase 7 therefore has no end date.
 
-###### A.3.2.2.1.3.3.3 - Ethena [Core]  <!-- UUID: 2397551e-9704-435e-b815-0384429be224 -->
+In the CRR Phase-In Plan, an allocation is an Instance of the Allocation System Primitive or, where a row of [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7) has a Wallet of "All", all of the Prime Agent's Instances for that token address and chain. Each such Instance takes the Phase-In Plan CRR of its allocation. A Prime Agent's holdings of USDS, sUSDS, Dai, sDai, USDC, USDT, PYUSD, RLUSD, and USDG that are not allocated to an Instance are also an allocation, in the category Idle Stablecoins. The CRR Phase-In Plan does not apply to Osero's Test NFAT Facility Instance, whose Capital Ratio Requirement is specified in [A.6.1.1.7.2.6.1.3.1.2.1.2.5.1 - Capital Ratio Requirement](883a2d87-b843-43c7-957c-5c07b39d5018).
 
-The Administrative CRR for Ethena is calculated as specified in [A.3.2.2.1.2.4.3 - Ethena](4d4f4c60-4941-41c8-8164-c1f35c4574c8).
+###### A.3.2.2.1.4.1 - Precedence Of Phase-In Plan CRR [Core]  <!-- UUID: 5233415a-81ab-4245-9675-7b4be24a9765 -->
 
-###### A.3.2.2.1.3.3.4 - Superstate [Core]  <!-- UUID: 92c06f19-21a3-4aea-9503-db685b3fd7f9 -->
+While the CRR Phase-In Plan is in force, the Instance Total CRR of an allocation is its Phase-In Plan CRR, as specified in [A.3.2.2.1.4.7 - Phase CRR For Phases 1 To 6](b3fe2e62-0406-4c35-872f-e5558126e6d6) and [A.3.2.2.1.4.8 - Phase 7 CRR](5d00af91-8c00-44fc-93d3-da150b7d43c7).
 
-The Administrative CRR for Superstate is calculated as specified in [A.3.2.2.1.2.4.4 - Superstate](d129279e-73a5-4f55-9cc8-3950a05c3fc1).
+The Phase-In Plan CRR replaces any CRR that would otherwise apply to the allocation under [A.3.2.2.1 - Required Risk Capital Calculation Implementation](d10b1c92-b839-45f1-995d-a23381fd6068), whether that CRR is higher or lower than the Phase-In Plan CRR. However, where any document of the Atlas requires a 100% CRR for the allocation, or a document of the Atlas outside [A.3.2.2.1 - Required Risk Capital Calculation Implementation](d10b1c92-b839-45f1-995d-a23381fd6068) specifies a CRR for that specific allocation that is higher than the Phase-In Plan CRR, that CRR applies.
 
-###### A.3.2.2.1.3.3.5 - Fluid [Core]  <!-- UUID: 6bbbfa59-7988-4d34-bd75-05402d8ac6f8 -->
+An Instance CRR specified in the Artifact of a Prime Agent can only increase the CRR of an allocation. Where such an Instance CRR exists, the CRR of the allocation is the maximum of its Phase-In Plan CRR and that Instance CRR.
 
-The Administrative Risk Rating for Fluid is `25`.
+###### A.3.2.2.1.4.2 - Allocation Categories [Core]  <!-- UUID: d5b507ca-0a55-40e4-b5c4-69d236476e6c -->
 
-##### A.3.2.2.1.4 - Temporary Capital Ratio Requirements [Core]  <!-- UUID: b73bfcda-8adc-40d0-b327-c90b3693798e -->
+Each allocation belongs to one of the following categories:
 
-The Core Council has approved temporary Instance Total CRRs for Instances of the Allocation System Primitive. These apply from November 1, 2026, until a future iteration of the Atlas specifies otherwise.
+- Sky Direct Exposures
+- LP Positions
+- SparkLend Allocations
+- Morpho Allocations
+- Idle Stablecoins
+- Remaining Allocations
 
-The Core Council Risk Advisor publishes these in a dashboard made available to Prime Agents and Core GovOps.
+The category of each allocation listed in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7) is specified therein. An allocation that is not listed is a Sky Direct Exposure if it is one of the Sky Direct Exposures specified in [A.2.2.10.1.1.1.1.2 - Current Sky Direct Exposures](1c0410e4-fe36-4a01-8b82-8ea74f67fbec). Any other allocation that is not listed is categorized by protocol: an allocation to SparkLend is a SparkLend Allocation; an allocation to a Morpho vault is a Morpho Allocation; a position in a Uniswap or Curve pool is an LP Position; and any other allocation is a Remaining Allocation.
 
-For a listed Instance, the Instance Total CRR that the dashboard shows as in effect replaces the Instance Financial CRR, Instance Smart Contract CRR and Instance Administrative CRR that would otherwise apply under the Atlas. Where a Prime Agent Artifact specifies a CRR for that Instance, the higher of the two applies. An Instance that is not listed keeps the CRR specified in the Atlas.
+###### A.3.2.2.1.4.3 - Floor CRR [Core]  <!-- UUID: 2df24f72-1876-46cf-8ab9-7baa0558bcd2 -->
 
-A 100% CRR that the Atlas requires is not replaced.
+The Floor CRR of an allocation depends on its category, as follows:
+
+- Sky Direct Exposures - 0%
+- LP Positions - 0%
+- SparkLend Allocations - 1%
+- Morpho Allocations - 1.5%
+- Idle Stablecoins - 0%
+- Remaining Allocations - 2%
+
+The Floor CRR is the lowest CRR that a listed allocation can have in Phase 6, since its Phase 6 CRR is the maximum of its Current CRR and its Floor CRR, as specified in [A.3.2.2.1.4.5 - Phase 6 CRR](eea4d283-2019-4046-aa27-e089fd919632). It is also the lowest CRR that an allocation that is not listed can have, as specified in [A.3.2.2.1.4.9 - Allocations Not In The Allocation Schedule](9697ce84-de03-48cd-bb32-d6287b7d5451). Listed allocations may be below their Floor CRR during Phases 1 to 5.
+
+###### A.3.2.2.1.4.4 - Current CRR [Core]  <!-- UUID: ffa587c6-832f-4714-9e78-58ec78e9bbf0 -->
+
+The Current CRR of an allocation is its CRR on November 1, 2026, as specified in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7).
+
+###### A.3.2.2.1.4.5 - Phase 6 CRR [Core]  <!-- UUID: eea4d283-2019-4046-aa27-e089fd919632 -->
+
+The Phase 6 CRR of an allocation is the maximum of its Current CRR and its Floor CRR. It is the CRR at which the phase-in ends in Phase 6 of the timeline specified in [A.3.2.2.1.4.6 - Phase Timeline](664dfbd6-7f5d-4e75-8c44-0746a9c9e9bf), as calculated in [A.3.2.2.1.4.7 - Phase CRR For Phases 1 To 6](b3fe2e62-0406-4c35-872f-e5558126e6d6). The Phase 6 CRR of each listed allocation is specified in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7).
+
+###### A.3.2.2.1.4.6 - Phase Timeline [Core]  <!-- UUID: 664dfbd6-7f5d-4e75-8c44-0746a9c9e9bf -->
+
+The CRR Phase-In Plan proceeds in seven phases. Each phase begins at 00:00 UTC on its start date and ends at 00:00 UTC on the start date of the next phase.
+
+| Phase | Start Date | Share Of Increase Applied |
+| --- | --- | --- |
+| 1 | November 1, 2026 | 0% |
+| 2 | December 1, 2026 | 20% |
+| 3 | January 1, 2027 | 40% |
+| 4 | February 1, 2027 | 60% |
+| 5 | March 1, 2027 | 80% |
+| 6 | April 1, 2027 | 100% |
+| 7 | May 1, 2027 | As specified in [A.3.2.2.1.4.8 - Phase 7 CRR](5d00af91-8c00-44fc-93d3-da150b7d43c7) |
+
+###### A.3.2.2.1.4.7 - Phase CRR For Phases 1 To 6 [Core]  <!-- UUID: b3fe2e62-0406-4c35-872f-e5558126e6d6 -->
+
+During phase $n$, for $n$ from 1 to 6, the Phase-In Plan CRR of an allocation is calculated as follows:
+
+$$
+\text{CRR}_n = \text{CRR}_{\text{current}} + \left( \text{CRR}_{\text{P6}} - \text{CRR}_{\text{current}} \right) \times \frac{n - 1}{5}
+$$
+
+Here $\text{CRR}_{\text{current}}$ is the Current CRR and $\text{CRR}_{\text{P6}}$ is the Phase 6 CRR of the allocation.
+
+For example, an allocation with a Current CRR of 0% and a Phase 6 CRR of 1% has a Phase-In Plan CRR of 0%, 0.2%, 0.4%, 0.6%, 0.8%, and 1% in Phases 1 to 6, respectively.
+
+###### A.3.2.2.1.4.8 - Phase 7 CRR [Core]  <!-- UUID: 5d00af91-8c00-44fc-93d3-da150b7d43c7 -->
+
+From the start of Phase 7, the Phase-In Plan CRR of an allocation whose Phase 7 CRR is specified in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7) as "Maximum of CORE CRR and X%", for a fixed percentage X, is the maximum of:
+
+- the CORE CRR of the allocation, as specified in [A.3.2.2.1.1.1.1.1 - Process For Calculating Instance Financial RRC](0442fb55-5abb-4fa8-8f50-9a6f0bf6b86f); and
+- X%.
+
+If no CORE CRR is available for such an allocation, as specified in [A.3.2.2.1.1.1.1.1.5.4 - Unavailable CORE CRR](68880426-1981-4ad0-919e-8d8b7114f534), its Phase-In Plan CRR is X%.
+
+The Phase-In Plan CRR of any other listed allocation is its Phase 7 CRR as specified in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7).
+
+###### A.3.2.2.1.4.9 - Allocations Not In The Allocation Schedule [Core]  <!-- UUID: 9697ce84-de03-48cd-bb32-d6287b7d5451 -->
+
+An allocation that is not listed in [A.3.2.2.1.4.11 - Allocation Schedule](7beb5201-fb5e-43bb-aa0d-9b80196298e7) has a Phase-In Plan CRR equal to its Floor CRR until the start of Phase 7.
+
+From the start of Phase 7, the Phase-In Plan CRR of an unlisted allocation to a protocol listed in [A.3.2.2.1.1.1.1.2 - Covered Protocols](881a9eee-1d05-4394-b0eb-cad2f9c1b181) is the maximum of its CORE CRR and its Floor CRR, and the Phase-In Plan CRR of any other unlisted allocation is its Floor CRR. If no CORE CRR is available for such an allocation, as specified in [A.3.2.2.1.1.1.1.1.5.4 - Unavailable CORE CRR](68880426-1981-4ad0-919e-8d8b7114f534), its Phase-In Plan CRR is its Floor CRR.
+
+For example, a Morpho vault onboarded during Phase 4 has a Phase-In Plan CRR of 1.5% from its onboarding.
+
+###### A.3.2.2.1.4.10 - Allocations Subject To Other Phase-In Plans [Core]  <!-- UUID: 88c75645-91e1-4bb7-904b-f8be4d2d9e7e -->
+
+Some allocations are also subject to a CRR schedule specified in the Artifact of a Prime Agent. The CRR of such an allocation is determined as specified in [A.3.2.2.1.4.1 - Precedence Of Phase-In Plan CRR](5233415a-81ab-4245-9675-7b4be24a9765), and is never lower than its Phase-In Plan CRR.
+
+For example, the CRR of Osero's Gauntlet USDC Prime Morpho Vault V2 (ogusdcp) is the maximum of its Phase-In Plan CRR and the CRR specified in [A.6.1.1.7.2.6.1.3.1.1.1.2.5.2 - Capital Ratio Requirement](f61b71cf-6b5b-41a8-8897-9f1289464745).
+
+###### A.3.2.2.1.4.11 - Allocation Schedule [Core]  <!-- UUID: 7beb5201-fb5e-43bb-aa0d-9b80196298e7 -->
+
+The listed allocations of the CRR Phase-In Plan and their CRRs are specified below. An allocation is identified by its Prime Agent, network, and address and, where specified, by the wallet holding it. A Wallet of "All" covers every wallet of the Prime Agent.
+
+| Prime Agent | Allocation | Network | Address | Wallet | Category | Current CRR | Phase 6 CRR | Phase 7 CRR |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Grove | basinJTRSY | Ethereum Mainnet | `0xf08943f817e1F902dEbC884c7B19Ea5764594Ac9` | All | Remaining Allocation | 0.5% | 2% | 2% |
+| Grove | BUIDL-I | Ethereum Mainnet | `0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041` | All | Sky Direct Exposure | 0% | 0% | 0% |
+| Grove | ACRDX | Plume | `0x9477724Bb54AD5417de8Baff29e59DF3fB4DA74f` | All | Remaining Allocation | 9.99% | 9.99% | 9.99% |
+| Grove | JAAA | Avalanche | `0x58F93d6b1EF2F44eC379Cb975657C132CBeD3B6b` | All | Remaining Allocation | 1.6% | 2% | 2% |
+| Grove | JAAA | Ethereum Mainnet | `0x5a0F93D040De44e78F251b03c43be9CF317Dcf64` | All | Remaining Allocation | 1.6% | 2% | 2% |
+| Grove | JTRSY | Ethereum Mainnet | `0x8c213ee79581Ff4984583C6a801e5263418C4b86` | All | Sky Direct Exposure | 0% | 0% | 0% |
+| Grove | GALAXY | Ethereum Mainnet | `0x3E23311f9FF660E3c3d87E4b7c207b3c3D7e04f0` | All | Remaining Allocation | 2% | 2% | Maximum of CORE CRR and 2% |
+| Grove | GACLO-1 | Avalanche | `0x2C0aDFF8e114f3cA106051144353aC703D24B901` | All | Remaining Allocation | 0.85% | 2% | 2% |
+| Grove | grove-bbqUSDC | Base | `0xBeEf2d50B428675a1921bC6bBF4bfb9D8cF1461A` | All | Morpho Allocation | 0% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Grove | grove-bbqUSDC | Ethereum Mainnet | `0xBeefF08dF54897e7544aB01d0e86f013DA354111` | All | Morpho Allocation | 0.23% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Grove | grove-steakUSDC | Base | `0xbeef0786756810478b88982DE00F3CD7fdB8e7c7` | All | Morpho Allocation | 0% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Grove | groveUSDG | Robinhood Chain | `0xBEEff039907422219Fb367e525954DDC092854d9` | All | Morpho Allocation | 0.65% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Grove | STAC | Ethereum Mainnet | `0x51C2d74017390CbBd30550179A16A1c28F7210fc` | All | Remaining Allocation | 1.6% | 2% | 2% |
+| Grove | UNIV3-LP-AUSD-USDC | Ethereum Mainnet | `0xbAFeAd7c60Ea473758ED6c6021505E8BBd7e8E5d` | All | LP Position | 0% | 0% | 0% |
+| Spark | ANCHORAGE | Ethereum Mainnet | `0x49506C3Aa028693458d6eE816b2EC28522946872` | All | Remaining Allocation | 3% | 3% | Maximum of CORE CRR and 2% |
+| Spark | sparkPrimeUSDC1 | Ethereum Mainnet | `0x38464507E02c983F20428a6E8566693fE9e422a9` | All | Remaining Allocation | 50% | 50% | 50% |
+| Spark | spDAI | Ethereum Mainnet | `0x73e65DBD630f90604062f6E02fAb9138e713edD9` | All | Morpho Allocation | 3.52% | 3.52% | 3.52% |
+| Spark | sparkUSDC | Base | `0x7BfA7C4f149E7415b73bdeDfe609237e29CBF34A` | All | Morpho Allocation | 0% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Spark | sparkUSDCbc | Ethereum Mainnet | `0x56A76b428244a50513ec81e225a293d128fd581D` | All | Morpho Allocation | 0.84% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Spark | sparkUSDTbc | Ethereum Mainnet | `0xb0c424116172B55CbB6dD3136F5989F7959e5B91` | All | Morpho Allocation | 0.95% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Spark | sxsRLUSD | Ethereum Mainnet | `0xFC8C624B6080a0a780583799f2A862DE936F6E22` | All | Morpho Allocation | 0% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Spark | spUSDG | Robinhood Chain | `0xde770c84FE66E063336b31737cFE9790f18c4087` | All | Morpho Allocation | 0% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Spark | spUSDT | X Layer | `0xc358c90D32375721Cb3924320Fdc2F8B694347Ca` | All | Remaining Allocation | 100% | 100% | 100% |
+| Spark | fsUSDS | Ethereum Mainnet | `0x2BBE31d63E6813E3AC858C04dae43FB2a72B0D11` | All | Remaining Allocation | 100% | 100% | 100% |
+| Spark | fsUSDS | Base | `0xf62e339f21d8018940f188F6987Bcdf02A849619` | All | Remaining Allocation | 100% | 100% | 100% |
+| Spark | fsUSDS | Arbitrum | `0x3459fcc94390C3372c0F7B4cD3F8795F0E5aFE96` | All | Remaining Allocation | 100% | 100% | 100% |
+| Spark | spDAI | Ethereum Mainnet | `0x4DEDf26112B3Ec8eC46e7E31EA5e123490B05B8B` | All | SparkLend Allocation | 0% | 1% | Maximum of CORE CRR and 1% |
+| Spark | spPYUSD | Ethereum Mainnet | `0x779224df1c756b4EDD899854F32a53E8c2B2ce5d` | All | SparkLend Allocation | 0% | 1% | Maximum of CORE CRR and 1% |
+| Spark | spRLUSD | Ethereum Mainnet | `0x59275Fb72c8004F44BA44432e25082932Fd677f1` | All | SparkLend Allocation | 0% | 1% | Maximum of CORE CRR and 1% |
+| Spark | spUSDC | Ethereum Mainnet | `0x377C3bd93f2a2984E1E7bE6A5C22c525eD4A4815` | All | SparkLend Allocation | 0% | 1% | Maximum of CORE CRR and 1% |
+| Spark | spUSDS | Ethereum Mainnet | `0xC02aB1A5eaA8d1B114EF786D9bde108cD4364359` | All | SparkLend Allocation | 0% | 1% | Maximum of CORE CRR and 1% |
+| Spark | spUSDT | Ethereum Mainnet | `0xe7dF13b8e3d6740fe17CBE928C7334243d86c92f` | All | SparkLend Allocation | 0.12% | 1% | Maximum of CORE CRR and 1% |
+| Spark | UNI-V4-PYUSD-USDS | Ethereum Mainnet | `0xe63e32b2ae40601662f760d6bf5d771057324fbd97784fe1d3717069f7b75d45` | All | LP Position | 0% | 0% | 0% |
+| Spark | UNI-V4-RLUSD-USDS | Ethereum Mainnet | `0x9035721b23481db3888fd201b9c2b26dbc3af60258bca65e669f2ed98dc8eb4f` | All | LP Position | 0% | 0% | 0% |
+| Spark | UNI-V4-USDT-USDS | Ethereum Mainnet | `0x3b1b1f2e775a6db1664f8e7d59ad568605ea2406312c11aef03146c0cf89d5b9` | All | LP Position | 0% | 0% | 0% |
+| Osero | ogusdcp | Ethereum Mainnet | `0x802148D518A6De2aF866f9A61ffB5e5C39156dB2` | All | Morpho Allocation | 1.5% | 1.5% | Maximum of CORE CRR and 1.5% |
+| Obex | syrupUSDC | Ethereum Mainnet | `0x80ac24aA929eaF5013f6436cdA2a7ba190f5Cc0b` | All | Remaining Allocation | 3% | 3% | Maximum of CORE CRR and 2% |
 
 #### A.3.2.2.2 - Core Risk Capital Parameters [Core]  <!-- UUID: 15276567-bf61-4c27-8aa2-2f27da831a48 -->
 
@@ -2324,9 +2157,13 @@ The documents herein define the process for adjusting the calculation of Require
 
 To the extent that a change to the implementation of the Risk Capital framework or a parameter set by Sky Governance changes the Required Risk Capital or Total Risk Capital, the change will phase in over time. The Prime Agent must provide 50% of the additional Total Risk Capital necessary to comply with the change within seven (7) calendar days of the change, and the remaining 50% on a pro rata basis over the following twenty one (21) calendar days.
 
+This does not apply to changes in CRR made by [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870), which phase in on the timeline specified therein.
+
 ###### A.3.2.2.6.2.2 - No Penalties For Changes In Methodology Or Governance Parameters In Near Term [Core]  <!-- UUID: e083b732-237d-461b-92a4-fe91ea636e3f -->
 
 In the near term as the Risk Capital implementation continues to be developed, Prime Agents will not be subject to penalties for failing to supply the incremental capital required by changes to the Risk Capital implementation. However, Operational GovOps must reduce the exposure to Allocation Conduits managed by the Prime Agent to bring it back into compliance with capital requirements if the Prime Agent does not work in good faith to provide the additional capital on the timeline specified above.
+
+This does not apply to changes in CRR made by [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). Breaches of Risk Capital requirements caused by the start of a phase of the CRR Phase-In Plan are subject to the penalties specified in [A.3.2.2.7.2 - Penalty Mechanisms](b8ee2d12-c94b-4d22-b55e-d2b6e6d94ad0).
 
 #### A.3.2.2.7 - Monitoring And Penalty Mechanisms [Core]  <!-- UUID: 50035dc9-4cab-4141-a5d8-a8a4e6870a56 -->
 
@@ -4018,3 +3855,21 @@ The current Phased-Out Genesis Capital for each Genesis Agent is:
 - Osero - 0 USDS
 - Amatsu - 0 USDS
 - Ozone - 0 USDS
+
+##### A.3.7.1.6.7 - Prime Agent SubProxy Balance Requirement [Core]  <!-- UUID: 8894272c-9379-4a3e-b878-8def47ab84e1 -->
+
+The documents herein restrict a Prime Agent that is a Genesis Agent from reducing its SubProxy balance below its Eligible Genesis Capital, as specified in [A.3.7.1.6.6 - Genesis Capital](18f3de06-064b-4b08-a855-4720240e37f5), to support the Genesis Capital Backstop.
+
+###### A.3.7.1.6.7.1 - SubProxy Balance [Core]  <!-- UUID: eb9612d3-9645-4735-8f1c-f2758074cabd -->
+
+The SubProxy balance of a Prime Agent is the sum of the USDS and Dai held in its SubProxy and the USDS value of the sUSDS held in its SubProxy.
+
+###### A.3.7.1.6.7.2 - Restriction On Transfers Below Eligible Genesis Capital [Core]  <!-- UUID: f146ad8d-5d93-484e-aef8-c36f1d07c4a1 -->
+
+A Prime Agent that is a Genesis Agent must not make or request any transfer from its SubProxy, or take any other action, that would cause its SubProxy balance to fall below its Eligible Genesis Capital or, if its SubProxy balance is already below its Eligible Genesis Capital, that would reduce its SubProxy balance further.
+
+This restriction does not apply to (1) transfers and other actions required by the Sky Core Atlas, including settlement under the Monthly Settlement Cycle, the collection of penalties, and transfers under the Genesis Capital Backstop, and (2) transfers and other actions specified in a Sky Core Atlas document, including an Ecosystem Accord.
+
+###### A.3.7.1.6.7.3 - Review Of SubProxy Transfers [Core]  <!-- UUID: 6bb32041-55e6-499c-a886-c58df28929ec -->
+
+Core GovOps confirms that a transfer from the SubProxy of a Prime Agent that is a Genesis Agent complies with [A.3.7.1.6.7.2 - Restriction On Transfers Below Eligible Genesis Capital](f146ad8d-5d93-484e-aef8-c36f1d07c4a1) before the transfer is included in an Executive Vote. A transfer that does not comply is not included in the Executive Vote.
