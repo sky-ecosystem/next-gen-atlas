@@ -8007,7 +8007,7 @@ The withdrawal rate limit parameter is:
 The swap rate limit parameters are:
 
 - `maxAmount`: 5,000,000 AUSD/USDC
-- `slope`: 100,000,000 AUSD/USDC per day
+- `slope`: 10,000,000 AUSD/USDC per day
 - `maxSlippage`: 0.1%
 
 ###### A.6.1.1.2.2.6.1.3.1.12.1.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 9e2b3dee-8c09-4a75-888a-b1608201f1bc -->
