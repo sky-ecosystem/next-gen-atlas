@@ -2292,6 +2292,13 @@ The maximum amount of USDT that can be bridged from the Ethereum Mainnet ALM Pro
 - `maxAmount`: 0
 - `slope`: 0
 
+###### A.6.1.1.1.2.6.1.2.1.1.3.1.7 - Maximum USDC Bridged From Ethereum Mainnet To Arbitrum Via Circle CCTP [Core]  <!-- UUID: f276868c-a73b-414f-8af2-908f222e7a51 -->
+
+The maximum amount of USDC that can be bridged from the Ethereum Mainnet ALM Proxy to the Arbitrum ALM Proxy through CCTP v2 (`LIMIT_USDC_TO_DOMAIN`, hashed with Arbitrum domain) is specified in the document herein.
+
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 50,000,000 USDC per day
+
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2 - Base [Core]  <!-- UUID: e2055ff1-f601-4923-b186-57513a2cf682 -->
 
 The documents herein list the current `RateLimits` for the Spark Liquidity Layer on Base.
@@ -2307,8 +2314,7 @@ The maximum amount of USDC that can be deposited into the PSM (`LIMIT_PSM_DEPOSI
 
 The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDC`) is specified in the document herein.
 
-- `maxAmount`: 50,000,000 USDC
-- `slope`: 50,000,000 USDC per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.3 - Base USDS Deposit Maximum [Core]  <!-- UUID: 38d0e2c3-3702-4906-b230-66a152dd998d -->
 
@@ -2367,8 +2373,7 @@ The maximum amount of USDC that can be deposited into the PSM (`LIMIT_PSM_DEPOSI
 
 The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Spark Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Spark Artifact.
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.3 - Arbitrum USDS Deposit Maximum [Core]  <!-- UUID: ddf6a5b7-5c41-4c80-8ad9-0222ef558fb4 -->
 
@@ -2673,8 +2678,8 @@ The aggregate CCTP limit is specified in the document herein.
 
 The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to the Ethereum ALM Proxy through CCTP v2 is specified in the document herein.
 
-- `maxAmount`: 5,000,000 USDC
-- `slope`: 50,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
@@ -5877,10 +5882,9 @@ The inflow rate limit parameters are:
 
 ###### A.6.1.1.1.2.6.1.3.1.6.1.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 7b1bcd5c-8af6-46bd-8fb0-cbac22bae80a -->
 
-The outflow rate limit parameters are:
+The outflow rate limit parameter is:
 
-- `maxAmount`: 50,000,000 PYUSD/USDS
-- `slope`: 200,000,000 PYUSD/USDS per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.6.1.2.4.3 - Swap Rate Limit [Core]  <!-- UUID: 1a2ba197-1389-4cdd-8e55-ca950ecacdca -->
 
@@ -5984,10 +5988,9 @@ The inflow rate limit parameters are:
 
 ###### A.6.1.1.1.2.6.1.3.1.6.2.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 2a7d1855-feb9-4a16-b726-144f52c89dd3 -->
 
-The outflow rate limit parameters are:
+The outflow rate limit parameter is:
 
-- `maxAmount`: 50,000,000 USDT/USDS
-- `slope`: 200,000,000 USDT/USDS per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.6.2.2.4.3 - Swap Rate Limit [Core]  <!-- UUID: 18355afe-c656-47a5-8867-206263d8cb09 -->
 
