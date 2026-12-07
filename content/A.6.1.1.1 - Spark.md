@@ -13914,8 +13914,8 @@ The aggregate CCTP limit is specified in the document herein.
 
 The maximum amount of USDC that can be bridged from the X Layer Spark Savings USDC Diamond PAU ALM Proxy to the Ethereum Spark Savings USDC Diamond PAU ALM Proxy through CCTP v2 is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDC
-- `slope`: 250,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.3.5.4.3.2.6 - Operational Configuration [Core]  <!-- UUID: 9e27ffb6-3b4c-418c-a552-1b22437d9069 -->
 
