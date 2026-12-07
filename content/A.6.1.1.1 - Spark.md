@@ -5363,7 +5363,7 @@ The documents herein contain the Instance Configuration Document for the Spark S
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.2 - Parameters [Core]  <!-- UUID: 14fe988d-d2a9-4c95-b0d3-63fe58ab40d5 -->
 
-The documents herein define the parameters of the Spark Savings v2 ETH Instance of the Allocation System Primitive.
+The documents herein define the parameters of the Spark Savings v2 USDC Instance of the Allocation System Primitive.
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.2.1 - Instance Identifiers [Core]  <!-- UUID: a4a68c40-17d3-4a60-ac15-c2bfe0fa7a3e -->
 
@@ -5431,11 +5431,11 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.1.3 - Setter [Core]  <!-- UUID: ca64abf7-8cd3-4368-8c83-bca52968008d -->
 
-`0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC`
+`0x7c9879C80B3B00D3965545e751784f44a3376098`
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.1.4 - Taker [Core]  <!-- UUID: 35c9a6ce-92f8-4a3a-a95a-0e2513360afd -->
 
-`0x1601843c5E9bC251A3272907010AFa41Fa18347E`
+`0x8D719A830b00e5571db00D173505CD56c0Ec224a`
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.2 - Risk Parameters Current Configuration [Core]  <!-- UUID: 135300b0-5b11-4d6f-8b26-9aef99f5fb39 -->
 
@@ -5449,17 +5449,29 @@ The Risk parameters are:
 - Max yield: 10%
 - Current yield (at launch): 0%
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2 - Rate Limits [Core]  <!-- UUID: 9ea0e72b-2fc7-4291-b589-3414cdb7baac -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2 - Rate Limit IDs [Core]  <!-- UUID: 6a004304-a192-41b5-ab19-a4d345acaef8 -->
+
+The specific `RateLimitID`(s) for this conduit's take and transfer operations are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.1 - Take Rate Limit ID [Core]  <!-- UUID: 616f38bc-d0f7-4997-9d7d-64a4433499bd -->
+
+The Take RateLimitID is: `0x551ef1c80901ee595b1b050448a47310d62b478340eeadc1b630250809d5b5b6`
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.2 - Transfer Rate Limit ID [Core]  <!-- UUID: 38e68204-cb7c-46b8-8101-0649130846fe -->
+
+The Transfer RateLimitID is: `0x4c0f2ac6cd9c5fec4a4fbe464c7a389699aaa5e30f881eff343b4dc52358d030`
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3 - Rate Limits [Core]  <!-- UUID: 9ea0e72b-2fc7-4291-b589-3414cdb7baac -->
 
 The current `maxAmount` for this conduit's take and transfer operations are defined in the subdocuments herein.
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.1 - Take Rate Limit [Core]  <!-- UUID: 4b64fc4a-b6ef-49d9-b212-8894526b680d -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 4b64fc4a-b6ef-49d9-b212-8894526b680d -->
 
 The take rate limit parameter is:
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.2 - Transfer Rate Limit [Core]  <!-- UUID: a3af1ab3-c7a5-4f27-90db-0c01ac73f39e -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: a3af1ab3-c7a5-4f27-90db-0c01ac73f39e -->
 
 The transfer rate limit parameter is:
 
@@ -13189,8 +13201,8 @@ The subdocuments herein provide the current configuration of Spark Savings oncha
 The current parameters for Spark Savings USDC on Ethereum are:
 
 - Default admin role: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
-- Setter role: 0xe5c6318456a7Cb6f74f93B4eee4616dB5fcef699
-- Taker role: 0x1601843c5E9bC251A3272907010AFa41Fa18347E
+- Setter role: 0x7c9879C80B3B00D3965545e751784f44a3376098
+- Taker role: 0x8D719A830b00e5571db00D173505CD56c0Ec224a
 - Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 10%
