@@ -13857,7 +13857,7 @@ The documents herein define the X Layer Spark Savings USDC Diamond PAU roles and
 
 ###### A.6.1.1.1.3.5.4.3.2.2.1 - Diamond PAU Roles [Core]  <!-- UUID: ee36c126-558b-4571-ac52-09db30d45568 -->
 
-The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The spUSDC PAU Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls`.
+The X Layer Spark Executor (`0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The spUSDC PAU Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls` and `SETTER_ROLE` on spUSDC. The ALM Proxy holds `TAKER_ROLE` on spUSDC.
 
 ###### A.6.1.1.1.3.5.4.3.2.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: d861d062-aa11-4325-a73b-8470224d4b4b -->
 
@@ -13894,25 +13894,25 @@ The rate limit IDs for the X Layer Spark Savings USDC Diamond PAU are specified 
 
 ###### A.6.1.1.1.3.5.4.3.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: 98fd447a-708a-480f-a65a-05ed6e30694f -->
 
-The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+The Aggregate CCTP RateLimitID is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`
 
 ###### A.6.1.1.1.3.5.4.3.2.4.2 - CCTP To Ethereum Rate Limit ID [Core]  <!-- UUID: 6708cadd-2db2-4bfe-940d-d5252a21af78 -->
 
-The CCTP To Ethereum RateLimitID (`cctp_getToDomainRateLimitKey(0)`, Circle domain 0) is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
+The CCTP To Ethereum RateLimitID is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`
 
 ###### A.6.1.1.1.3.5.4.3.2.5 - Rate Limits [Core]  <!-- UUID: 57065b61-1c35-48c8-87ca-827dc58766fe -->
 
 The rate limits for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
 
-###### A.6.1.1.1.3.5.4.3.2.5.1 - Aggregate CCTP Limit [Core]  <!-- UUID: d2dca2b3-2ba7-4ee5-b47c-ca7ccb1bfd66 -->
+###### A.6.1.1.1.3.5.4.3.2.5.1 - Aggregate CCTP Rate Limit [Core]  <!-- UUID: d2dca2b3-2ba7-4ee5-b47c-ca7ccb1bfd66 -->
 
-The aggregate CCTP limit is specified in the document herein.
+The aggregate CCTP rate limit parameter is:
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.1.3.5.4.3.2.5.2 - CCTP To Ethereum Limit [Core]  <!-- UUID: 7a3d8df1-e3b1-4a4b-9e7b-afd3d1f1b9c6 -->
+###### A.6.1.1.1.3.5.4.3.2.5.2 - CCTP To Ethereum Rate Limit [Core]  <!-- UUID: 7a3d8df1-e3b1-4a4b-9e7b-afd3d1f1b9c6 -->
 
-The maximum amount of USDC that can be bridged from the X Layer Spark Savings USDC Diamond PAU ALM Proxy to the Ethereum Spark Savings USDC Diamond PAU ALM Proxy through CCTP v2 is specified in the document herein.
+The CCTP To Ethereum rate limit parameters are:
 
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 500,000,000 USDC per day
@@ -13935,7 +13935,7 @@ Phoenix Labs monitors takes, transfers, CCTP transfers, Morpho vault deposits an
 
 ###### A.6.1.1.1.3.5.4.3.2.7 - Emergency Protocol [Core]  <!-- UUID: 578fee55-4a4b-4323-b529-8c10140990c2 -->
 
-A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent without a spell or delay. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both. Removing all actors stops Diamond PAU operations through the spUSDC PAU Administered Agent.
+A revoker may call `removeActor(actor)` on the spUSDC PAU Administered Agent. The agent operates both the Spark Savings USDC and the Spark Savings USDG Diamond PAUs on X Layer, so removing an actor stops its operations through both.
 
 ### A.6.1.1.1.3.6 - Strategic Investments [Core]  <!-- UUID: a05cc5db-64e5-4279-84ed-e93d4aa67c38 -->
 
