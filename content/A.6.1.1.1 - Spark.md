@@ -13884,6 +13884,10 @@ The Spark Savings USDC Diamond PAU uses the Transfer Asset Facet (`TRANSFER_ASSE
 
 The Spark Savings USDC Diamond PAU uses the CCTP Facet (`CCTP_FACET`) to bridge USDC cross-chain through Circle's Cross-Chain Transfer Protocol (CCTP). Its address on X Layer is `0x4a966353B421dF6ddd08E432A1E55B884Cb92D4E`.
 
+###### A.6.1.1.1.3.5.4.3.2.3.4 - ERC-4626 Facet [Core]  <!-- UUID: 01785624-c183-4d2a-92e6-6b02e7362dc0 -->
+
+The Spark Savings USDC Diamond PAU uses the ERC-4626 Facet (`ERC4626_FACET`) to deposit USDC into the Spark-curated Morpho USDC vault and withdraw USDC from the vault. Its address on X Layer is `0x3fC45da74c30644172620520F6bAf6783aec11F2`.
+
 ###### A.6.1.1.1.3.5.4.3.2.4 - Rate Limit IDs [Core]  <!-- UUID: 8ecd0278-daff-4211-96d7-b3d75bfe7c0c -->
 
 The rate limit IDs for the X Layer Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
@@ -13927,7 +13931,7 @@ The CCTP domain parameters for transfers from the X Layer Spark Savings USDC Dia
 
 ###### A.6.1.1.1.3.5.4.3.2.6.2 - Monitoring [Core]  <!-- UUID: fbf191f9-45e7-4a36-bd2f-46af33f33bfb -->
 
-Phoenix Labs monitors takes, transfers, CCTP transfers and role changes on the Diamond PAU, spUSDC PAU Administered Agent and Spark Savings USDC vault. CCTP transfers to Ethereum are checked to confirm receipt by the Ethereum Spark Savings USDC Diamond PAU ALM Proxy.
+Phoenix Labs monitors takes, transfers, CCTP transfers, Morpho vault deposits and withdrawals, and role changes on the Diamond PAU, spUSDC PAU Administered Agent and Spark Savings USDC vault. CCTP transfers to Ethereum are checked to confirm receipt by the Ethereum Spark Savings USDC Diamond PAU ALM Proxy.
 
 ###### A.6.1.1.1.3.5.4.3.2.7 - Emergency Protocol [Core]  <!-- UUID: 578fee55-4a4b-4323-b529-8c10140990c2 -->
 
