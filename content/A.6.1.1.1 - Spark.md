@@ -1298,6 +1298,10 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 
 This Instance’s associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.1.3.3 - Ethereum Mainnet - Sentora RLUSD Morpho Vault V2 Instance Configuration Document](111e9f8c-170b-4373-827a-68f3277cacf1).
 
+###### A.6.1.1.1.2.6.1.1.2.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document Location [Core]  <!-- UUID: 06705e51-f5f0-4f44-a20d-793aba721bbd -->
+
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document](84a11305-68b2-4d9a-b4e0-5542c085ad40).
+
 ###### A.6.1.1.1.2.6.1.1.2.1.4 - Spark Savings V2 [Core]  <!-- UUID: e59ca947-aa8d-4ab7-84b1-78422348a2d5 -->
 
 The Ethereum Mainnet Instances Directory of the Spark Savings v2 with `Active` Status are stored herein.
@@ -5236,6 +5240,207 @@ The documents herein contain exposure details for this Instance.
 - Pool ID: 0xa128dddc761075df9a9a60689f3a41a989b245aad506352c509c0c3a76a9ec6b
 - Absolute cap: 250 million
 - Relative cap: 10%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document [Core]  <!-- UUID: 84a11305-68b2-4d9a-b4e0-5542c085ad40 -->
+
+The documents herein contain the Instance Configuration Document for the Sentora PYUSD Morpho Vault V2 Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.1 - RRC Framework Full Implementation [Core]  <!-- UUID: ba2e7cad-55e5-443f-81cb-c4e273f6780d -->
+
+**`Pending`**
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2 - Parameters [Core]  <!-- UUID: ca4b313e-5f80-421f-9b14-605a4891c9d1 -->
+
+The documents herein define the parameters of the Sentora PYUSD Morpho Vault V2 Instance of the Allocation System Primitive.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1 - Instance Identifiers [Core]  <!-- UUID: de602abe-9845-44dd-a179-0a0e04985ff9 -->
+
+The documents herein define the Instance identifiers
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.1 - Network [Core]  <!-- UUID: da561075-62b6-4058-9e52-11dc04e7a869 -->
+
+Ethereum Mainnet
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.2 - Target Protocol [Core]  <!-- UUID: 22cec149-e052-4e2a-a394-f77740bef307 -->
+
+Morpho Vaults V2
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.3 - Asset Supplied By Spark Liquidity Layer [Core]  <!-- UUID: 0039680a-5188-43a9-a051-875b464c631e -->
+
+PYUSD
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.4 - Token [Core]  <!-- UUID: db6975bf-2702-4ee3-b61d-7cd8d722410a -->
+
+sxsPYUSD
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2 - Contract Addresses [Core]  <!-- UUID: 0687da9c-f1a1-4f02-a4a6-a65d5a6aa7bc -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.1 - Token Address [Core]  <!-- UUID: d69d8345-ebbb-4a42-a1cd-bfccaefca087 -->
+
+`0x5c0896de1d85AeEb77731f16f2cAfB3133947316`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: 085be266-3ad3-45f7-96dc-07c071f84d71 -->
+
+`0x6c3ea9036406852006290770BEdFcAbA0e23A0e8`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.3 - Allocator Role Addresses [Core]  <!-- UUID: 88797252-ebea-4274-9811-9ae7b962450b -->
+
+The Allocator role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+| Sentora | `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3 - Rate Limit IDs [Core]  <!-- UUID: 8498cda6-0cf9-463b-baf0-d4c35e2a2b9b -->
+
+The specific `RateLimitID`(s) for this conduit’s inflow and outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 53b08caa-c2f6-48aa-abf9-ffee19f4d443 -->
+
+The inflow RateLimitID is: `0x45b7c54fc7cfe6a274180d45c23af3759ebf0173e0b6355c4dd2768f20baf2d8`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 58646b7c-9aed-4c58-9c86-44823418a6c6 -->
+
+The outflow RateLimitID is: `0x1bc8ed0bf9e3f313467385c779b79358f74ee1313d31d099ab7e6c7947f027f6`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4 - Rate Limits [Core]  <!-- UUID: 50253f36-4e28-4b14-9949-9eefcb7a9d49 -->
+
+The current `maxAmount` and `slope` for this conduit’s inflow/outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 52dad504-7807-4594-b465-06674cb502e4 -->
+
+The inflow rate limit parameters are:
+
+- `maxAmount`: 10,000,000 PYUSD
+- `slope`: 100,000,000 PYUSD per day
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 771e9890-9d01-477d-a9f6-793689524a13 -->
+
+The outflow rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 230106a5-6078-46fd-8237-e237d457719e -->
+
+The documents herein contain specific off-chain parameters for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.3 - Instance-specific Operational Processes [Core]  <!-- UUID: 0b159442-9174-4631-bbe8-b40d6dd8e346 -->
+
+The documents herein contain operational procedures or monitoring requirements unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer processes.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4 - Instance-specific Operational Parameters [Core]  <!-- UUID: c55f3c70-bfd2-4d9a-8ffa-35051898747f -->
+
+The documents herein contain operational parameters or configuration details unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer parameters.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1 - Contract Addresses [Core]  <!-- UUID: 07a58f6a-beca-4197-87c6-8dd9a8d034e0 -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.1 - Curator Role Address [Core]  <!-- UUID: 507beab6-0685-4581-b6bb-9bd48f0e26b6 -->
+
+The Curator role is held jointly by Soter Labs and Sentora through the Curator Multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`.
+
+The co-curator addresses are:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xAB5710211458FC8d7E0Be628202F47DdbD3F38Eb` |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.2 - Sentinel Role Addresses [Core]  <!-- UUID: 73ba7522-089a-4d47-a091-685499218015 -->
+
+The Sentinel role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Operational GovOps Soter Labs | `0xf5748bBeFa17505b2F7222B23ae11584932C908B` |
+| Soter Labs | `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80` |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.3 - Owner Role Address [Core]  <!-- UUID: 21901fd3-acc4-42fb-b950-b0d27395dc6c -->
+
+The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75dF86De36421f06af8c4`.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2 - Timelocks [Core]  <!-- UUID: 90546224-135b-461f-9220-e1127fd5f577 -->
+
+The vault timelocks for this Instance are defined in the subdocuments herein, following [A.2.2.10.1.1.1.3.3.1 - Vault Timelock Requirements](14aba6cb-eb34-4780-84c1-908666835569). The adapter timelocks follow [A.2.2.10.1.1.1.3.3.2 - Adapter Timelock Requirements](91ba9acf-6ed7-4214-8b6b-adfb03427ae1).
+
+The following vault functions are intended to be permanently abdicated:
+
+- `setAdapterRegistry`
+- `setReceiveSharesGate`
+- `setSendSharesGate`
+- `setReceiveAssetsGate`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.1 - Seven-Day Timelocks [Core]  <!-- UUID: a8c26a36-8c0c-43bb-9a6f-fa9be57f6a67 -->
+
+The following functions have a timelock delay of 168 hours (7 days):
+
+- `addAdapter`
+- `removeAdapter`
+- `increaseAbsoluteCap`
+- `increaseRelativeCap`
+- `setSendAssetsGate`
+- `increaseTimelock`
+- `abdicate`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.2 - Three-Day Timelocks [Core]  <!-- UUID: b529c8de-eddb-4a8a-8dd0-4e259ad4379a -->
+
+The following functions have a timelock delay of 72 hours (3 days):
+
+- `setPerformanceFee`
+- `setManagementFee`
+- `setPerformanceFeeRecipient`
+- `setManagementFeeRecipient`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.3 - Functions Without A Timelock [Core]  <!-- UUID: cd80a39b-147c-4c10-9638-66e36004a642 -->
+
+The following functions have a timelock delay of 0 hours (no delay):
+
+- `setIsAllocator`
+- `setForceDeallocatePenalty`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.3 - Max Exchange Rate [Core]  <!-- UUID: 2d6f8988-8340-4142-8223-805ff5536a9f -->
+
+Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 PYUSD:
+
+- `setMaxExchangeRate(SENTORA_PYUSD_VAULT, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.4 - Force-Deallocate Penalty [Core]  <!-- UUID: a6e78ecc-96e4-44f4-98e5-6650f68fd6cf -->
+
+Force-Deallocate Penalty: 0.01%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5 - Market Exposure [Core]  <!-- UUID: c711709c-4b60-4c7a-99df-59d82d02fd9e -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.1 - WBTC/PYUSD 86% LLTV Pool [Core]  <!-- UUID: e01d3004-ba91-41c9-9654-3d55107c5d33 -->
+
+- Pool ID: 0x83b08b4d9c65bb4fc436e404a97a0597258967f916be46f3035cb803abc64de6
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.2 - WETH/PYUSD 86% LLTV Pool [Core]  <!-- UUID: a17cbd0c-a145-4d5b-996b-01724384a019 -->
+
+- Pool ID: 0x1669f02dddb7b2e6f765c86bd4510c5d7ad24a9f9411c6c025ea7d69f38512e7
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.3 - cbBTC/PYUSD 86% LLTV Pool [Core]  <!-- UUID: 8d5ab987-7cc4-43f6-bfa9-62d644ae9463 -->
+
+- Pool ID: 0xb9c683303636f1907455ac7c10358ac95b1b61df2d2f972545bed0b9d02d8fdc
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.4 - weETH/PYUSD 77% LLTV Pool [Core]  <!-- UUID: 193200f2-05d1-4173-a2d8-8b3e85a11e8a -->
+
+- Pool ID: 0x33645b978cd82c7a8992c6dde683512911f8974a362e5240ef2df5350ac734a7
+- Absolute cap: 5 million
+- Relative cap: 100%
 
 ###### A.6.1.1.1.2.6.1.3.1.4 - Spark Savings V2 [Core]  <!-- UUID: 47f2b461-1d82-4ee8-8cd2-39c95184c51b -->
 
@@ -14689,6 +14894,17 @@ The Sentora RLUSD Morpho Vault on Ethereum Mainnet is an approved instance with 
 - Curator: Soter Labs and Sentora, implemented via a Gnosis Safe multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`, requiring a 2 of 2 signer approval threshold
 - Scope of Curator Authority: Execution of risk parameter changes and operational actions approved by Spark governance in accordance with [A.6.1.1.1.3.9.4 - Governance Approval Process](e3ddbd39-ee57-4b17-b66e-8bc823a03098)
 - Cancellation Authority: Sentinel role held by the Operational GovOps Soter Labs multisig at `0xf5748bBeFa17505b2F7222B23ae11584932C908B`, requiring a 2 of 3 signer approval threshold, together with a Soter Labs multisig at `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80`, requiring a 2 of 3 signer approval threshold, and a Sentora multisig at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0`, requiring a 1 of 1 signer approval threshold
+- Allocator: Sentora, at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` and at `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3`
+
+###### A.6.1.1.1.3.9.7.2.5 - Sentora PYUSD Morpho Vault - Ethereum Mainnet [Core]  <!-- UUID: dde4b9f0-7324-4ccc-8283-3ccdb486d7ce -->
+
+The Sentora PYUSD Morpho Vault on Ethereum Mainnet is an approved instance with the following details:
+
+- Instance Name: Sentora PYUSD Morpho Vault (Ethereum Mainnet)
+- Contract Address: `0x5c0896de1d85AeEb77731f16f2cAfB3133947316`
+- Curator: Soter Labs and Sentora, implemented via a Gnosis Safe multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`, requiring a 2 of 2 signer approval threshold
+- Scope of Curator Authority: Execution of risk parameter changes and operational actions approved by Spark governance in accordance with [A.6.1.1.1.3.9.4 - Governance Approval Process](e3ddbd39-ee57-4b17-b66e-8bc823a03098)
+- Cancellation Authority: Sentinel role held by the Operational GovOps Soter Labs multisig at `0xf5748bBeFa17505b2F7222B23ae11584932C908B`, requiring a 2 of 3 signer approval threshold, together with a Soter Labs multisig at `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80`, requiring a 2 of 3 signer approval threshold, and a Sentora multisig at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0`, requiring a 1 of 1 signer approval threshold, and a Spark multisig at `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2`, requiring a 3 of 5 signer approval threshold
 - Allocator: Sentora, at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` and at `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3`
 
 ### A.6.1.1.1.3.10 - Confidential Strategic Integrations and Deployments [Core]  <!-- UUID: 5902deeb-0c4d-4df6-89bb-22212b81e96a -->
