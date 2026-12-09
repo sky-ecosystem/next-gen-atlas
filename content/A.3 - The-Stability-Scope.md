@@ -780,7 +780,7 @@ Allocation to the AUSD / USDC Uniswap v3 pool via FalconX on Monad has a CRR of 
 
 ###### A.3.2.2.1.1.1.1.3.10 - Galaxy Warehouse [Core]  <!-- UUID: edbd7845-ac1e-4a48-a725-89632e225849 -->
 
-The Instance Financial CRR for Galaxy Warehouse is 2%. The maximum exposure is 500,000,000 USD.
+The Instance Financial CRR for Galaxy Warehouse is 2%. The maximum exposure is 1,000,000,000 USD.
 
 ###### A.3.2.2.1.1.1.1.4 - Unauthorized Exposures [Core]  <!-- UUID: 6a103b6f-53ef-4666-870c-92cfbff6d099 -->
 
@@ -2920,7 +2920,7 @@ The current value of the `burn` parameter is specified in [A.3.5.2 - Smart Burn 
 
 #### A.3.5.2.2 - Kicker Module [Core]  <!-- UUID: 92e9ad85-2bbd-4c19-bfd2-87bd8bb740c6 -->
 
-The Kicker Module allows funds to be transferred from the Surplus Buffer to the Splitter as long as the Surplus Buffer is above a specified signed threshold. This allows funds to be transferred from the Surplus Buffer to the Splitter even when the Surplus Buffer is negative, as long as the Surplus Buffer is above the specified threshold.
+The Kicker Module allows funds to be transferred from the Surplus Buffer to the Splitter as long as the Surplus Buffer is at or above a threshold specified by its parameters. This allows funds to be transferred from the Surplus Buffer to the Splitter even when the Surplus Buffer is negative, as long as the Surplus Buffer is at or above that threshold.
 
 ##### A.3.5.2.2.1 - Kicker Module Parameters [Core]  <!-- UUID: 433c317d-0c92-4a3e-9734-0eb26a9a7606 -->
 
@@ -2928,7 +2928,7 @@ The parameters of the Kicker Module are defined in the documents herein.
 
 ###### A.3.5.2.2.1.1 - Kicker Threshold Parameter [Core]  <!-- UUID: ec7a5067-db8f-421b-ba85-074a5fa9845b -->
 
-The `khump` parameter is the minimum value of the Surplus Buffer for funds to be transferred from the Surplus Buffer to the Splitter contract. It is a signed integer with `RAD` precision.
+The `khump` parameter is a threshold on the Surplus Buffer, expressed as a signed integer with `RAD` precision. Funds are transferred from the Surplus Buffer to the Splitter contract every `splitter.hop` interval when the Surplus Buffer is at or above the sum of `khump` and `kbump`.
 
 ###### A.3.5.2.2.1.1.1 - Kicker Threshold Current Value [Core]  <!-- UUID: ce3affe8-9e1f-4825-82bd-40c320a1c220 -->
 
@@ -2936,11 +2936,11 @@ The current value of the `khump` parameter is specified in [A.3.5.2 - Smart Burn
 
 ###### A.3.5.2.2.1.2 - Kicker Lot Size Parameter [Core]  <!-- UUID: fc9cece1-84bf-4133-a2ef-ef2182a23a35 -->
 
-The `kbump` parameter is the amount of funds transferred from the Surplus Buffer to the Splitter every `splitter.hop` interval when the Surplus Buffer is greater than `kbump`. Together with the `splitter.hop` parameter, it controls the rate at which funds are transferred from the Surplus Buffer to the Splitter.
+The `kbump` parameter is the amount of funds transferred from the Surplus Buffer to the Splitter every `splitter.hop` interval when the Surplus Buffer is at or above the sum of `khump` and `kbump`. Together with the `splitter.hop` parameter, it controls the rate at which funds are transferred from the Surplus Buffer to the Splitter.
 
 ###### A.3.5.2.2.1.2.1 - Kicker Lot Size Current Value [Core]  <!-- UUID: 443e0ae4-11d6-43f9-9988-f0e73926bf60 -->
 
-The current value of the kbump parameter is specified in [A.3.5.2 - Smart Burn Engine Parameters](ddb90fee-2851-4bf0-b924-f1d73e30ce7a).
+The current value of the `kbump` parameter is specified in [A.3.5.2 - Smart Burn Engine Parameters](ddb90fee-2851-4bf0-b924-f1d73e30ce7a).
 
 ##### A.3.5.2.2.2 - Deployment [Core]  <!-- UUID: 0803e6b5-5755-431c-9ef0-999115f6f897 -->
 

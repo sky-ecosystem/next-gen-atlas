@@ -10793,3 +10793,76 @@ The current GROVE Purchase Plan parameters are:
 - Execution Agent: FalconX, under the authorizations recorded in [A.6.1.1.2.3.6.1 - Onboard To FalconX](287ca9e6-e807-4565-a48d-83805be94b92) and [A.6.1.1.2.3.6.5 - Authorization With Respect To FalconX](062461fe-fc60-4f7c-ac28-2238756a67ea)
 - Purchase Tranche 1: 100,000 USDS; source: the Grove Foundation’s own funds; purchase period: the thirty (30) days after this plan is approved
 - Purchase Tranche 2: 300,000 USDS; source: the Grove SubProxy, transferred in a Grove Spell; purchase period: the ninety (90) days after Purchase Tranche 1’s purchase period ends, or the ninety (90) days after the Purchase Executor receives the funds if that is later, at about 100,000 USDS per thirty (30) days
+
+### A.6.1.1.2.3.8 - Strategic Investments [Core]  <!-- UUID: 8107111a-bce2-4f35-8ab8-d2ecc93816bb -->
+
+The documents herein specify Grove's operational processes for undertaking and managing strategic investments, alongside details of existing strategic investments.
+
+#### A.6.1.1.2.3.8.1 - Operational Process Definition [Core]  <!-- UUID: 2985737b-a34f-460a-b1de-efa31ab47848 -->
+
+The documents herein define the process for updating Strategic Investment policies and procedures, and for actions related to proposed or current Strategic Investments.
+
+##### A.6.1.1.2.3.8.1.1 - Strategic Investment Policy Updates [Core]  <!-- UUID: 5c9663bc-2cfc-4148-bebe-5db68b685020 -->
+
+Changes to Strategic Investment policies and procedures are implemented using the [A.6.1.1.2.2.2.2 - Root Edit Primitive](da862b9f-ca77-443a-ac56-5a287c50b4db).
+
+##### A.6.1.1.2.3.8.1.2 - Strategic Investment Approvals And Significant Decisions [Core]  <!-- UUID: 07536192-1654-465d-8451-2c93f85bca1b -->
+
+Approval of new Strategic Investments, as well as significant changes to existing Strategic Investments, including assignment of rights, sales or disposal of interests, are subject to Grove governance approval and implemented via the Root Edit Primitive.
+
+##### A.6.1.1.2.3.8.1.3 - Delegation Of Authority [Core]  <!-- UUID: fe9a7af6-0dd7-4392-ad7b-13dcfa039ac7 -->
+
+Certain rights and responsibilities related to Strategic Investments, including voting rights, conversion rights and informational rights, may be held and exercised by the Grove Foundation or Cedar Grove Ltd. Legal ownership of and title to equity, tokens or other interests in Grove's Strategic Investments may be held by the Grove Foundation or Cedar Grove Ltd. Details of delegated authority and rights management, where applicable, are specified for each individual Strategic Investment.
+
+#### A.6.1.1.2.3.8.2 - Current Strategic Investments [Core]  <!-- UUID: 95a0cf9c-04e4-42a4-a427-33410f67812f -->
+
+The documents herein provide details on each Strategic Investment undertaken by Grove.
+
+##### A.6.1.1.2.3.8.2.1 - SKY [Core]  <!-- UUID: 8ebddc94-847a-4fa9-92a1-8dd64794c3d6 -->
+
+SKY is the governance token of the Sky Protocol. Cedar Grove Ltd holds SKY as a Strategic Investment, as permitted by [A.6.1.1.2.3.8.1.3 - Delegation Of Authority](fe9a7af6-0dd7-4392-ad7b-13dcfa039ac7).
+
+###### A.6.1.1.2.3.8.2.1.1 - Investment Terms [Core]  <!-- UUID: 91591a06-4440-4275-8701-165e68d1e2d6 -->
+
+Grove's strategic investment is undertaken on the following terms:
+
+- Buyer of record: Cedar Grove Ltd
+- Seller: an affiliate of Galaxy Digital Inc. ("Galaxy"), under a forward transaction dated November 27, 2026.
+- Investment amount: 5,250,000 USDS in total: 5,000,000 USDS from the Grove SubProxy, which a Sky Core spell transfers to the Grove Foundation Multisig, and 250,000 USDS that the Osero Foundation pays to the Grove Foundation Multisig for the Osero allocation. The Grove Foundation Multisig pays Galaxy the purchase price from these on behalf of Cedar Grove Ltd. Cedar Grove Ltd sells the portion of the SKY purchase corresponding to 250,000 USD to Osero on the terms below.
+- Purchase price: 5,250,000 USD for the SKY acquired
+- Lockup and delivery: the SKY is locked up until delivered, in six equal deliveries, on September 1, 2027, October 1, 2027, November 1, 2027, December 1, 2027, January 1, 2028 and February 1, 2028 (each moved to the next New York business day where needed). Cedar Grove Ltd pays the full purchase price up front, and the SKY is delivered on the settlement dates.
+- Osero allocation: the Osero Foundation pays 250,000 USDS to the Grove Foundation Multisig, and Galaxy is paid only once it has. Cedar Grove Ltd delivers to Osero one twenty-first of each SKY delivery it receives from Galaxy, unstaked and with the associated rewards.
+- Holding before delivery: until each settlement date, Galaxy remains the legal and beneficial owner of the SKY not yet delivered, and is contractually obliged to hold at least that amount of SKY in wallets designated for the transaction, and not to sell, lend, pledge, borrow against or otherwise dispose of it other than by delivery to Cedar Grove Ltd or by staking it in the LockstakeEngine.
+- Transfer restrictions: Cedar Grove Ltd does not sell, transfer or otherwise dispose of its right to receive SKY under the forward, including at the direction of Grove governance. Moves between wallets and staking positions owned by Cedar Grove Ltd are permitted.
+- No increase: Cedar Grove Ltd does not request or accept any increase in the amount of SKY bought under the forward unless Grove governance approves it via the Root Edit Primitive.
+- Termination: if the forward terminates or is cancelled, or cannot be completed on these terms, Grove returns any part of the investment amount not applied to the purchase, and Cedar Grove Ltd any amount Galaxy returns to it, in proportion to what each paid: twenty twenty-firsts to the Grove SubProxy and one twenty-first to the Osero Foundation.
+
+###### A.6.1.1.2.3.8.2.1.2 - Custody [Core]  <!-- UUID: e8b65dd0-d74c-4988-9bf8-6ee125308b2c -->
+
+Once delivered, the SKY, whether held in Cedar Grove Ltd's multisig or staked from that multisig, is legally and beneficially owned by Cedar Grove Ltd. Before each settlement date under [A.6.1.1.2.3.8.2.1.1 - Investment Terms](91591a06-4440-4275-8701-165e68d1e2d6), the SKY not yet delivered is held by Galaxy, which remains its legal and beneficial owner subject to its contractual obligation to deliver the SKY to that multisig. The SKY is held separately from the assets of the Grove Liquidity Layer and the Grove SubProxy. Once the SKY is delivered, Galaxy retains no right to access or control the SKY or any staking position holding it. Cedar Grove Ltd holds the portion due to Osero until it delivers that portion under the Investment Terms. Rewards earned on the SKY are separate from the SKY itself and are dealt with under [A.6.1.1.2.3.8.2.1.3 - Staking And Rewards](6f03bdb9-81ff-4865-bc00-c21b34f3d4b6), which directs USDS rewards to the Grove SubProxy.
+
+###### A.6.1.1.2.3.8.2.1.3 - Staking And Rewards [Core]  <!-- UUID: 6f03bdb9-81ff-4865-bc00-c21b34f3d4b6 -->
+
+Once delivered, the SKY retained by Cedar Grove Ltd is staked in the LockstakeEngine. Each staking position earns either USDS rewards or SKY rewards, depending on the reward farm it selects. Cedar Grove Ltd claims the rewards earned. USDS rewards are transferred to the Grove SubProxy. SKY rewards are compounded into the staking position.
+
+Grove governance decides, via the Root Edit Primitive, whether the SKY is staked to earn USDS rewards, SKY rewards or both and, if both, the amount or proportion staked for each. Until Grove governance decides otherwise, all of the SKY is staked to earn USDS rewards.
+
+Before each settlement date, Galaxy stakes the SKY not yet delivered and earns the staking rewards on it. Galaxy, as calculation agent under the forward, determines the amount of those rewards, by reference to the amounts received by a holder of the same amount of SKY, and their form, and delivers them to Cedar Grove Ltd on the settlement date. Cedar Grove Ltd becomes the legal and beneficial owner of those rewards on delivery. Rewards delivered in USDS, other than rewards on the portion delivered to Osero, are transferred to the Grove SubProxy, and rewards delivered in SKY are held and staked as part of the SKY.
+
+###### A.6.1.1.2.3.8.2.1.4 - Vote Delegation [Core]  <!-- UUID: 76ca149f-acc6-432f-a61e-352454fb368e -->
+
+Grove governance decides, via the Root Edit Primitive, to which one or more delegates the voting power in connection with the SKY is delegated and, if to more than one, the amount or proportion delegated to each. Each staking position can delegate to only one delegate, so the SKY is held in as many staking positions as there are delegates. This section applies to the SKY once it is delivered to Cedar Grove Ltd. Before delivery, while the SKY is held by Galaxy, Cedar Grove Ltd does not control its voting power.
+
+Until Grove governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Delegates listed in [A.6.1.1.2.3.1.4.8.2.0.6.1 - List Of Delegates](d3210b97-f007-4502-b8d5-dfaf01257001):
+
+- Northbridge
+- Yvonpipi
+- Docgriffin
+
+###### A.6.1.1.2.3.8.2.1.5 - Disposal [Core]  <!-- UUID: 485173f7-b201-40a1-96fb-6695205418da -->
+
+Grove governance may direct the disposal of all or part of the SKY via the Root Edit Primitive, in accordance with [A.6.1.1.2.3.8.1.2 - Strategic Investment Approvals And Significant Decisions](07536192-1654-465d-8451-2c93f85bca1b), subject to the transfer restrictions in [A.6.1.1.2.3.8.2.1.1 - Investment Terms](91591a06-4440-4275-8701-165e68d1e2d6). The transfers of the Osero allocation under [A.6.1.1.2.3.8.2.1.1 - Investment Terms](91591a06-4440-4275-8701-165e68d1e2d6) need no further approval.
+
+###### A.6.1.1.2.3.8.2.1.6 - Delegation Of Authority [Core]  <!-- UUID: aae49214-1c30-4b81-be19-6c5630b01b20 -->
+
+Cedar Grove Ltd, as legal and beneficial owner, exercises its rights in respect of the SKY in accordance with this section and with decisions of Grove governance in connection with staking allocation, voting delegation and disposal.
