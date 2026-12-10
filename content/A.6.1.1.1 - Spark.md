@@ -13667,7 +13667,7 @@ The documents herein define the addresses of the Ethereum Spark Savings USDC Dia
 
 `0x222712581c3631DDF938f98Dab29a6D098ec6829`
 
-###### A.6.1.1.1.3.5.4.1.2.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: ee8c4550-46f5-4430-8480-4b6b7a42b7a1 -->
+###### A.6.1.1.1.3.5.4.1.2.1.5 - Spark Vaults Administered Agent Contract [Core]  <!-- UUID: ee8c4550-46f5-4430-8480-4b6b7a42b7a1 -->
 
 `0x7c9879C80B3B00D3965545e751784f44a3376098`
 
@@ -13687,7 +13687,7 @@ The documents herein define the Ethereum Spark Savings USDC Diamond PAU roles an
 
 The Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The Spark Vaults Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls`.
 
-###### A.6.1.1.1.3.5.4.1.2.2.2 - AdministeredAgent Roles [Core]  <!-- UUID: 78d8d260-c1ec-410e-8613-f941098074a0 -->
+###### A.6.1.1.1.3.5.4.1.2.2.2 - Spark Vaults Administered Agent Roles [Core]  <!-- UUID: 78d8d260-c1ec-410e-8613-f941098074a0 -->
 
 The Spark Vaults Administered Agent's roles are:
 
