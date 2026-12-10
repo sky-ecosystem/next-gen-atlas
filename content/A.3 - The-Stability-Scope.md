@@ -3310,8 +3310,8 @@ Current WBTC-A parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 7,200 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0
 - `chop`: 0%,
 - `hole`: 10,000,000 Dai,
 - `dust`: 7,500 Dai
@@ -3328,8 +3328,8 @@ Current WBTC-B parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 4,800 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0,
 - `chop`: 0%,
 - `hole`: 5,000,000 Dai,
 - `dust`: 25,000 Dai
@@ -3346,8 +3346,8 @@ Current WBTC-C parameters are:
 - `buf`: 110.00%,
 - `cusp`: 45.00%,
 - `tail`: 7,200 seconds,
-- `chip`: 0.10%,
-- `tip`: 250,
+- `chip`: 0%,
+- `tip`: 0,
 - `chop`: 0%,
 - `hole`: 10,000,000 Dai,
 - `dust`: 3,500 Dai
@@ -3557,8 +3557,8 @@ The parameters for the Osero Allocator Vault are:
 - `duty`: set by the SP-BEAM specified in [A.3.7.1.3 - Stability Parameter Bounded External Access Module](47b8b035-8abd-42e6-86b8-33f852fa953a).
 - `line`: controlled by DC-IAM
 - DC-IAM parameters:
-    - `gap`: 15 million USDS
-    - `line`: 100 million USDS
+    - `gap`: 150 million USDS
+    - `line`: 500 million USDS
     - `ttl`: 24 hours
 
 ###### A.3.7.1.2.1.8 - ALLOCATOR-INTERVAL-A Parameters [Core]  <!-- UUID: cdbdd083-cb1c-4958-9cf0-18a088535c9d -->
