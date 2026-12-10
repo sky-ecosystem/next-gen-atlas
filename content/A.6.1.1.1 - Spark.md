@@ -2292,13 +2292,6 @@ The maximum amount of USDT that can be bridged from the Ethereum Mainnet ALM Pro
 - `maxAmount`: 0
 - `slope`: 0
 
-###### A.6.1.1.1.2.6.1.2.1.1.3.1.7 - Maximum USDC Bridged From Ethereum Mainnet To Arbitrum Via Circle CCTP [Core]  <!-- UUID: f276868c-a73b-414f-8af2-908f222e7a51 -->
-
-The maximum amount of USDC that can be bridged from the Ethereum Mainnet ALM Proxy to the Arbitrum ALM Proxy through CCTP v2 (`LIMIT_USDC_TO_DOMAIN`, hashed with Arbitrum domain) is specified in the document herein.
-
-- `maxAmount`: 50,000,000 USDC
-- `slope`: 50,000,000 USDC per day
-
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2 - Base [Core]  <!-- UUID: e2055ff1-f601-4923-b186-57513a2cf682 -->
 
 The documents herein list the current `RateLimits` for the Spark Liquidity Layer on Base.
@@ -2408,6 +2401,13 @@ The maximum amount of USDT that can be sent to the Arbitrum ALM Proxy (`LIMIT_US
 
 - `maxAmount` (USDT): 5,000,000
 - `slope` (USDT/ day): 50,000,000
+
+###### A.6.1.1.1.2.6.1.2.1.1.3.3.8 - Maximum USDC Bridged From Ethereum Mainnet To Arbitrum Via Circle CCTP [Core]  <!-- UUID: f276868c-a73b-414f-8af2-908f222e7a51 -->
+
+The maximum amount of USDC that can be bridged from the Ethereum Mainnet ALM Proxy to the Arbitrum ALM Proxy using the Circle Cross-Chain Transfer Protocol v2 (`LIMIT_USDC_TO_DOMAIN`, hashed with Arbitrum domain) is specified in the document herein.
+
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.4 - Unichain [Core]  <!-- UUID: 40eb29f0-9d83-4c83-ae68-ea46b9f1bcac -->
 
