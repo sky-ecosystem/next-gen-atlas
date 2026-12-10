@@ -1975,6 +1975,7 @@ Breaches of the Graduated Response Framework are recorded herein.
 | 2026-06-11 | Tango | 1 | [Core Facilitator Post](https://forum.skyeco.com/t/tango-ad-recognition-submission/26310/52) |
 | 2026-06-18 | aegisD | 1 | [Core Facilitator Post](https://forum.skyeco.com/t/aegisd-ad-recognition-submission/26145/84) |
 | 2026-11-05 | Brendan_Navigator | 1 | [Core Facilitator Post](https://forum.skyeco.com/t/brendan-navigator-ad-recognition-submission/27748/29) |
+| 2026-12-10 | Brendan Navigator | 1 | [Core Facilitator Post](https://forum.skyeco.com/t/brendan-navigator-ad-recognition-submission/27748/30) |
 
 #### A.1.6.6.2 - Voting Estoppel Rule [Core]  <!-- UUID: c1a5d22a-c30c-4445-80eb-caf3bd908d28 -->
 
