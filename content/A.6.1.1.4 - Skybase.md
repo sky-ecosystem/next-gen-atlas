@@ -926,36 +926,7 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 
 ###### A.6.1.1.4.2.5.1.1.4 - In Progress Invocations Directory [Core]  <!-- UUID: 95beed80-4199-4c08-82bd-0ae7827c98b0 -->
 
-This document contains a Directory of all prospective Instances of the Distribution Reward Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.1.1.2 - Active Instances Directory](c6275b51-9ee0-49df-a4ea-33a24cd2c752),; whereas failed Invocations are Archived in [A.6.1.1.4.2.5.1.1.5 - Hub Data Repository](86d7913a-b8d0-42a8-a6b7-02c190e74373).
-
-###### A.6.1.1.4.2.5.1.1.4.1 - MetaMask [Core]  <!-- UUID: 91c685ab-75fb-4bd4-ad68-b9a26afc1962 -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.1 - MetaMask Instance Configuration Document](d43ec3dd-96bf-419f-8387-f85615e6bcc5).
-
-###### A.6.1.1.4.2.5.1.1.4.2 - InstaDapp [Core]  <!-- UUID: 915e98d4-8cec-4598-8906-d9cff11ac5aa -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.2 - InstaDapp Instance Configuration Document](e870392a-2552-41ca-a148-4be47d34bac7).
-
-###### A.6.1.1.4.2.5.1.1.4.3 - Gnosis Protocol [Core]  <!-- UUID: d901f747-bd11-4359-b7d3-05752098586e -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.3 - Gnosis Protocol Instance Configuration Document](34cde6e0-89a1-44a4-9ce1-58873b83c63b).
-
-###### A.6.1.1.4.2.5.1.1.4.4 - Piku.co [Core]  <!-- UUID: befc9c75-0263-443d-b662-fe667a645d79 -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-Instance Configuration Document Location: [A.6.1.1.4.2.5.1.4.4 - Piku.co Instance Configuration Document](bc145261-ff5d-4937-abbd-0719390ff124).
+This document contains a Directory of all prospective Instances of the Distribution Reward Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.1.1.2 - Active Instances Directory](c6275b51-9ee0-49df-a4ea-33a24cd2c752), whereas failed Invocations are Archived in [A.6.1.1.4.2.5.1.1.5 - Hub Data Repository](86d7913a-b8d0-42a8-a6b7-02c190e74373).
 
 ###### A.6.1.1.4.2.5.1.1.5 - Hub Data Repository [Core]  <!-- UUID: 86d7913a-b8d0-42a8-a6b7-02c190e74373 -->
 
@@ -968,6 +939,346 @@ The subtrees for archived Invocations and Instances of the Distribution Reward P
 ###### A.6.1.1.4.2.5.1.1.5.1.1 - Failed Invocations [Core]  <!-- UUID: 9e28ce11-cd68-4c1a-b872-eae49dc4887e -->
 
 The subtrees for failed Invocations of the Distribution Reward Primitive are stored here.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1 - MetaMask Instance Configuration Document [Core]  <!-- UUID: d43ec3dd-96bf-419f-8387-f85615e6bcc5 -->
+
+The documents herein contain the Instance Configuration Document for the MetaMask Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1 - Parameters [Core]  <!-- UUID: f46ff617-d495-402f-a3dc-f4822a018b19 -->
+
+The documents herein define the parameters of the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.1 - Reward Code [Core]  <!-- UUID: c3f4fb9f-9af6-495d-8261-04bd19c8c552 -->
+
+`1005`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.2 - Tracking Methodology [Core]  <!-- UUID: 98906b92-72db-4f7e-ac79-053a92728025 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.1.3 - Custom Instance Parameters [Core]  <!-- UUID: fc5ec9c3-fad3-455d-8cb8-8be082ea388e -->
+
+The documents herein define the custom parameters of the MetaMask Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2 - Operational Process Definition [Core]  <!-- UUID: 81e97a1c-9bf1-4038-be0e-4eece0a2f88b -->
+
+The documents herein define the process for the ongoing management of the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.1 - Routine Protocol [Core]  <!-- UUID: 02c6ffc8-5fdc-4a1f-8037-a6a1aeb5e51c -->
+
+This document defines the protocol for routine ongoing management of the MetaMask Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.1.1 - Agent Customizations [Core]  <!-- UUID: e739cfa7-90c6-49f2-9b03-ea4744e7f2e9 -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 167f2753-e45f-4d55-b182-2c17c4f1e2c5 -->
+
+The documents herein define the protocol for non-routine ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.2.3 - Emergency Protocol [Core]  <!-- UUID: 6c02ae31-2313-46ff-9232-2875186e0255 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3 - Data Repository [Core]  <!-- UUID: a4a10d71-42f8-49f3-9eeb-dda2ceb1332a -->
+
+The documents herein contain data relevant to the MetaMask Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 6296fedf-c2f4-4cdc-a16f-a2b0e8bd19bc -->
+
+The Distribution Reward payments for the MetaMask Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 20376e25-f067-400e-be73-dc2552766c47 -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: ded05ed5-e470-4cbc-b3f0-c7d8cd928584 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: aa0ea344-4e89-4b6e-8c32-afc5c19cf8d0 -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.1.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: b537c8e2-92b6-4d2f-88ff-337acb1e8357 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2 - Gnosis Protocol Instance Configuration Document [Core]  <!-- UUID: 34cde6e0-89a1-44a4-9ce1-58873b83c63b -->
+
+The documents herein contain the Instance Configuration Document for the Gnosis Protocol Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1 - Parameters [Core]  <!-- UUID: a8cf666e-2fb6-4830-bc53-5005e0111408 -->
+
+The documents herein define the parameters of the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.1 - Reward Code [Core]  <!-- UUID: 96af997a-cd62-41f4-9e32-c5a9dd243f37 -->
+
+`1050`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.2 - Tracking Methodology [Core]  <!-- UUID: 07ec38da-a0ca-468e-83b7-2059ad5e4016 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 6fc01270-3033-45b4-8e88-79751b36448c -->
+
+The documents herein define the custom parameters of the Gnosis Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2 - Operational Process Definition [Core]  <!-- UUID: fac720c6-f7d2-410c-80bb-8b68c77cdd7c -->
+
+The documents herein define the process for the ongoing management of the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.1 - Routine Protocol [Core]  <!-- UUID: 34d65ab5-5a03-42a6-848d-ace67c5e9ab0 -->
+
+This document defines the protocol for routine ongoing management of the Gnosis Protocol Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.1.1 - Agent Customizations [Core]  <!-- UUID: 423d68eb-6fdd-44f4-9bd0-885b44abdd6d -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 9b770474-14bd-4846-8813-4df2bfa77a8f -->
+
+The documents herein define the protocol for non-routine ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.2.3 - Emergency Protocol [Core]  <!-- UUID: 06e37d7d-f130-4b78-b207-32769d75c9db -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3 - Data Repository [Core]  <!-- UUID: 1bd8546a-db64-46e5-9271-efc314b0a374 -->
+
+The documents herein contain data relevant to the Gnosis Protocol Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 32c6b23b-8c5f-4798-97e2-84248365365d -->
+
+The Distribution Reward payments for the Gnosis Protocol Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 3dd71633-a629-47af-b806-f7930f1332da -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: efbea98b-9063-4706-a467-050eb2594339 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 985b10b4-837a-48c6-884b-80de88e2462a -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.2.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 802462c0-d9d1-42fa-8729-54135634f7f5 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3 - InstaDapp Instance Configuration Document [Core]  <!-- UUID: e870392a-2552-41ca-a148-4be47d34bac7 -->
+
+The documents herein contain the Instance Configuration Document for the InstaDapp Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1 - Parameters [Core]  <!-- UUID: 58b69a0b-a8f3-40cd-bc36-154aa61d8f0c -->
+
+The documents herein define the parameters of the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.1 - Reward Code [Core]  <!-- UUID: d57c7da4-c5dd-4e11-b5a3-d08aafdaa65f -->
+
+`1006`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.2 - Tracking Methodology [Core]  <!-- UUID: 1dcac5c2-21ec-4714-bf77-f861a851aec4 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 5c7380f4-bb98-4dcc-81de-0f02d4e71bbc -->
+
+The documents herein define the custom parameters of the InstaDapp Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2 - Operational Process Definition [Core]  <!-- UUID: 64113652-22f2-487b-b170-675ed1e25741 -->
+
+The documents herein define the process for the ongoing management of the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.1 - Routine Protocol [Core]  <!-- UUID: c458078b-ffba-428e-950a-9c20a64967d4 -->
+
+This document defines the protocol for routine ongoing management of the InstaDapp Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.1.1 - Agent Customizations [Core]  <!-- UUID: ae59d85f-0a27-461d-a2ef-4b10dd597fee -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 7a34becd-4afd-405c-bfb2-a367568c516f -->
+
+The documents herein define the protocol for non-routine ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.2.3 - Emergency Protocol [Core]  <!-- UUID: 060f50d5-e37f-430a-a103-a06c6b880c63 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3 - Data Repository [Core]  <!-- UUID: 0d530623-4cf8-4046-ac19-5a2095a805d2 -->
+
+The documents herein contain data relevant to the InstaDapp Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 38f84680-46ff-400b-baeb-62a0684d2aa7 -->
+
+The Distribution Reward payments for the InstaDapp Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: a75fa6c5-8d93-43fe-acad-dfb07e226668 -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 28b69d1f-44d3-4b97-8aff-809513145245 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 1d995038-ec86-4f39-a02c-21ee651dd3cc -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.3.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 1438c4e7-e15b-443c-b9c6-dcdde63920c6 -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4 - Piku.co Instance Configuration Document [Core]  <!-- UUID: bc145261-ff5d-4937-abbd-0719390ff124 -->
+
+The documents herein contain the Instance Configuration Document for the Piku.co Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1 - Parameters [Core]  <!-- UUID: 79da10fb-e6c0-491f-8e18-80edc9e642ad -->
+
+The documents herein define the parameters of the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.1 - Reward Code [Core]  <!-- UUID: e2a11959-ddcf-4b85-b093-92e2924f2d85 -->
+
+`1010`.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.2 - Tracking Methodology [Core]  <!-- UUID: 2785cf23-1be4-4c83-b50e-be57a30c1a79 -->
+
+This parameter will be defined in a future iteration of the Skybase Artifact.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 0f252ad2-ea66-49a4-9ff5-10d9bb222532 -->
+
+The documents herein define the custom parameters of the Piku.co Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2 - Operational Process Definition [Core]  <!-- UUID: 78aaaa71-7843-4910-aefe-6ba166cbbb0d -->
+
+The documents herein define the process for the ongoing management of the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.1 - Routine Protocol [Core]  <!-- UUID: a08670ae-0bc5-4424-9b65-38db64441e8d -->
+
+This document defines the protocol for routine ongoing management of the [Piku.co](http://Piku.co) Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.1.1 - Agent Customizations [Core]  <!-- UUID: af262fdb-d5ac-4a53-9ca5-47e0448f7ff4 -->
+
+The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 4eee5be9-976e-4899-8444-a73c41a952e7 -->
+
+The documents herein define the protocol for non-routine ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.2.3 - Emergency Protocol [Core]  <!-- UUID: 316c7704-f588-430a-bc71-6a0730810e54 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3 - Data Repository [Core]  <!-- UUID: 07bcf5db-08bd-4091-9416-38e2561e992b -->
+
+The documents herein contain data relevant to the Piku.co Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: a1f69b33-8bd2-4c68-b4d5-6b8d34ed763e -->
+
+The Distribution Reward payments for the Piku.co Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: e05bf544-6a9c-42f5-9135-01a41887a75f -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 55ab7dfa-57e5-49d2-9dc3-05b0bfe14d04 -->
+
+This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: e0517981-c05e-4f31-b8e0-51a690853132 -->
+
+The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
+
+- Reward Period
+- Payee
+- Payment Address
+- Amount Paid
+- Transaction Hash
+- Transaction Date
+
+###### A.6.1.1.4.2.5.1.1.5.1.1.4.3.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 49aa9d18-aa7e-464d-a965-f56fd014c02f -->
+
+The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
 
 ###### A.6.1.1.4.2.5.1.1.5.1.2 - Suspended Instances [Core]  <!-- UUID: 6e3010db-596c-478b-9aed-8fb4222a53d1 -->
 
@@ -1872,362 +2183,6 @@ Summer.fi - `0xC7b548AD9Cf38721810246C079b2d8083aba8909`
 
 The in progress Invocations of the Distribution Reward Primitive are contained herein. Once an Invocation is successfully completed, its subtree will be moved to [A.6.1.1.4.2.5.1.2 - Active Instances](cb0709e4-c51d-45cc-b385-0c20a0bf4b25).
 
-###### A.6.1.1.4.2.5.1.4.1 - MetaMask Instance Configuration Document [Core]  <!-- UUID: d43ec3dd-96bf-419f-8387-f85615e6bcc5 -->
-
-The documents herein contain the Instance Configuration Document for the MetaMask Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.1.1 - Invocation Status [Core]  <!-- UUID: 650a20a0-362c-431b-bd56-ef13386c3aec -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.1.2 - Parameters [Core]  <!-- UUID: f46ff617-d495-402f-a3dc-f4822a018b19 -->
-
-The documents herein define the parameters of the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.2.1 - Reward Code [Core]  <!-- UUID: c3f4fb9f-9af6-495d-8261-04bd19c8c552 -->
-
-`1005`.
-
-###### A.6.1.1.4.2.5.1.4.1.2.2 - Tracking Methodology [Core]  <!-- UUID: 98906b92-72db-4f7e-ac79-053a92728025 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.1.2.3 - Custom Instance Parameters [Core]  <!-- UUID: fc5ec9c3-fad3-455d-8cb8-8be082ea388e -->
-
-The documents herein define the custom parameters of the MetaMask Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.1.3 - Operational Process Definition [Core]  <!-- UUID: 81e97a1c-9bf1-4038-be0e-4eece0a2f88b -->
-
-The documents herein define the process for the ongoing management of the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.3.1 - Routine Protocol [Core]  <!-- UUID: 02c6ffc8-5fdc-4a1f-8037-a6a1aeb5e51c -->
-
-This document defines the protocol for routine ongoing management of the MetaMask Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.1.3.1.1 - Agent Customizations [Core]  <!-- UUID: e739cfa7-90c6-49f2-9b03-ea4744e7f2e9 -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.1.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 167f2753-e45f-4d55-b182-2c17c4f1e2c5 -->
-
-The documents herein define the protocol for non-routine ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.3.3 - Emergency Protocol [Core]  <!-- UUID: 6c02ae31-2313-46ff-9232-2875186e0255 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the MetaMask Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.4 - Data Repository [Core]  <!-- UUID: a4a10d71-42f8-49f3-9eeb-dda2ceb1332a -->
-
-The documents herein contain data relevant to the MetaMask Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.1.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 6296fedf-c2f4-4cdc-a16f-a2b0e8bd19bc -->
-
-The Distribution Reward payments for the MetaMask Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.1.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 20376e25-f067-400e-be73-dc2552766c47 -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.1.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: ded05ed5-e470-4cbc-b3f0-c7d8cd928584 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.1.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: aa0ea344-4e89-4b6e-8c32-afc5c19cf8d0 -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.1.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: b537c8e2-92b6-4d2f-88ff-337acb1e8357 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.2 - InstaDapp Instance Configuration Document [Core]  <!-- UUID: e870392a-2552-41ca-a148-4be47d34bac7 -->
-
-The documents herein contain the Instance Configuration Document for the InstaDapp Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.2.1 - Invocation Status [Core]  <!-- UUID: 2f8dec26-fa98-454d-b035-284359de4fe3 -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.2.2 - Parameters [Core]  <!-- UUID: 58b69a0b-a8f3-40cd-bc36-154aa61d8f0c -->
-
-The documents herein define the parameters of the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.2.1 - Reward Code [Core]  <!-- UUID: d57c7da4-c5dd-4e11-b5a3-d08aafdaa65f -->
-
-`1006`.
-
-###### A.6.1.1.4.2.5.1.4.2.2.2 - Tracking Methodology [Core]  <!-- UUID: 1dcac5c2-21ec-4714-bf77-f861a851aec4 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.2.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 5c7380f4-bb98-4dcc-81de-0f02d4e71bbc -->
-
-The documents herein define the custom parameters of the InstaDapp Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.2.3 - Operational Process Definition [Core]  <!-- UUID: 64113652-22f2-487b-b170-675ed1e25741 -->
-
-The documents herein define the process for the ongoing management of the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.3.1 - Routine Protocol [Core]  <!-- UUID: c458078b-ffba-428e-950a-9c20a64967d4 -->
-
-This document defines the protocol for routine ongoing management of the InstaDapp Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.2.3.1.1 - Agent Customizations [Core]  <!-- UUID: ae59d85f-0a27-461d-a2ef-4b10dd597fee -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.2.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 7a34becd-4afd-405c-bfb2-a367568c516f -->
-
-The documents herein define the protocol for non-routine ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.3.3 - Emergency Protocol [Core]  <!-- UUID: 060f50d5-e37f-430a-a103-a06c6b880c63 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the InstaDapp Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.4 - Data Repository [Core]  <!-- UUID: 0d530623-4cf8-4046-ac19-5a2095a805d2 -->
-
-The documents herein contain data relevant to the InstaDapp Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.2.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 38f84680-46ff-400b-baeb-62a0684d2aa7 -->
-
-The Distribution Reward payments for the InstaDapp Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.2.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: a75fa6c5-8d93-43fe-acad-dfb07e226668 -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.2.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 28b69d1f-44d3-4b97-8aff-809513145245 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.2.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 1d995038-ec86-4f39-a02c-21ee651dd3cc -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.2.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 1438c4e7-e15b-443c-b9c6-dcdde63920c6 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.3 - Gnosis Protocol Instance Configuration Document [Core]  <!-- UUID: 34cde6e0-89a1-44a4-9ce1-58873b83c63b -->
-
-The documents herein contain the Instance Configuration Document for the Gnosis Protocol Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.3.1 - Invocation Status [Core]  <!-- UUID: ec6a6561-a5e3-4ec6-8ecf-b8053c98149b -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.3.2 - Parameters [Core]  <!-- UUID: a8cf666e-2fb6-4830-bc53-5005e0111408 -->
-
-The documents herein define the parameters of the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.2.1 - Reward Code [Core]  <!-- UUID: 96af997a-cd62-41f4-9e32-c5a9dd243f37 -->
-
-`1050`.
-
-###### A.6.1.1.4.2.5.1.4.3.2.2 - Tracking Methodology [Core]  <!-- UUID: 07ec38da-a0ca-468e-83b7-2059ad5e4016 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.3.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 6fc01270-3033-45b4-8e88-79751b36448c -->
-
-The documents herein define the custom parameters of the Gnosis Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.3.3 - Operational Process Definition [Core]  <!-- UUID: fac720c6-f7d2-410c-80bb-8b68c77cdd7c -->
-
-The documents herein define the process for the ongoing management of the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.3.1 - Routine Protocol [Core]  <!-- UUID: 34d65ab5-5a03-42a6-848d-ace67c5e9ab0 -->
-
-This document defines the protocol for routine ongoing management of the Gnosis Protocol Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.3.3.1.1 - Agent Customizations [Core]  <!-- UUID: 423d68eb-6fdd-44f4-9bd0-885b44abdd6d -->
-
-The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.3.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 9b770474-14bd-4846-8813-4df2bfa77a8f -->
-
-The documents herein define the protocol for non-routine ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.3.3 - Emergency Protocol [Core]  <!-- UUID: 06e37d7d-f130-4b78-b207-32769d75c9db -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Gnosis Protocol Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.4 - Data Repository [Core]  <!-- UUID: 1bd8546a-db64-46e5-9271-efc314b0a374 -->
-
-The documents herein contain data relevant to the Gnosis Protocol Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.3.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 32c6b23b-8c5f-4798-97e2-84248365365d -->
-
-The Distribution Reward payments for the Gnosis Protocol Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.3.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 3dd71633-a629-47af-b806-f7930f1332da -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.3.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: efbea98b-9063-4706-a467-050eb2594339 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.3.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: 985b10b4-837a-48c6-884b-80de88e2462a -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.3.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 802462c0-d9d1-42fa-8729-54135634f7f5 -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.4 - Piku.co Instance Configuration Document [Core]  <!-- UUID: bc145261-ff5d-4937-abbd-0719390ff124 -->
-
-The documents herein contain the Instance Configuration Document for the Piku.co Distribution Reward Primitive Instance.
-
-###### A.6.1.1.4.2.5.1.4.4.1 - Invocation Status [Core]  <!-- UUID: 76e70fba-b3a1-40dc-8625-6ba5c6447444 -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.1.4.4.2 - Parameters [Core]  <!-- UUID: 79da10fb-e6c0-491f-8e18-80edc9e642ad -->
-
-The documents herein define the parameters of the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.2.1 - Reward Code [Core]  <!-- UUID: e2a11959-ddcf-4b85-b093-92e2924f2d85 -->
-
-`1010`.
-
-###### A.6.1.1.4.2.5.1.4.4.2.2 - Tracking Methodology [Core]  <!-- UUID: 2785cf23-1be4-4c83-b50e-be57a30c1a79 -->
-
-This parameter will be defined in a future iteration of the Skybase Artifact.
-
-###### A.6.1.1.4.2.5.1.4.4.2.3 - Custom Instance Parameters [Core]  <!-- UUID: 0f252ad2-ea66-49a4-9ff5-10d9bb222532 -->
-
-The documents herein define the custom parameters of the Piku.co Instance of the Distribution Reward Primitive, if any.
-
-###### A.6.1.1.4.2.5.1.4.4.3 - Operational Process Definition [Core]  <!-- UUID: 78aaaa71-7843-4910-aefe-6ba166cbbb0d -->
-
-The documents herein define the process for the ongoing management of the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.3.1 - Routine Protocol [Core]  <!-- UUID: a08670ae-0bc5-4424-9b65-38db64441e8d -->
-
-This document defines the protocol for routine ongoing management of the [Piku.co](http://Piku.co) Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.1.4.4.3.1.1 - Agent Customizations [Core]  <!-- UUID: af262fdb-d5ac-4a53-9ca5-47e0448f7ff4 -->
-
-The Prime Agent may define Instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.1.4.4.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 4eee5be9-976e-4899-8444-a73c41a952e7 -->
-
-The documents herein define the protocol for non-routine ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.3.3 - Emergency Protocol [Core]  <!-- UUID: 316c7704-f588-430a-bc71-6a0730810e54 -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Piku.co Instance of this Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.4 - Data Repository [Core]  <!-- UUID: 07bcf5db-08bd-4091-9416-38e2561e992b -->
-
-The documents herein contain data relevant to the Piku.co Instance of the Distribution Reward Primitive.
-
-###### A.6.1.1.4.2.5.1.4.4.4.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: a1f69b33-8bd2-4c68-b4d5-6b8d34ed763e -->
-
-The Distribution Reward payments for the Piku.co Instance of the Distribution Reward Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.4.4.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: e05bf544-6a9c-42f5-9135-01a41887a75f -->
-
-The Distribution Reward Payments are:
-
-###### A.6.1.1.4.2.5.1.4.4.4.2 - Third Party Partner Payment Addresses And Transaction Records [Active Data Controller]  <!-- UUID: 55ab7dfa-57e5-49d2-9dc3-05b0bfe14d04 -->
-
-This Document records information pertaining to Skybase's payments to the Third Party Partner associated with this Instance. This information is defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.1.4.4.4.2.0.6.1 - Payment Details Per Reward Period [Active Data]  <!-- UUID: e0517981-c05e-4f31-b8e0-51a690853132 -->
-
-The payment details consist of a table where each entry represents a single payment. Each entry has the following fields:
-
-- Reward Period
-- Payee
-- Payment Address
-- Amount Paid
-- Transaction Hash
-- Transaction Date
-
-###### A.6.1.1.4.2.5.1.4.4.4.2.0.6.2 - Third Party Partner Payment Addresses [Active Data]  <!-- UUID: 49aa9d18-aa7e-464d-a965-f56fd014c02f -->
-
-The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
-
 #### A.6.1.1.4.2.5.2 - Integration Boost Primitive [Core]  <!-- UUID: 460cd7ec-5947-4f16-bc6e-de5db7c7a139 -->
 
 The documents herein contain all data and specifications for Skybase's Instances of the Integration Boost Primitive. See [A.2.2.9.2 - Integration Boost Primitive](73577399-62e4-4a83-ae11-64ef7e7b7f20).
@@ -2264,14 +2219,6 @@ This document contains a Directory of all Instances of the Integration Boost Pri
 
 This document contains a Directory of all prospective Instances of the Integration Boost Primitive whose Invocation is currently in progress. Invocations that are completed successfully are moved to [A.6.1.1.4.2.5.2.1.2 - Active Instances Directory](5c4c9ad3-b437-463c-8a2d-c87be9da1a0b), whereas failed Invocations are Archived in [A.6.1.1.4.2.5.2.1.5 - Hub Data Repository](eea53dfc-ac8a-456b-8775-c9a80052670b).
 
-###### A.6.1.1.4.2.5.2.1.4.1 - Compound [Core]  <!-- UUID: a0d67712-7f2e-4b40-9b07-d3e8173dbb9b -->
-
-The Invocation Status and Instance Configuration Document location of this prospective Instance are specified below:
-
-Invocation Status: `Planning`
-
-Instance Configuration Document Location: [A.6.1.1.4.2.5.2.4.1 - Compound Instance Configuration Document](0f02f958-70e7-477c-9ad4-386ad01cb2f4).
-
 ###### A.6.1.1.4.2.5.2.1.5 - Hub Data Repository [Core]  <!-- UUID: eea53dfc-ac8a-456b-8775-c9a80052670b -->
 
 The documents herein contain the Data Repository for the Primitive Hub Document.
@@ -2283,6 +2230,87 @@ The subtrees for archived Invocations and Instances of the Integration Boost Pri
 ###### A.6.1.1.4.2.5.2.1.5.1.1 - Failed Invocations [Core]  <!-- UUID: df61a722-0030-4edd-9bec-5be8af796083 -->
 
 The subtrees for failed Invocations of the Integration Boost Primitive are stored here.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1 - Compound Instance Configuration Document [Core]  <!-- UUID: 0f02f958-70e7-477c-9ad4-386ad01cb2f4 -->
+
+The documents herein contain the Instance Configuration Document for the Compound Integration Boost Primitive Instance.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1 - Parameters [Core]  <!-- UUID: 8976aeab-15f0-44a3-8e94-145cc998be81 -->
+
+The documents herein define the parameters of the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.1 - Integration Partner Name [Core]  <!-- UUID: 31dc4b4c-075d-49ce-bb6a-dfccc5a4fceb -->
+
+The partner for the Compound Integration Boost is Compound.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.2 - Integration Partner Reward Address [Core]  <!-- UUID: 8fa189a2-6b3f-4af7-9cb5-c24353732ebc -->
+
+The reward address for the Compound Integration Boost is `0xD66241b84dC4d6ccD4aA072A9da22b4B218FC1b0` on Base.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.3 - Integration Partner Chain [Core]  <!-- UUID: 4251b3fc-52fa-4c98-9c27-e596406efdfd -->
+
+The Compound Integration Boost is on Base blockchain.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.4 - Integration Boost Cadence [Core]  <!-- UUID: 779345d7-e6fe-4363-afde-0b42384294be -->
+
+The payment cadence for the Compound Integration Boost is weekly.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.5 - Integration Boost Data Submission Format [Core]  <!-- UUID: 1174bee1-fca4-403e-bfee-36704e00b3c2 -->
+
+The Data Submission Responsible Actor calculates the net deposits based on on-chain events and makes the data available through an API endpoint located at [https://info-sky.blockanalitica.com/api/v1/incentivized-pools/](https://info-sky.blockanalitica.com/api/v1/incentivized-pools/).
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.6 - Integration Boost Data Submission Responsible Actor [Core]  <!-- UUID: 45a70053-e0a3-4188-a40b-f6b64ffde9e6 -->
+
+The Data Submission Responsible Actor is The Data Submission Responsible Actor is.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.7 - Integration Boost Savings Rate Adjustment Strategy [Core]  <!-- UUID: 7f1d30e9-7eaf-45e1-89a5-603f239a11ff -->
+
+The Integration Boost is calculated based on per block values for USDS in Compound and the Sky Savings Rate.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.1.8 - Custom Instance Parameters [Core]  <!-- UUID: 8b64b909-3db0-4c6e-afea-f822433509a7 -->
+
+The documents herein define the custom parameters of the Compound Instance of the Integration Boost Primitive, if any.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2 - Operational Process Definition [Core]  <!-- UUID: d6e0908f-7b85-4a0f-acac-233489f70164 -->
+
+The documents herein define the process for the ongoing management of the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.1 - Routine Protocol [Core]  <!-- UUID: 9ad35e12-7bd0-46c8-a753-4a341ab880a2 -->
+
+This document defines the protocol for routine ongoing management of the Compound Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.1.1 - Agent Customizations [Core]  <!-- UUID: f1e42734-b704-4067-bedb-684bca8a1773 -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 3aab09cc-2cdb-4afa-82db-230aae80437d -->
+
+The documents herein define the protocol for non-routine ongoing management of the Compound Instance of this Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.2.3 - Emergency Protocol [Core]  <!-- UUID: 22f14eff-37fd-4bc0-92c5-6d079ee8724b -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Compound Instance of this Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3 - Data Repository [Core]  <!-- UUID: ab31a239-9f46-491f-ab8c-b1954bbdb20f -->
+
+The documents herein contain data relevant to the Compound Instance of the Integration Boost Primitive.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3.1 - Integration Boost Payments [Active Data Controller]  <!-- UUID: 55b46793-6543-4002-a1d7-9cc33ef46ab6 -->
+
+The Integration Boost payments for the Compound Instance of the Integration Boost Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.2.1.5.1.1.1.3.1.0.6.1 - List Of Integration Boost Payments [Active Data]  <!-- UUID: afe3fba8-14b9-47b7-bd71-20be58c47f29 -->
+
+The Integration Boost Payments are:
 
 ###### A.6.1.1.4.2.5.2.1.5.1.2 - Suspended Instances [Core]  <!-- UUID: 24c1bfcf-3525-4ba8-86d8-266435c603f0 -->
 
@@ -2542,91 +2570,6 @@ The Instances of the Integration Boost Primitive with `Completed` Status are con
 ##### A.6.1.1.4.2.5.2.4 - In Progress Invocations [Core]  <!-- UUID: 77018376-b8b2-4a4f-b9c9-e3fc6838be62 -->
 
 The in progress Invocations of the Integration Boost Primitive are contained herein. Once an Invocation is successfully completed, its subtree will be moved to [A.6.1.1.4.2.5.2.2 - Active Instances](29a952d3-7b87-4aa1-b30f-aed5ed3ff3bd).
-
-###### A.6.1.1.4.2.5.2.4.1 - Compound Instance Configuration Document [Core]  <!-- UUID: 0f02f958-70e7-477c-9ad4-386ad01cb2f4 -->
-
-The documents herein contain the Instance Configuration Document for the Compound Integration Boost Primitive Instance.
-
-###### A.6.1.1.4.2.5.2.4.1.1 - Invocation Status [Core]  <!-- UUID: 12313a2b-f15e-47ef-84c1-a170dcb777db -->
-
-`Planning`
-
-###### A.6.1.1.4.2.5.2.4.1.2 - Parameters [Core]  <!-- UUID: 8976aeab-15f0-44a3-8e94-145cc998be81 -->
-
-The documents herein define the parameters of the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.2.1 - Integration Partner Name [Core]  <!-- UUID: 31dc4b4c-075d-49ce-bb6a-dfccc5a4fceb -->
-
-The partner for the Compound Integration Boost is Compound.
-
-###### A.6.1.1.4.2.5.2.4.1.2.2 - Integration Partner Reward Address [Core]  <!-- UUID: 8fa189a2-6b3f-4af7-9cb5-c24353732ebc -->
-
-The reward address for the Compound Integration Boost is `0xD66241b84dC4d6ccD4aA072A9da22b4B218FC1b0` on Base.
-
-###### A.6.1.1.4.2.5.2.4.1.2.3 - Integration Partner Chain [Core]  <!-- UUID: 4251b3fc-52fa-4c98-9c27-e596406efdfd -->
-
-The Compound Integration Boost is on Base blockchain.
-
-###### A.6.1.1.4.2.5.2.4.1.2.4 - Integration Boost Cadence [Core]  <!-- UUID: 779345d7-e6fe-4363-afde-0b42384294be -->
-
-The payment cadence for the Compound Integration Boost is weekly.
-
-###### A.6.1.1.4.2.5.2.4.1.2.5 - Integration Boost Data Submission Format [Core]  <!-- UUID: 1174bee1-fca4-403e-bfee-36704e00b3c2 -->
-
-The Data Submission Responsible Actor calculates the net deposits based on on-chain events and makes the data available through an API endpoint located at [https://info-sky.blockanalitica.com/api/v1/incentivized-pools/](https://info-sky.blockanalitica.com/api/v1/incentivized-pools/).
-
-###### A.6.1.1.4.2.5.2.4.1.2.6 - Integration Boost Data Submission Responsible Actor [Core]  <!-- UUID: 45a70053-e0a3-4188-a40b-f6b64ffde9e6 -->
-
-The Data Submission Responsible Actor is The Data Submission Responsible Actor is.
-
-###### A.6.1.1.4.2.5.2.4.1.2.7 - Integration Boost Savings Rate Adjustment Strategy [Core]  <!-- UUID: 7f1d30e9-7eaf-45e1-89a5-603f239a11ff -->
-
-The Integration Boost is calculated based on per block values for USDS in Compound and the Sky Savings Rate.
-
-###### A.6.1.1.4.2.5.2.4.1.2.8 - Custom Instance Parameters [Core]  <!-- UUID: 8b64b909-3db0-4c6e-afea-f822433509a7 -->
-
-The documents herein define the custom parameters of the Compound Instance of the Integration Boost Primitive, if any.
-
-###### A.6.1.1.4.2.5.2.4.1.3 - Operational Process Definition [Core]  <!-- UUID: d6e0908f-7b85-4a0f-acac-233489f70164 -->
-
-The documents herein define the process for the ongoing management of the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.3.1 - Routine Protocol [Core]  <!-- UUID: 9ad35e12-7bd0-46c8-a753-4a341ab880a2 -->
-
-This document defines the protocol for routine ongoing management of the Compound Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
-
-Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
-
-###### A.6.1.1.4.2.5.2.4.1.3.1.1 - Agent Customizations [Core]  <!-- UUID: f1e42734-b704-4067-bedb-684bca8a1773 -->
-
-The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
-
-[No customization presently.]
-
-###### A.6.1.1.4.2.5.2.4.1.3.2 - Non-Routine Protocol [Core]  <!-- UUID: 3aab09cc-2cdb-4afa-82db-230aae80437d -->
-
-The documents herein define the protocol for non-routine ongoing management of the Compound Instance of this Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.3.3 - Emergency Protocol [Core]  <!-- UUID: 22f14eff-37fd-4bc0-92c5-6d079ee8724b -->
-
-The documents herein define the protocol for handling emergency situations in the ongoing management of the Compound Instance of this Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.4 - Data Repository [Core]  <!-- UUID: ab31a239-9f46-491f-ab8c-b1954bbdb20f -->
-
-The documents herein contain data relevant to the Compound Instance of the Integration Boost Primitive.
-
-###### A.6.1.1.4.2.5.2.4.1.4.1 - Integration Boost Payments [Active Data Controller]  <!-- UUID: 55b46793-6543-4002-a1d7-9cc33ef46ab6 -->
-
-The Integration Boost payments for the Compound Instance of the Integration Boost Primitive are defined as Active Data.
-
-The Active Data is updated as follows:
-
-- The Responsible Party is Operational GovOps.
-- The Update Process must follow the protocol for ‘Direct Edit’.
-
-###### A.6.1.1.4.2.5.2.4.1.4.1.0.6.1 - List Of Integration Boost Payments [Active Data]  <!-- UUID: afe3fba8-14b9-47b7-bd71-20be58c47f29 -->
-
-The Integration Boost Payments are:
 
 #### A.6.1.1.4.2.5.3 - Pioneer Chain Primitive [Core]  <!-- UUID: d096b01c-84a2-44a5-9af6-8888a825e0d4 -->
 
