@@ -2705,15 +2705,15 @@ The documents herein list the controller-wide rate limits for the Spark Diamond 
 
 The maximum amount of USDS that can be sent from the Spark Liquidity Layer ALM Proxy to the Ethereum Spark Savings USDT Diamond PAU ALM Proxy in exchange for USDT is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDS
-- `slope`: 200,000,000 USDS per day
+- `maxAmount`: 25,000,000 USDS
+- `slope`: 500,000,000 USDS per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.2 - USDT Swap Initiation Limit [Core]  <!-- UUID: 2664ab1c-78ec-4bbf-ab18-cfd4d930608d -->
 
 The maximum amount of USDT that can be sent from the Spark Liquidity Layer ALM Proxy to the Ethereum Spark Savings USDT Diamond PAU ALM Proxy in exchange for USDS is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.2.1.2 - Governance Processes [Core]  <!-- UUID: 9e74aa40-898f-4389-ba3d-8590c12f075d -->
 
@@ -5695,17 +5695,16 @@ The current `maxAmount` and `slope` for this conduit's take and transfer operati
 
 ###### A.6.1.1.1.2.6.1.3.1.4.4.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 57d3c62e-4228-449c-85a5-e1113abdb51d -->
 
-The take rate limit parameters are:
+The take rate limit parameter is:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.4.4.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: 94135e76-ac12-446c-9591-ab6ed7e6379b -->
 
 The transfer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.3.1.5 - Arkis [Core]  <!-- UUID: 61ad54f3-9faa-4a9a-9cee-e685fb8fc4cf -->
 
@@ -7311,17 +7310,16 @@ The current `maxAmount` and `slope` for this conduit's take and transfer operati
 
 ###### A.6.1.1.1.2.6.1.3.3.1.1.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 2cbaab8c-0f32-4277-96e7-81b92ec831d5 -->
 
-The take rate limit parameters are:
+The take rate limit parameter is:
 
-- `maxAmount`: 10,000,000 USDT0
-- `slope`: 200,000,000 USDT0 per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.3.1.1.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: f215f7fb-edb9-44a0-9efe-0529972b4906 -->
 
 The transfer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT0
-- `slope`: 200,000,000 USDT0 per day
+- `maxAmount`: 25,000,000 USDT0
+- `slope`: 300,000,000 USDT0 per day
 
 ###### A.6.1.1.1.2.6.1.3.4 - Robinhood Chain [Core]  <!-- UUID: 21c64d57-704c-4be8-9fea-a144f2f6d823 -->
 
@@ -13279,7 +13277,7 @@ The current parameters for Spark Savings USDT on Ethereum are:
 - Default admin role: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
 - Setter role: 0x7c9879C80B3B00D3965545e751784f44a3376098
 - Taker role: 0x982e90885e21cfDE0557A96bac1a65Fdafc0D29b
-- Take rate limit: 10,000,000 USDT maximum and 200,000,000 USDT per day
+- Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 10%
 - Supply cap: 4 billion
@@ -13339,7 +13337,7 @@ The current parameters for Spark Savings USDT on Arbitrum are:
 - Default admin role: 0x65d946e533748A998B1f0E430803e39A6388f7a1
 - Setter role: 0x01F45C14E8A56560b84a8CcB422ca75379224951
 - Taker role: 0x6172A812bd36a7C21733bFc99991250E81768aaf
-- Take rate limit: 10,000,000 USDT0 maximum and 200,000,000 USDT0 per day
+- Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 6%
 - Supply cap: 250 million
@@ -13647,28 +13645,28 @@ The sUSDS Withdrawal rate limit parameters are:
 The LayerZero To Arbitrum rate limit parameters are:
 
 - `maxAmount`: 5,000,000 USDT
-- `slope`: 25,000,000 USDT per day
+- `slope`: 50,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.4 - LayerZero To X Layer Rate Limit [Core]  <!-- UUID: 07221513-5231-47a1-b62c-ed26df3fcb90 -->
 
 The LayerZero To X Layer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 100,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 200,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.5 - USDT Swap Completion Rate Limit [Core]  <!-- UUID: c7d9846d-df95-4a30-8aae-f9a2cc2853ec -->
 
 The USDT Swap Completion rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.6 - USDS Swap Completion Rate Limit [Core]  <!-- UUID: ff5f679f-2a36-47f9-9129-51dd9ede75a9 -->
 
 The USDS Swap Completion rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDS
-- `slope`: 200,000,000 USDS per day
+- `maxAmount`: 25,000,000 USDS
+- `slope`: 500,000,000 USDS per day
 
 ###### A.6.1.1.1.3.5.4.1.1.6 - Operational Configuration [Core]  <!-- UUID: 54fbe1c0-7c23-4385-b47a-cf9a91f54140 -->
 
@@ -13795,7 +13793,7 @@ The rate limits for the Arbitrum Spark Savings USDT Diamond PAU are specified in
 The LayerZero To Ethereum rate limit parameters are:
 
 - `maxAmount`: 5,000,000 USDT0
-- `slope`: 25,000,000 USDT0 per day
+- `slope`: 50,000,000 USDT0 per day
 
 ###### A.6.1.1.1.3.5.4.2.1.6 - Operational Configuration [Core]  <!-- UUID: 2cd96737-9c95-48f0-91a6-a619b9659f53 -->
 
