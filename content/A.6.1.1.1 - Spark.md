@@ -2665,7 +2665,7 @@ The documents herein list the rate limits for the Spark Diamond PAU deployments.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 377cd36c-d686-4ffb-adfa-1797026d9d7f -->
 
-The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 82ca150f-9b76-4225-9426-18236a155ff2 -->
 
@@ -2682,7 +2682,7 @@ The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to th
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 10e1ccf4-86c0-4f9c-9a8c-aa56775b999a -->
 
@@ -2699,7 +2699,7 @@ The maximum amount of USDC that can be bridged from the Base ALM Proxy to the Et
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 59d9aea4-8549-4a05-a227-28c1902ec1e3 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.1 - USDS Swap Initiation Limit [Core]  <!-- UUID: 8235f221-6df6-438e-8a0d-199a035e0b8c -->
 
@@ -2872,7 +2872,7 @@ The documents herein define the roles and permissions of the Spark Diamond PAU d
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 25e313e8-0df4-4198-85f7-a133d81e562f -->
 
-The documents herein define the roles and permissions of the Arbitrum Diamond PAU. The existing ForeignController and its role configuration remain in service independently.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Arbitrum. The existing ForeignController and its role configuration remain in service independently.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1.1 - Default Admin Role [Core]  <!-- UUID: cf2088f4-c708-4b07-96f1-c040659a2ac7 -->
 
@@ -2914,7 +2914,7 @@ The Spark Planner Administered Agent is shared by the Arbitrum Spark Liquidity L
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2 - Base [Core]  <!-- UUID: 9f23570b-83ac-4513-a431-6582576e8a57 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Base. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Base. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2.1 - Default Admin Role [Core]  <!-- UUID: bfc31251-e9ad-4d87-bb1b-3c20763dfa6d -->
 
@@ -2943,7 +2943,7 @@ The Grantor is authorized to add actors to the AdministeredAgent. The grantor is
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 49059a7d-c818-48ee-b20c-67c218ffa5d7 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Ethereum Mainnet. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Ethereum Mainnet. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3.1 - Default Admin Role [Core]  <!-- UUID: 6a3ed36e-869b-4609-9550-87d4a9dfc666 -->
 
@@ -7936,12 +7936,12 @@ The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
 
-The Allocator role is held by the following entities at the corresponding addresses:
+The Allocator role is held at the following addresses:
 
 | Entity | Address |
 | --- | --- |
 | Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
-| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+| Spark | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 

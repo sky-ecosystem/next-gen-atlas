@@ -1120,27 +1120,27 @@ The documents herein contain addresses for the ALM Contracts for the Obex Liquid
 
 The documents herein contain the ALM Contract Addresses for the Obex Liquidity Layer on the Ethereum Mainnet.
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.2 - ALM Controller Contract [Core]  <!-- UUID: cdb42b2b-e506-4e5e-a088-651b10880cde -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.1 - ALM Controller Contract [Core]  <!-- UUID: cdb42b2b-e506-4e5e-a088-651b10880cde -->
 
 The address of the ALM_CONTROLLER (MainnetController) contract is: `0xF2bB664f16E2df4b0c71F9d2cFc386504E795b7A`
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.3 - ALM Controller Contract Version [Core]  <!-- UUID: 4f345770-ead0-41ce-a821-96ab1291d033 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.2 - ALM Controller Contract Version [Core]  <!-- UUID: 4f345770-ead0-41ce-a821-96ab1291d033 -->
 
 The ALM_CONTROLLER contract version is: V.1.6.0
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.4 - ALM Freezer Multisig Address [Core]  <!-- UUID: 855a0165-ff72-4d0f-bddf-62bae68be333 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.3 - ALM Freezer Multisig Address [Core]  <!-- UUID: 855a0165-ff72-4d0f-bddf-62bae68be333 -->
 
 The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.5.2.6.1.2.1.2.2.3 - Freezer Multisig](49e6c234-7102-43e0-80a6-fb14e259e1f7).
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.5 - ALM Relayer Multisig Addresses [Core]  <!-- UUID: 86586cb8-ccbb-4ab7-8244-add51cca65fe -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.4 - ALM Relayer Multisig Addresses [Core]  <!-- UUID: 86586cb8-ccbb-4ab7-8244-add51cca65fe -->
 
 The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.5.2.6.1.2.1.2.2.1 - Prime Relayer Multisig](3b53c3b4-1d13-4197-8078-54523949784f) and [A.6.1.1.5.2.6.1.2.1.2.2.2 - Core Operator Relayer Multisig](b32dec2f-51e1-44b0-a81b-679b648ed659).
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.6 - ALM Proxy Contract [Core]  <!-- UUID: 53aa9c70-f2c8-4c0b-a30c-9c541d7dbbd4 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.5 - ALM Proxy Contract [Core]  <!-- UUID: 53aa9c70-f2c8-4c0b-a30c-9c541d7dbbd4 -->
 
 The address of the ALM_PROXY contract is: `0xb6dD7ae22C9922AFEe0642f9Ac13e58633f715A2`
 
-###### A.6.1.1.5.2.6.1.2.1.1.1.2.7 - ALM Rate Limits Contract [Core]  <!-- UUID: 837cd549-5b8f-4d00-974b-f53af0f53f82 -->
+###### A.6.1.1.5.2.6.1.2.1.1.1.2.1.6 - ALM Rate Limits Contract [Core]  <!-- UUID: 837cd549-5b8f-4d00-974b-f53af0f53f82 -->
 
 The address of the ALM_RATE_LIMITS contract is: `0x81f8f5306cF80655Edff78f89860a8D89118E150`
 
@@ -1166,72 +1166,45 @@ The buffer amount below the maximum debt ceiling is (`DEBT_CEILING_BUFFER`):
 
 ###### A.6.1.1.5.2.6.1.2.1.1.3 - Rate Limits [Core]  <!-- UUID: 3dea2074-9594-44af-80b9-f67d831bde1a -->
 
-The documents herein list the Rate Limits for the Obex Liquidity Layer on each blockchain.
+The documents herein list the controller-wide Rate Limit IDs and Rate Limits for the Obex Liquidity Layer on each blockchain.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1 - Ethereum Mainnet [Core]  <!-- UUID: cecaa353-2826-4e19-a641-ee24989d42b6 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1 - Monolithic ALM Rate Limit IDs [Core]  <!-- UUID: 774b0625-58b2-41e1-b8da-a958b7f831e6 -->
 
-The documents herein list the current `RateLimits` for the Obex Liquidity Layer on Ethereum Mainnet.
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Obex Liquidity Layer on each blockchain. Instance-specific Rate Limit IDs are specified in each Instance Configuration Document.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet USDS [Core]  <!-- UUID: a97961ff-de69-4a13-b2a4-830a2458e3b9 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1 - Ethereum Mainnet [Core]  <!-- UUID: 80ee730f-666e-4f0c-89e7-4fdf516bf3cb -->
 
-The maximum mint, burn and swap for USDS on Ethereum Mainnet are located herein
+The documents herein list the controller-wide Rate Limit IDs for the monolithic ALM Controller of the Obex Liquidity Layer on Ethereum Mainnet.
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.1 - USDS Mint Maximum [Core]  <!-- UUID: 1b4f0be7-31d8-4217-9961-08789613fbb1 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.1 - USDS Mint Rate Limit ID [Core]  <!-- UUID: 5b8e2b32-5cc8-4c30-9da3-0847aa853fd0 -->
+
+The `LIMIT_USDS_MINT` Rate Limit ID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.2 - USDS For USDC Swap Rate Limit ID [Core]  <!-- UUID: 982631a3-5850-4f0d-b113-1ad39428a400 -->
+
+The `LIMIT_USDS_TO_USDC` Rate Limit ID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2 - Monolithic ALM Rate Limits [Core]  <!-- UUID: bd5a3d50-a41b-49ef-8ae3-815e86c42b94 -->
+
+The documents herein list the controller-wide Rate Limits for the monolithic ALM Controller of the Obex Liquidity Layer on each blockchain. Instance-specific Rate Limits are specified in each Instance Configuration Document.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1 - Ethereum Mainnet [Core]  <!-- UUID: cecaa353-2826-4e19-a641-ee24989d42b6 -->
+
+The documents herein list the current controller-wide Rate Limits for the monolithic ALM Controller of the Obex Liquidity Layer on Ethereum Mainnet.
+
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1.1 - USDS Mint Maximum [Core]  <!-- UUID: 1b4f0be7-31d8-4217-9961-08789613fbb1 -->
 
 The maximum amount of USDS that can be minted within the Obex Liquidity Layer (`LIMIT_USDS_MINT`) is specified in the document herein.
 
 - `maxAmount`: 100,000,000 USDS
 - `slope`: 50,000,000 USDS per day
 
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.2 - USDS Burn Maximum [Core]  <!-- UUID: 312ab6a0-55b8-4974-b918-bbd0f69085b3 -->
+###### A.6.1.1.5.2.6.1.2.1.1.3.2.1.2 - USDS For USDC Swap Maximum [Core]  <!-- UUID: 1bae9188-f480-49d7-91c5-c3f271260e60 -->
 
-The maximum amount of USDS that can be burned within the Obex Liquidity Layer (`LIMIT_USDS_BURN`) is specified in the document herein.
+The maximum amount that can be swapped from USDS to USDC by the Obex Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.1.3 - USDS For USDC Swap Maximum [Core]  <!-- UUID: 1bae9188-f480-49d7-91c5-c3f271260e60 -->
-
-The maximum amount of USDS that can be swapped for USDC by the Obex Liquidity Layer in the Mainnet PSM (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
-
-- `maxAmount`: 100,000,000 USDS
-- `slope`: 50,000,000 USDS per day
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2 - Ethereum Mainnet sUSDS [Core]  <!-- UUID: d6cbd2a4-e0cb-4339-8354-5c11f6a72c93 -->
-
-The maximum deposit and withdraw amounts for sUSDS on Ethereum Mainnet are located herein.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2.1 - Ethereum Mainnet sUSDS Deposit Maximum [Core]  <!-- UUID: a5d4f47c-615d-4bc7-bd7d-7cf694b7b02c -->
-
-The maximum amount of sUSDS that can be deposited (`LIMIT_4626_DEPOSIT`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.2.2 - Ethereum Mainnet sUSDS Withdrawal Maximum [Core]  <!-- UUID: 40959dc7-e554-4611-b615-25d3ff557bdf -->
-
-The maximum amount of sUSDS that can be withdrawn (`LIMIT_4626_WITHDRAW`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3 - Ethereum Mainnet USDC ALM Proxy [Core]  <!-- UUID: 8505febf-f853-4de9-89dc-d483d5439cbc -->
-
-The maximum amount that can be transferred and sent to the Ethereum Mainnet ALM Proxy for USDC are located herein.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3.1 - USDC ALM Proxy Maximum [Core]  <!-- UUID: 212d5d8b-7d1c-4e25-864b-f9e072d9d345 -->
-
-The maximum amount of USDC that can be sent to the Ethereum Mainnet ALM Proxy (`LIMIT_USDC_TO_DOMAIN`, hashed with Ethereum domain) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
-
-###### A.6.1.1.5.2.6.1.2.1.1.3.1.3.1.1 - Maximum USDC Bridged To Ethereum Mainnet Via Circle CCTP [Core]  <!-- UUID: 17827367-6342-4e4e-bc1f-652c0f5b079e -->
-
-The maximum amount of USDC that can be bridged to Ethereum Mainnet ALM Proxy using the Circle Cross-Chain Transfer Protocol (`LIMIT_USDC_TO_CCTP_ETH`) is specified in the document herein.
-
-- `maxAmount`: This parameter will be specified in a future iteration of the Obex Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Obex Artifact.
+- `maxAmount`: 100,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.5.2.6.1.2.1.1.4 - On-chain Parameters [Core]  <!-- UUID: 97d35c04-2b5b-430d-b297-b2b4703d71c0 -->
 
@@ -1251,7 +1224,7 @@ The documents herein describe the specific governance processes for the Obex Liq
 
 ###### A.6.1.1.5.2.6.1.2.1.2.1 - Invoking New Instances [Core]  <!-- UUID: f6be405d-fae7-474e-882d-5c98985324b6 -->
 
-The governance process to invoke a new Instance of the Allocation System Primitive follows the Root Edit process see Operational Process Definition.
+The governance process to invoke a new Instance of the Allocation System Primitive follows the Root Edit process see [A.6.1.1.5.2.2.2.2.1.2 - Operational Process Definition](ef3c8fc4-d958-492b-bee6-d96b5f972720).
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2 - Multisigs [Core]  <!-- UUID: 7b3aa284-2872-4ffe-9938-2bbfa7d4525d -->
 
@@ -1259,7 +1232,7 @@ The documents herein define multisigs that have privileged access to manage the 
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1 - Prime Relayer Multisig [Core]  <!-- UUID: 3b53c3b4-1d13-4197-8078-54523949784f -->
 
-The Prime Relayer Multisig has the `RELAYER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Obex.
+The Prime Relayer Multisig has the `RELAYER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Obex.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.1 - Address [Core]  <!-- UUID: 5d2d1cef-96c5-4881-a7b7-d70e75541fac -->
 
@@ -1275,7 +1248,7 @@ The signers of the Prime Relayer Multisig are seven (7) addresses controlled by 
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.4 - Usage Standards [Core]  <!-- UUID: c96f7c83-92e7-4874-9c03-4a450cc904ff -->
 
-The signers of the Prime Relayer Multisig must use the Multisig to exercise the `RELAYER_ROLE` in accordance with the instructions specified in the Obex Artifact.
+The signers of the Prime Relayer Multisig must use the Multisig to exercise the `RELAYER` role in accordance with the instructions specified in the Obex Artifact.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.1.5 - Modification [Core]  <!-- UUID: 3212cf2f-ec75-4418-9fe2-f4b751bd19d8 -->
 
@@ -1283,7 +1256,7 @@ Obex can change the signers of the Prime Relayer Multisig at any time, so long a
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2 - Core Operator Relayer Multisig [Core]  <!-- UUID: b32dec2f-51e1-44b0-a81b-679b648ed659 -->
 
-The Core Operator Relayer Multisig has the `RELAYER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Operational GovOps Soter Labs.
+The Core Operator Relayer Multisig has the `RELAYER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role](0a8458ff-499e-4ac6-85a3-6ce200df18ae) and is controlled by Operational GovOps Soter Labs.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.1 - Address [Core]  <!-- UUID: 17c29741-7ed5-4a6e-96ff-55514df2a8f5 -->
 
@@ -1299,7 +1272,7 @@ The signers of the Core Operator Relayer Multisig are three (3) addresses contro
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.4 - Usage Standards [Core]  <!-- UUID: 476f94f2-3e35-4d99-9664-c91984104b6b -->
 
-The signers of the Core Operator Relayer Multisig must use the Multisig to exercise the `RELAYER_ROLE` in accordance with the instructions specified in the Obex Artifact.
+The signers of the Core Operator Relayer Multisig must use the Multisig to exercise the `RELAYER` role in accordance with the instructions specified in the Obex Artifact.
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.2.5 - Modification [Core]  <!-- UUID: a342e39a-ba3e-4871-ad17-17ce3323e6f2 -->
 
@@ -1307,7 +1280,7 @@ Operational GovOps Soter Labs can change the signers of the Core Operator Relaye
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.3 - Freezer Multisig [Core]  <!-- UUID: 49e6c234-7102-43e0-80a6-fb14e259e1f7 -->
 
-The Freezer Multisig has the `FREEZER_ROLE` as defined in [A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role](afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7).
+The Freezer Multisig has the `FREEZER` role as defined in [A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role](afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7).
 
 ###### A.6.1.1.5.2.6.1.2.1.2.2.3.1 - Address [Core]  <!-- UUID: 6624912c-1cf6-443c-925f-ba1451a1644f -->
 
@@ -1357,7 +1330,7 @@ The documents herein define the protocol for routine ongoing management of the O
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1 - Role Hierarchy And Permissions [Core]  <!-- UUID: 4eb0b4dc-9ffe-4201-b0cf-31e1cde8fcdb -->
 
-The documents herein defines roles (Admin, Relayer, ALM Controller and Freezer) and their responsibilities/permissions for managing the Obex Liquidity Layer.
+The documents herein define roles (Admin, Relayer, ALM Controller and Freezer) and their responsibilities/permissions for managing the Obex Liquidity Layer.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.1 - Default Admin Role [Core]  <!-- UUID: d0dfc54e-e06e-434b-9194-9b1ad5b6be8a -->
 
@@ -1371,15 +1344,15 @@ constructor(address admin_) {
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.2 - Relayer Role [Core]  <!-- UUID: 0a8458ff-499e-4ac6-85a3-6ce200df18ae -->
 
-The `RELAYER_ROLE` is the address for the Obex Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER_ROLE`.
+The `RELAYER` role is the address for the Obex Liquidity Layer ALM Planner off-chain system that calls functions on `Controller` contracts to perform actions on behalf of the `ALMProxy` contract. The Relayer Role may be granted to an address by any address holding the `DEFAULT_ADMIN_ROLE`. The Relayer Role may be removed from an address by any address holding the `DEFAULT_ADMIN_ROLE` or the `FREEZER` role.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.3 - ALM Controller Role [Core]  <!-- UUID: 9a8f34e4-1e38-48da-8fc7-e97d8b6dc64f -->
 
-The `ALM_CONTROLLER_ROLE` is the address of the role that can call the `call` functions on the `ALMProxy` contract and update `RateLimits` contract. It includes the `MainnetController` and `ForeignController` contracts. ALM Controller contracts are accessed and modified via the Relayer Role.
+The `CONTROLLER` role in the `ALMProxy` and `RateLimits` contracts is held by the Obex `MainnetController` contract. Within `ALMProxy`, the `MainnetController` contract is permitted to call the `doCall`, `doCallWithValue` and `doDelegateCall` functions. Within `RateLimits`, the `MainnetController` contract is permitted to call the `triggerRateLimitDecrease` and `triggerRateLimitIncrease` functions.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.1.4 - Freezer Role [Core]  <!-- UUID: afcfa58a-fc3d-4f5d-9bc8-bf40e7fa3ec7 -->
 
-The `FREEZER_ROLE` is the address of the emergency role that can remove a compromised Relayer.
+The `FREEZER` role is the address of the emergency role that can remove a compromised Relayer.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2 - Controller Functions [Core]  <!-- UUID: b64040c5-b290-478a-b69f-08cd8b5e7003 -->
 
@@ -1518,7 +1491,7 @@ function transferAsset(address asset, address destination, uint256 amount) exter
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3 - ERC-4626 Functions [Core]  <!-- UUID: 08d30ec2-c343-4176-aded-dce33e76d69c -->
 
-The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Obex Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-4626 Instance Configuration Document.
+The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-4626-compliant tokenized vaults. ERC-4626 is a standard interface for vaults representing shares of an underlying ERC-20 token. Obex Liquidity Layer can integrate with various ERC-4626 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-4626 Instance Configuration Document.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3.1 - Deposit To ERC-4626 Vault [Core]  <!-- UUID: bab638ed-79fb-4163-aeb2-c569fc79c8e1 -->
 
@@ -1526,10 +1499,10 @@ The documents herein define the steps for a relayer to deposit assets from the A
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.3.1.1 - depositERC4626 Function [Core]  <!-- UUID: 58edaa80-7dc0-4591-93fb-3552a2bb6a0b -->
 
-Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can deposit assets into an ERC-4626 vault. To do so, they must call the `depositERC4626` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will deposit the specified amount into the vault, and the ALM Proxy will receive the corresponding number of vault shares.
 
@@ -1568,7 +1541,7 @@ Only an operator with the relayer role can redeem vault shares for the underlyin
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
 - The contract will redeem the specified number of shares from the vault, sending the resulting assets to the ALM Proxy.
-- After redemption, the contract will update the withdrawal rate limit based on the amount of assets received.
+- After redemption, the contract will update the withdrawal Rate Limit based on the amount of assets received.
 
 The function signature is as follows:
 
@@ -1578,7 +1551,7 @@ function redeemERC4626(address token, uint256 shares) external returns (uint256 
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4 - ERC-7540 Functions [Core]  <!-- UUID: e1a57a43-7bac-4f32-b4cc-4de7c050a89b -->
 
-The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Obex Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and rate limits), refer to the relevant ERC-7540 Instance Configuration Document.
+The documents herein define the general Obex Liquidity Layer operational procedures for interacting with ERC-7540-compliant tokenized vaults. ERC-7540 is a standard interface for vaults representing and managing multiple underlying assets within a single vault. Obex Liquidity Layer can integrate with various ERC-7540 vaults. For instance-specific parameters (such as vault addresses, asset addresses, and Rate Limits), refer to the relevant ERC-7540 Instance Configuration Document.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4.1 - Deposit To ERC-7540 Vault [Core]  <!-- UUID: 63200ccb-fb66-4ce8-a9b9-d056f72ec60b -->
 
@@ -1589,7 +1562,7 @@ The documents herein define the steps for a relayer to request and claim deposit
 Only an operator with the relayer role can request a deposit into an ERC-7540 vault. To do so, they must call the `requestDepositERC7540` function on the Controller contract on mainnet, providing the vault token address and the amount of the underlying asset to deposit. The operation will only succeed if the ALM Proxy holds at least the amount of the underlying asset specified for deposit; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the deposit amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the deposit amount is within the allowed Rate Limit for the specified vault.
 - The contract will approve the vault to spend the underlying asset from the ALM Proxy. The approval and deposit are both performed from the ALM Proxy address.
 - The contract will submit a deposit request to the vault. Shares will not be received immediately; they must be claimed in a separate step after the vault processes the deposit.
 
@@ -1619,10 +1592,10 @@ The documents herein define the steps for a relayer to request and redeem vault 
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.4.2.1 - requestRedeemERC7540 Function [Core]  <!-- UUID: bd723808-6f03-41ed-9b19-72672d38dc36 -->
 
-Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The rate limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
+Only an operator with the relayer role can request the redemption of shares from an ERC-7540 vault. To do so, they must call the `requestRedeemERC7540` function on the Controller contract on mainnet, providing the vault token address and the number of shares to redeem. The Rate Limit configuration serves as whitelisting for vaults. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -1655,11 +1628,11 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.5.1.1 - swapUSDSToDAI Function [Core]  <!-- UUID: ed445f2b-9211-46fe-b79a-6e70cac7fec7 -->
 
-Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the usdsAmount. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to Dai. To do so, they must call the `swapUSDSToDAI` function on the Controller contract on mainnet, providing the `usdsAmount`. The operation will only succeed if the Proxy holds enough USDS for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified USDS amount from the Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting DAI to the proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified USDS amount from the Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio by calling the `usdsToDai` function on the migrator, sending the resulting Dai to the proxy.
 
 The function signature is as follows:
 
@@ -1673,10 +1646,10 @@ The documents herein define a series of operations for an operator to `swap` Dai
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.5.2.1 - swapDAIToUSDS Function [Core]  <!-- UUID: 3941f682-b9ae-483e-93a5-4c756388434e -->
 
-Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the daiAmount. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap Dai to USDS. To do so, they must call the `swapDAIToUSDS` function on the Controller contract on mainnet, providing the `daiAmount`. The operation will only succeed if the Proxy holds enough Dai for the swap; otherwise, the transaction will revert. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will approve the DaiUsds migrator to spend the specified Dai amount from the Proxy.
+- The contract will approve the `DaiUsds` migrator to spend the specified Dai amount from the Proxy.
 - The contract will swap Dai to USDS at a 1:1 ratio by calling the `daiToUsds` function on the migrator, sending the resulting USDS to the proxy.
 
 The function signature is as follows:
@@ -1695,15 +1668,15 @@ The documents herein define a series of operations for an operator to `swap` USD
 
 ###### A.6.1.1.5.2.6.1.2.2.1.2.1.2.6.1.1 - swapUSDSToUSDC Function [Core]  <!-- UUID: 0ec7c5be-32a2-4d3b-b856-71face6612a9 -->
 
-Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the usdcAmount (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The rate limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
+Only an operator with the relayer role can swap USDS to USDC via the PSM. To do so, they must call the `swapUSDSToUSDC` function on the Controller contract on mainnet, providing the `usdcAmount` (denominated in 1e6 precision to match PSM USDC handling). The operation will only succeed if the ALM Proxy holds at least the equivalent amount of USDS for the swap; otherwise, the transaction will revert. The Rate Limit configuration serves as whitelisting for swaps. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the swap amount is within the allowed rate limit (LIMIT_USDS_TO_USDC) for the PSM.
-- The contract will convert the USDC amount to an 18-decimal format using psmTo18ConversionFactor.
-- The contract will approve the daiUsds contract to spend the converted amount from the ALM Proxy.
-- The contract will swap USDS to Dai at a 1:1 ratio via daiUsds, sending Dai to the proxy.
+- The contract will ensure the swap amount is within the allowed Rate Limit (`LIMIT_USDS_TO_USDC`) for the PSM.
+- The contract will convert the USDC amount to an 18-decimal format using `psmTo18ConversionFactor`.
+- The contract will approve the `DaiUsds` migrator to spend the converted amount from the ALM Proxy.
+- The contract will swap USDS to Dai at a 1:1 ratio via the `DaiUsds` migrator, sending Dai to the proxy.
 - The contract will approve the PSM to spend the Dai.
-- The contract will swap Dai to USDC at a 1:1 ratio with no fee via psm.buyGemNoFee, sending USDC to the proxy.
+- The contract will swap Dai to USDC at a 1:1 ratio with no fee via `psm.buyGemNoFee`, sending USDC to the proxy.
 
 The function signature is as follows:
 
@@ -1758,13 +1731,13 @@ function transferTokenLayerZero(address oftAddress, uint256 amount, uint32 desti
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3 - Rate Limit Management [Core]  <!-- UUID: 73da45c9-78eb-49f3-a1d5-593780e9d362 -->
 
-The documents herein define the protocol for querying, setting, and adjusting `RateLimits` for Instances using their `RateLimitID`s. The Rate Limits must be maintained in line with Obex's strategy, market conditions, and security considerations.
+The documents herein define the protocol for querying, setting, and adjusting Rate Limits for Instances using their Rate Limit IDs. The Rate Limits must be maintained in line with Obex's strategy, market conditions, and security considerations.
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.1 - Get Rate Limit Data [Core]  <!-- UUID: 716b493e-d102-47c8-8f87-bcb1c809c8ee -->
 
-Anyone can query the full rate limit data for a specific key. Calling this function will carry out the following actions:
+Anyone can query the full Rate Limit data for a specific key. Calling this function will carry out the following actions:
 
-- The contract will return the stored RateLimitData struct from the _data mapping for the key.
+- The contract will return the stored `RateLimitData` struct from the `_data` mapping for the key.
 
 The function signature is as follows:
 
@@ -1774,12 +1747,12 @@ function getRateLimitData(bytes32 key) external override view returns (RateLimit
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.2 - Set Rate Limit Data [Core]  <!-- UUID: 993bbc35-1692-4c1b-87b2-de5997e90bf5 -->
 
-Only an operator with the admin role is able to set or update rate limit data for a specific key, including maxAmount, slope, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
+Only an operator with the admin role is able to set or update Rate Limit data for a specific key, including `maxAmount`, `slope`, and historical values. There are two overloads for flexibility. Calling these functions will carry out the following actions:
 
-- The contract will require that lastAmount is less than or equal to maxAmount, reverting with "RateLimits/invalid-lastAmount" if not.
-- The contract will require that lastUpdated is less than or equal to the current block timestamp, reverting with "RateLimits/invalid-lastUpdated" if not.
-- The contract will store the provided data in the _data mapping as a RateLimitData struct.
-- The contract will emit a RateLimitDataSet event with the key and provided values.
+- The contract will require that `lastAmount` is less than or equal to `maxAmount`, reverting with `"RateLimits/invalid-lastAmount"` if not.
+- The contract will require that `lastUpdated` is less than or equal to the current block timestamp, reverting with `"RateLimits/invalid-lastUpdated"` if not.
+- The contract will store the provided data in the `_data` mapping as a `RateLimitData` struct.
+- The contract will emit a `RateLimitDataSet` event with the key and provided values.
 
 The function signatures are as follows:
 
@@ -1793,9 +1766,9 @@ function setRateLimitData(bytes32 key, uint256 maxAmount, uint256 slope) externa
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.3 - Set Unlimited Rate Limit Data [Core]  <!-- UUID: 37aed332-50c8-4392-91be-095bd13139d1 -->
 
-Only an operator with the admin role is able to set unlimited rate limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
+Only an operator with the admin role is able to set unlimited Rate Limit data for a specific key by configuring it with maximum values. Calling this function will carry out the following actions:
 
-- The contract will call setRateLimitData internally with type(uint256).max for maxAmount and lastAmount, 0 for slope, and the current block timestamp for lastUpdated.
+- The contract will call `setRateLimitData` internally with `type(uint256).max` for `maxAmount` and `lastAmount`, 0 for `slope`, and the current block timestamp for `lastUpdated`.
 
 The function signature is as follows:
 
@@ -1805,11 +1778,11 @@ function setUnlimitedRateLimitData(bytes32 key) external override
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.4 - Get Current Rate Limit [Core]  <!-- UUID: f629bb8f-afb2-4bfc-b7fa-3f5fbaa2c2f9 -->
 
-Anyone can query the current rate limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
+Anyone can query the current Rate Limit value for a specific key, accounting for time-based slope accrual. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData for the key from the _data mapping.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max.
-- Otherwise, the contract will calculate and return the minimum of (slope * time elapsed since lastUpdated + lastAmount) and maxAmount.
+- The contract will retrieve the `RateLimitData` for the key from the `_data` mapping.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max`.
+- Otherwise, the contract will calculate and return the minimum of (`slope` * time elapsed since `lastUpdated` + `lastAmount`) and `maxAmount`.
 
 The function signature is as follows:
 
@@ -1819,16 +1792,16 @@ function getCurrentRateLimit(bytes32 key) public override view returns (uint256)
 
 ###### A.6.1.1.5.2.6.1.2.2.1.3.5 - Trigger Rate Limit Decrease [Core]  <!-- UUID: 2fc640dc-1f48-4167-a700-cb54f2cb1097 -->
 
-Only an operator with the controller role can trigger a decrease in the rate limit for a specific key by a given amount. Calling this function will carry out the following actions:
+Only an operator with the controller role can trigger a decrease in the Rate Limit for a specific key by a given amount. Calling this function will carry out the following actions:
 
-- The contract will retrieve the RateLimitData storage for the key from the data mapping.
-- The contract will require that maxAmount is greater than 0, reverting with "RateLimits/zero-maxAmount" if not.
-- If maxAmount is type(uint256).max (unlimited case), the contract will return type(uint256).max without changes.
-- The contract will calculate the currentRateLimit using getCurrentRateLimit.
-- The contract will require that amountToDecrease is less than or equal to currentRateLimit, reverting with "RateLimits/rate-limit-exceeded" if not.
-- The contract will update lastAmount to currentRateLimit minus amountToDecrease and set lastUpdated to the current block timestamp.
-- The contract will emit a RateLimitDecreaseTriggered event with the key, amountToDecrease, currentRateLimit, and newLimit.
-- The contract will return the newLimit.
+- The contract will retrieve the `RateLimitData` storage for the key from the `_data` mapping.
+- The contract will require that `maxAmount` is greater than 0, reverting with `"RateLimits/zero-maxAmount"` if not.
+- If `maxAmount` is `type(uint256).max` (unlimited case), the contract will return `type(uint256).max` without changes.
+- The contract will calculate the `currentRateLimit` using `getCurrentRateLimit`.
+- The contract will require that `amountToDecrease` is less than or equal to `currentRateLimit`, reverting with `"RateLimits/rate-limit-exceeded"` if not.
+- The contract will update `lastAmount` to `currentRateLimit` minus `amountToDecrease` and set `lastUpdated` to the current block timestamp.
+- The contract will emit a `RateLimitDecreaseTriggered` event with the key, `amountToDecrease`, `currentRateLimit`, and `newLimit`.
+- The contract will return the `newLimit`.
 
 The function signature is as follows:
 
@@ -1854,7 +1827,7 @@ The documents herein define all the possible actions that can be taken in case o
 
 ###### A.6.1.1.5.2.6.1.2.2.3.1 - Remove Compromised Relayer As Freezer [Core]  <!-- UUID: 15c966fc-e579-4277-abb0-6f0b9ad5cbce -->
 
-In the event of a compromised Relayer, the `FREEZER_ROLE` can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer’s address. Calling this function will carry out the following actions:
+In the event of a compromised Relayer, the `FREEZER` role can call the function to `removeRelayer` from the Controller contract. Only an operator with the freezer role can remove a relayer. To do so, they must call the `removeRelayer` function on the Controller contract on mainnet, providing the compromised relayer’s address. Calling this function will carry out the following actions:
 
 - The contract will confirm the caller holds the freezer role. If the caller does not have the freezer role, the transaction will revert.
 - The contract will revoke the relayer role from the specified address.
@@ -1904,7 +1877,7 @@ The function call is as follows:
 burnUSDS(usds.balanceOf(address(proxy)))
 ```
 
-More detailed instructions on the code to execute this, see [A.6.1.1.5.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](1e27b007-ed34-4c15-9116-d62145572dce).
+For more detailed instructions on the code to execute this, see [A.6.1.1.5.2.6.1.2.2.1.2.1.2.1.2 - Burn USDS](1e27b007-ed34-4c15-9116-d62145572dce).
 
 ###### A.6.1.1.5.2.6.1.2.3 - Allocation Strategy [Core]  <!-- UUID: 5611a719-923b-4d95-b246-5bc788d55307 -->
 
@@ -1966,17 +1939,17 @@ The documents herein define the Instance contract addresses.
 
 `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3 - RateLimitIDs [Core]  <!-- UUID: d2d46842-e9dd-4f88-bfa5-5e947381f70b -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: d2d46842-e9dd-4f88-bfa5-5e947381f70b -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 97344456-e215-42e5-a149-89f0276e1b4c -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 97344456-e215-42e5-a149-89f0276e1b4c -->
 
-The inflow RateLimitID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
+The inflow Rate Limit ID is: `0x99a69e57b2f387f999d6adff6eb2e707b59fdb54f06ca6211b4f20956e9bfe10`
 
-###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: c4e18b43-5009-4c77-8781-bfc053d2c606 -->
+###### A.6.1.1.5.2.6.1.3.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: c4e18b43-5009-4c77-8781-bfc053d2c606 -->
 
-The outflow RateLimitID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
+The outflow Rate Limit ID is: `0x64e6fd9d694640eebeeefc7b5abe32ef09bbabaa3d4e60221461d05a9577dc57`
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: db184982-3dca-493b-b2a9-640196443cd8 -->
 
@@ -1984,14 +1957,14 @@ The current `maxAmount` and `slope` for this conduit’s inflow/outflow are defi
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 3776ec7d-668c-496d-aaa7-094ba92e496f -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 
 - `maxAmount`: 100,000,000 USDC
 - `slope`: 20,000,000 USDC per day
 
 ###### A.6.1.1.5.2.6.1.3.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: b29ac1d6-4cbd-46db-b77c-2f02d9705936 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -2012,7 +1985,7 @@ The documents herein define the steps for a relayer to redeem vault shares from 
 Only an operator with the relayer role can request the redemption of shares from Maple. To do so, they must call the `requestMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to request. All Maple redemption operations are performed on behalf of the ALM Proxy and the destination address is always set to the proxy by the contract. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will ensure the redemption amount is within the allowed rate limit for the specified vault and decrease the rate limit for the redemption amount.
+- The contract will ensure the redemption amount is within the allowed Rate Limit for the specified vault and decrease the Rate Limit for the redemption amount.
 - The contract will submit a redemption request to the vault. Assets will not be received immediately; they must be claimed in a separate step after the vault processes the redemption.
 
 The function signature is as follows:
@@ -2026,7 +1999,7 @@ function requestMapleRedemption(address mapleToken, uint256 shares) external
 Only an operator with the relayer role can cancel a previously requested redemption of shares from Maple. To do so, they must call the `cancelMapleRedemption` function on the Controller contract on mainnet, providing the Maple token address and the number of shares to cancel. All Maple cancellations of redemption operations are performed on behalf of the ALM Proxy. Calling this function will carry out the following actions:
 
 - The contract will confirm the relayer status of the operator. If the caller does not have the relayer role, the transaction will revert.
-- The contract will check that a rate limit exists for the asset. If no rate limit exists the transaction will revert.
+- The contract will check that a Rate Limit exists for the asset. If no Rate Limit exists the transaction will revert.
 - The contract will submit a cancellation request to the vault, removing the specified number of shares from the pending redemption.
 
 The function signature is as follows:
