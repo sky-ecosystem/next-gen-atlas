@@ -2043,7 +2043,7 @@ The LIMIT_USDC_TO_USDS RateLimitID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7d
 
 ###### A.6.1.1.2.2.6.1.2.1.1.3.3 - Diamond PAU Rate Limits [Core]  <!-- UUID: c5d3d2f9-cd88-4b00-a6df-da369c27674f -->
 
-The documents herein list the controller-wide rate limits for the Grove Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Grove Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 The limits specified in [A.6.1.1.2.2.6.1.2.1.1.3.3.2 - USDS Burn Maximum](a444f64b-519a-4e52-a538-395c9ee04956) and [A.6.1.1.2.2.6.1.2.1.1.3.3.4 - USDC For USDS Swap Maximum](6ca30d6e-df7f-47f9-93c3-b20bae6762a3) are an exception set to `Unlimited` by a Grove Spell.
 
@@ -2294,7 +2294,7 @@ The `CANCELLER_ROLE` on the OpenZeppelin `TimelockController` holding the `OWNER
 
 ###### A.6.1.1.2.2.6.1.2.2.1.1.3 - Diamond PAU Role Hierarchy And Permissions [Core]  <!-- UUID: c4149166-7e65-48d3-81f9-177a4f3f6364 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Diamond PAU. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.2.2.6.1.2.2.1.1.3.1 - Default Admin Role [Core]  <!-- UUID: 987dc000-4453-4beb-93b3-aad8a4d819fc -->
 
@@ -8245,8 +8245,8 @@ The withdrawal rate limits are:
 
 The swap rate limits are:
 
-- AUSD: `maxAmount`: 5,000,000 AUSD, `slope`: 25,000,000 AUSD per day
-- USDC: `maxAmount`: 5,000,000 USDC, `slope`: 25,000,000 USDC per day
+- AUSD: `maxAmount`: 0, `slope`: 0
+- USDC: `maxAmount`: 0, `slope`: 0
 - `maxSlippage`: 0.1%
 
 ###### A.6.1.1.2.2.6.1.3.1.12.3.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 2e60fa48-4088-4ea3-86d5-80d7fb45979c -->
@@ -8472,7 +8472,7 @@ Total exposure through this Instance may not exceed 1,500,000,000 USDS.
 
 ###### A.6.1.1.2.2.6.1.3.1.14.1.2.5.2 - CRR [Core]  <!-- UUID: ea4b41a7-1ce9-4bf9-bd71-3cfadd9ce8e0 -->
 
-The CRR for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), is 0.5%.
+The CRR for this Instance (see [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9)) is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870).
 
 ###### A.6.1.1.2.2.6.1.3.1.14.1.2.5.3 - Rate Limits [Core]  <!-- UUID: 6487bd5d-34d0-4430-81fa-99c644abae0f -->
 
@@ -9585,7 +9585,7 @@ Total USDG exposure may not exceed 100 million USDS.
 
 ###### A.6.1.1.2.2.6.1.3.7.1.1.2.5.2 - CRR [Core]  <!-- UUID: 29aa32da-c270-4ebd-82f3-3ecfd483dd6d -->
 
-The CRR for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), applies to the approved spUSDG/USDG market and is initialized at 3%, decreasing linearly to 0.65% over the four (4) weeks following its onboarding. Any allocation to the syrupUSDG/USDG market, which is not approved, is subject to a 100% CRR.
+The CRR for this Instance (see [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9)) applies to the approved spUSDG/USDG market and is specified in [A.3.2.2.1.4 - CRR Phase-In Plan](f8ab70ef-f6b9-4bfd-a23c-4b8200a87870). Any allocation to the syrupUSDG/USDG market, which is not approved, is subject to a 100% CRR.
 
 ###### A.6.1.1.2.2.6.1.3.7.1.1.3 - Instance-specific Operational Processes [Core]  <!-- UUID: fdc10843-70fb-444c-99a5-6bc104898fda -->
 
