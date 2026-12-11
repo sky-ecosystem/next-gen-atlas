@@ -1803,7 +1803,7 @@ The address of the AccessControls contract is: `0x791D2a017532CfAD881c446e6bF93B
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.1.4 - ALM Rate Limits Contract [Core]  <!-- UUID: a6111874-7c68-4476-b282-20631378174a -->
 
-The address of the ALM Rate Limits contract is: `0xE9a78f34fe497e2186f81B8c014cd93B308BC62a`. The ALM Rate Limits contract enforces the rate limits on operations performed through the Controller contract.
+The address of the ALM Rate Limits contract is: `0xE9a78f34fe497e2186f81B8c014cd93B308BC62a`. The ALM Rate Limits contract enforces the Rate Limits on operations performed through the Controller contract.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: 0eed3609-62a2-4c5b-ae5b-4f78212252ee -->
 
@@ -1827,117 +1827,125 @@ The address of the AccessControls contract on Base is: `0xBF79Eed65E43323893F604
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.2.4 - ALM Rate Limits Contract [Core]  <!-- UUID: 5fe6470a-a7d3-46d6-9c6a-0c6217b1a10e -->
 
-The address of the ALM Rate Limits contract on Base is: `0xd9E629588c48722E4c1bfcfb17829FecAf73839f`. The ALM Rate Limits contract enforces the rate limits on operations performed through the Controller contract.
+The address of the ALM Rate Limits contract on Base is: `0xd9E629588c48722E4c1bfcfb17829FecAf73839f`. The ALM Rate Limits contract enforces the Rate Limits on operations performed through the Controller contract.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract [Core]  <!-- UUID: 2e9207c7-4fae-4bd7-a0b2-83c14e62825a -->
 
 The address of the AdministeredAgent contract on Base is: `0xFeC5e58eED607f240e73beA20F5b43c262bb61AB`. The AdministeredAgent holds the Allocator Role as specified in [A.2.2.10.1.1.1.2.2.3 - Allocator Role](e7a97395-ddd5-4ae8-874f-1bb3f247446a) and mediates relayer access to the Controller: the Relayer Multisigs are registered as its Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55), and submit operations through it, while the Freezer Multisig is registered as a Revoker, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e), authorized to remove a compromised Actor.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2 - RateLimits [Core]  <!-- UUID: cec50748-c32f-4496-8e8d-d4a38dbb0e63 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2 - Rate Limits [Core]  <!-- UUID: cec50748-c32f-4496-8e8d-d4a38dbb0e63 -->
 
-The documents herein list the rate limits for the Osero Liquidity Layer Diamond PAU.
+The documents herein list the controller-wide Rate Limit IDs and Rate Limits for the Osero Liquidity Layer on each blockchain.
 
 ###### A.6.1.1.7.2.6.1.2.1.1.2.1 - Diamond PAU Rate Limit IDs [Core]  <!-- UUID: eeaa3936-6129-4af5-89a1-0a3c56c175aa -->
 
-The documents herein list the controller-wide `RateLimitID`(s) for the Osero Diamond PAU on Ethereum Mainnet. Instance-specific `RateLimitID`(s) are specified in each Instance Configuration Document.
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on each blockchain. Instance-specific Rate Limit IDs are specified in each Instance Configuration Document.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.1 - USDS Mint RateLimitID [Core]  <!-- UUID: faa9b57b-a127-433d-9330-b52f9c455108 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1 - Ethereum Mainnet [Core]  <!-- UUID: 1323d156-7454-4d0c-bb0d-d37acebcc6cd -->
 
-The LIMIT_USDS_MINT RateLimitID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on Ethereum Mainnet.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.2 - USDS Burn RateLimitID [Core]  <!-- UUID: 6546d1fc-06dc-4169-aca1-f3c1e6b1c71f -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.1 - USDS Mint Rate Limit ID [Core]  <!-- UUID: faa9b57b-a127-433d-9330-b52f9c455108 -->
 
-The LIMIT_USDS_BURN RateLimitID is: `0x844d35ae585cfdeed0a77b7724286a1d4b5718bf8663d85e55396062b1cbe38c`.
+The `LIMIT_USDS_MINT` Rate Limit ID is: `0xcb0537d5e5dba65a8edbac12555995860e5b8e1b70996011edb1ca8173e56d3c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.3 - USDS To USDC Swap RateLimitID [Core]  <!-- UUID: e261486a-c8e4-4399-b48f-0273f78bf6ad -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.2 - USDS Burn Rate Limit ID [Core]  <!-- UUID: 6546d1fc-06dc-4169-aca1-f3c1e6b1c71f -->
 
-The LIMIT_USDS_TO_USDC RateLimitID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
+The `LIMIT_USDS_BURN` Rate Limit ID is: `0x844d35ae585cfdeed0a77b7724286a1d4b5718bf8663d85e55396062b1cbe38c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.4 - USDC To USDS Swap RateLimitID [Core]  <!-- UUID: f4ff37ef-da62-4a2a-9bcd-fc1990ab7bd3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.3 - USDS To USDC Swap Rate Limit ID [Core]  <!-- UUID: e261486a-c8e4-4399-b48f-0273f78bf6ad -->
 
-The LIMIT_USDC_TO_USDS RateLimitID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7db2c3d7118513baf081b3af06b3`.
+The `LIMIT_USDS_TO_USDC` Rate Limit ID is: `0x00d4cb8ac2838f11d95b0136a919a13b994f920024aba35eee16dc433c65851c`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.5 - USDC To CCTP RateLimitID [Core]  <!-- UUID: af429256-0e8e-4ecc-80e0-a833eefa2ef4 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.4 - USDC To USDS Swap Rate Limit ID [Core]  <!-- UUID: f4ff37ef-da62-4a2a-9bcd-fc1990ab7bd3 -->
 
-The LIMIT_USDC_TO_CCTP RateLimitID, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+The `LIMIT_USDC_TO_USDS` Rate Limit ID is: `0x87835797fec2ad9575bc1a7035e3c27b8a8b7db2c3d7118513baf081b3af06b3`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.6 - USDC To Base RateLimitID [Core]  <!-- UUID: 5d1838c0-7068-4fbb-9bd0-1228e4083609 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.5 - USDC To CCTP Rate Limit ID [Core]  <!-- UUID: af429256-0e8e-4ecc-80e0-a833eefa2ef4 -->
 
-The LIMIT_USDC_TO_DOMAIN RateLimitID for the Base domain is: `0xbab34b58275e6736d9a866c36a2d88d671ed8b627228e6bd17efb1b076a59881`.
+The `LIMIT_USDC_TO_CCTP` Rate Limit ID, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Rate Limit ID [Core]  <!-- UUID: d9959b27-347c-4dbc-9000-9c889cdcd5a3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.6 - USDC To Base Rate Limit ID [Core]  <!-- UUID: 5d1838c0-7068-4fbb-9bd0-1228e4083609 -->
+
+The `LIMIT_USDC_TO_DOMAIN` Rate Limit ID for the Base domain is: `0xbab34b58275e6736d9a866c36a2d88d671ed8b627228e6bd17efb1b076a59881`.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Rate Limit ID [Core]  <!-- UUID: d9959b27-347c-4dbc-9000-9c889cdcd5a3 -->
 
 The `LIMIT_ASSET_TRANSFER` Rate Limit ID for USDS transfers to the ALM Proxy of the Test NFAT Facility Diamond PAU is: `0xdc1d794c3b887903c7ddbbd9993389bb07143e4becb9aa609297dc205c77505d`.
 
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2 - Base [Core]  <!-- UUID: eace0310-373f-45f3-9007-2dbf36d79cb2 -->
+
+The documents herein list the controller-wide Rate Limit IDs for the Osero Diamond PAU on Base.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2.1 - USDC To CCTP Rate Limit ID [Core]  <!-- UUID: 507747f6-2bd2-4fe9-b43f-f7e629d6477f -->
+
+The `LIMIT_USDC_TO_CCTP` Rate Limit ID on Base, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.1.2.2 - USDC To Ethereum Mainnet Rate Limit ID [Core]  <!-- UUID: 366ca8be-8620-4688-b4e6-81843fce89dc -->
+
+The `LIMIT_USDC_TO_DOMAIN` Rate Limit ID on Base for the Ethereum Mainnet domain is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
+
 ###### A.6.1.1.7.2.6.1.2.1.1.2.2 - Diamond PAU Rate Limits [Core]  <!-- UUID: 325731dc-5e89-4a8a-9d64-91b203febf48 -->
 
-The documents herein list the controller-wide rate limits for the Osero Diamond PAU on Ethereum Mainnet. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on each blockchain. Instance-specific Rate Limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.1 - USDS Mint Maximum [Core]  <!-- UUID: c6456279-0dab-4517-aad9-46d9e8d4aede -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1 - Ethereum Mainnet [Core]  <!-- UUID: e5f9f2ff-ae18-4dd2-b524-09171b6f9289 -->
+
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on Ethereum Mainnet. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960).
+
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.1 - USDS Mint Maximum [Core]  <!-- UUID: c6456279-0dab-4517-aad9-46d9e8d4aede -->
 
 The maximum amount of USDS that can be minted by the Osero Diamond PAU (`LIMIT_USDS_MINT`) is specified in the document herein.
 - `maxAmount`: 50,000,000 USDS
 - `slope`: 50,000,000 USDS per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.2 - USDS Burn Maximum [Core]  <!-- UUID: eafa2031-9560-4b23-aa7a-f4ee62097438 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.2 - USDS Burn Maximum [Core]  <!-- UUID: eafa2031-9560-4b23-aa7a-f4ee62097438 -->
 
 The maximum amount of USDS that can be burned by the Osero Diamond PAU (`LIMIT_USDS_BURN`) is specified in the document herein.
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.3 - USDS To USDC Swap Maximum [Core]  <!-- UUID: 212d38a8-7496-4d49-bab6-90c67e411381 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.3 - USDS To USDC Swap Maximum [Core]  <!-- UUID: 212d38a8-7496-4d49-bab6-90c67e411381 -->
 
 The maximum amount that can be swapped from USDS to USDC by the Osero Diamond PAU (`LIMIT_USDS_TO_USDC`) is specified in the document herein.
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.4 - USDC To USDS Swap Maximum [Core]  <!-- UUID: 6e6e09e0-d2dc-43fb-b4c3-2105632ff1ea -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.4 - USDC To USDS Swap Maximum [Core]  <!-- UUID: 6e6e09e0-d2dc-43fb-b4c3-2105632ff1ea -->
 
 The maximum amount that can be swapped from USDC to USDS by the Osero Diamond PAU (`LIMIT_USDC_TO_USDS`) is specified in the document herein.
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.5 - USDC To CCTP Maximum [Core]  <!-- UUID: c7188dd8-bee6-4b91-bcef-9f59e9013235 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.5 - USDC To CCTP Maximum [Core]  <!-- UUID: c7188dd8-bee6-4b91-bcef-9f59e9013235 -->
 
 The maximum amount of USDC that can be transferred through CCTP by the Osero Diamond PAU on Ethereum Mainnet (`LIMIT_USDC_TO_CCTP`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.6 - USDC To Base Maximum [Core]  <!-- UUID: d2127532-2566-461a-b580-ae4b3f161359 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.6 - USDC To Base Maximum [Core]  <!-- UUID: d2127532-2566-461a-b580-ae4b3f161359 -->
 
 The maximum amount of USDC that can be transferred to Base by the Osero Diamond PAU on Ethereum Mainnet (`LIMIT_USDC_TO_DOMAIN`, for the Base domain) is specified in the document herein.
 
 - `maxAmount`: 25,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.2.7 - USDS Transfer To Test NFAT Facility ALM Proxy Maximum [Core]  <!-- UUID: 59f0accf-aff4-4780-808c-8e2aa7c952db -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.1.7 - USDS Transfer To Test NFAT Facility ALM Proxy Maximum [Core]  <!-- UUID: 59f0accf-aff4-4780-808c-8e2aa7c952db -->
 
-The maximum amount of USDS that can be transferred to the ALM Proxy of the Test NFAT Facility Diamond PAU by the Osero Diamond PAU (`LIMIT_ASSET_TRANSFER`, for USDS and that ALM Proxy) is specified in the document herein. This rate limit applies to the USDS that funds the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258). It does not change between the phases specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879).
+The maximum amount of USDS that can be transferred to the ALM Proxy of the Test NFAT Facility Diamond PAU by the Osero Diamond PAU (`LIMIT_ASSET_TRANSFER`, for USDS and that ALM Proxy) is specified in the document herein. This Rate Limit applies to the USDS that funds the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258). It does not change between the phases specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879).
 
 - `maxAmount`: 1,000,000 USDS
 - `slope`: 1,000,000 USDS per day
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.3 - Base Diamond PAU Rate Limit IDs [Core]  <!-- UUID: eace0310-373f-45f3-9007-2dbf36d79cb2 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2 - Base [Core]  <!-- UUID: 4eb04548-5aee-48e7-bf07-a850f99c684f -->
 
-The documents herein list the controller-wide `RateLimitID`(s) for the Osero Diamond PAU on Base. Instance-specific `RateLimitID`(s) are specified in each Instance Configuration Document.
+The documents herein list the controller-wide Rate Limits for the Osero Diamond PAU on Base. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67).
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.3.1 - Base USDC To CCTP RateLimitID [Core]  <!-- UUID: 507747f6-2bd2-4fe9-b43f-f7e629d6477f -->
-
-The LIMIT_USDC_TO_CCTP RateLimitID on Base, which applies to transfers through CCTP to all destination domains, is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.3.2 - Base USDC To Ethereum Mainnet RateLimitID [Core]  <!-- UUID: 366ca8be-8620-4688-b4e6-81843fce89dc -->
-
-The LIMIT_USDC_TO_DOMAIN RateLimitID on Base for the Ethereum Mainnet domain is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.4 - Base Diamond PAU Rate Limits [Core]  <!-- UUID: 4eb04548-5aee-48e7-bf07-a850f99c684f -->
-
-The documents herein list the controller-wide rate limits for the Osero Diamond PAU on Base. Instance-specific rate limits are specified in each Instance Configuration Document. These values are set via a Prime Spell or via a cBEAM. A cBEAM updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
-
-###### A.6.1.1.7.2.6.1.2.1.1.2.4.1 - Base USDC To CCTP Maximum [Core]  <!-- UUID: bdb12c94-feaf-4d8b-b7d6-dfa63ad8d9d3 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2.1 - USDC To CCTP Maximum [Core]  <!-- UUID: bdb12c94-feaf-4d8b-b7d6-dfa63ad8d9d3 -->
 
 The maximum amount of USDC that can be transferred through CCTP by the Osero Diamond PAU on Base (`LIMIT_USDC_TO_CCTP`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.7.2.6.1.2.1.1.2.4.2 - Base USDC To Ethereum Mainnet Maximum [Core]  <!-- UUID: f4c2692c-515f-41d7-8327-f133d51c3ee5 -->
+###### A.6.1.1.7.2.6.1.2.1.1.2.2.2.2 - USDC To Ethereum Mainnet Maximum [Core]  <!-- UUID: f4c2692c-515f-41d7-8327-f133d51c3ee5 -->
 
 The maximum amount of USDC that can be transferred to Ethereum Mainnet by the Osero Diamond PAU on Base (`LIMIT_USDC_TO_DOMAIN`, for the Ethereum Mainnet domain) is specified in the document herein.
 
@@ -2078,7 +2086,7 @@ The documents herein define the protocol for routine ongoing management of the O
 
 ###### A.6.1.1.7.2.6.1.2.2.1.1 - Role Hierarchies And Permissions [Core]  <!-- UUID: aae0e1ba-4ed0-4484-9187-3e53f3695ae8 -->
 
-The roles and permissions of the Diamond PAU Instance are the Liquidity Layer roles defined in [A.2.2.10.1.1.1.2.2 - Liquidity Layer Role Definitions](2ae4b91a-6900-41e8-9718-32805b956550), managed by the AccessControls contract. For the Osero Liquidity Layer, the `DEFAULT_ADMIN_ROLE` is held by the Osero SubProxy on Ethereum Mainnet and by the Osero Executor on Base, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.1.2.1 - Osero Executor](b9b01ba6-426a-4fc4-a166-73ed8e7f8882). The Configurator also holds the `DEFAULT_ADMIN_ROLE` on both the AccessControls contract and the ALM Rate Limits contract, as specified in [A.2.2.10.1.1.1.2.3.1.5 - Configurator](5e1f82c7-bcd6-46f8-aec0-3e767e55a93c) for Ethereum Mainnet and [A.2.2.10.1.1.1.2.3.3.5 - Configurator](e5cf7362-7ea2-4a33-8373-565d56c7da67) for Base. On each network, the `CONTROLLER` role is held by the Controller contract, and the `ALLOCATOR_ROLE` by the AdministeredAgent contract, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract](0eed3609-62a2-4c5b-ae5b-4f78212252ee) for Ethereum Mainnet and [A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract](2e9207c7-4fae-4bd7-a0b2-83c14e62825a) for Base. On each AdministeredAgent, the Osero Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.1 - Osero Relayer Multisig](1830fb80-a44b-4aaf-b72c-7c4997cb9486)) and the Core Operator Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.2 - Core Operator Relayer Multisig](f48b14c7-6dd1-4d10-b546-a604be45758c)) are registered as Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55). The Freezer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.3 - Freezer Multisig](51460bc2-f5fb-4302-912a-ed3e6943aae0)) is registered as a Revoker on each AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e).
+The roles and permissions of the Diamond PAU are the Liquidity Layer roles defined in [A.2.2.10.1.1.1.2.2 - Liquidity Layer Role Definitions](2ae4b91a-6900-41e8-9718-32805b956550), managed by the AccessControls contract. For the Osero Liquidity Layer, the `DEFAULT_ADMIN_ROLE` is held by the Osero SubProxy on Ethereum Mainnet and by the Osero Executor on Base, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.1.2.1 - Osero Executor](b9b01ba6-426a-4fc4-a166-73ed8e7f8882). The Configurator also holds the `DEFAULT_ADMIN_ROLE` on both the AccessControls contract and the ALM Rate Limits contract, as specified in [A.2.2.10.1.1.1.2.3.1.5 - Configurator](5e1f82c7-bcd6-46f8-aec0-3e767e55a93c) for Ethereum Mainnet and [A.2.2.10.1.1.1.2.3.3.5 - Configurator](e5cf7362-7ea2-4a33-8373-565d56c7da67) for Base. On each network, the `CONTROLLER` role is held by the Controller contract, and the `ALLOCATOR_ROLE` by the AdministeredAgent contract, as specified in [A.6.1.1.7.2.6.1.2.1.1.1.2.1.5 - AdministeredAgent Contract](0eed3609-62a2-4c5b-ae5b-4f78212252ee) for Ethereum Mainnet and [A.6.1.1.7.2.6.1.2.1.1.1.2.2.5 - AdministeredAgent Contract](2e9207c7-4fae-4bd7-a0b2-83c14e62825a) for Base. On each AdministeredAgent, the Osero Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.1 - Osero Relayer Multisig](1830fb80-a44b-4aaf-b72c-7c4997cb9486)) and the Core Operator Relayer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.2 - Core Operator Relayer Multisig](f48b14c7-6dd1-4d10-b546-a604be45758c)) are registered as Actors, as specified in [A.2.2.10.1.1.1.2.2.4 - Actor](636a39e4-5908-4fee-bae8-e0b11e0d9c55). The Freezer Multisig ([A.6.1.1.7.2.6.1.2.1.2.1.3 - Freezer Multisig](51460bc2-f5fb-4302-912a-ed3e6943aae0)) is registered as a Revoker on each AdministeredAgent, as specified in [A.2.2.10.1.1.1.2.2.5 - Revoker](cc7cb4b7-981e-44f5-a0d5-62e5b47d112e).
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2 - Controller Functions [Core]  <!-- UUID: 14aa9d85-4878-49b9-9cd7-d6a014bdecea -->
 
@@ -2094,7 +2102,7 @@ The Osero Liquidity Layer uses the USDS Facet ([A.2.2.10.1.1.1.2.3.1.2.22 - USDS
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.2 - Aave v3 Facet [Core]  <!-- UUID: f983e134-c97d-4e90-94d6-4cad14d0702f -->
 
-The Osero Liquidity Layer uses the Aave v3 Facet ([A.2.2.10.1.1.1.2.3.1.2.1 - Aave v3 Facet](c9ecd9c2-dd1b-426b-8e52-66a2b1892289)) to deposit into and withdraw from SparkLend USDS.
+The Osero Liquidity Layer has the Aave v3 Facet ([A.2.2.10.1.1.1.2.3.1.2.1 - Aave v3 Facet](c9ecd9c2-dd1b-426b-8e52-66a2b1892289)) enabled on its Ethereum Mainnet Controller. The only Instance that uses it, SparkLend USDS, has `Completed` Status, and its deposit Rate Limit is 0.
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.3 - ERC-4626 Facet [Core]  <!-- UUID: ff53173e-9c7a-4a31-baeb-185339d0780e -->
 
@@ -2102,7 +2110,7 @@ The Osero Liquidity Layer uses the ERC-4626 Facet ([A.2.2.10.1.1.1.2.3.1.2.7 - E
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.4 - PSM Facet [Core]  <!-- UUID: b762ae11-c8fa-465d-a8a0-4909257551dd -->
 
-The Osero Liquidity Layer uses the PSM Facet ([A.2.2.10.1.1.1.2.3.1.2.16 - PSM Facet](afa3da61-c32a-4efd-900b-16e1c262c842)) to swap between USDS and USDC via DAI, through the DAI-USDS migrator and the PSM. These swaps require the ALM Proxy to be whitelisted on the Lite PSM, as specified in [A.6.1.1.7.2.6.1.2.1.1.3.2 - Whitelisting Of ALM Proxy](817fabeb-fcd9-42f4-bcdb-863c67105ccf).
+The Osero Liquidity Layer uses the PSM Facet ([A.2.2.10.1.1.1.2.3.1.2.16 - PSM Facet](afa3da61-c32a-4efd-900b-16e1c262c842)) to swap between USDS and USDC via Dai, through the Dai-USDS migrator and the PSM. These swaps require the ALM Proxy to be whitelisted on the Lite PSM, as specified in [A.6.1.1.7.2.6.1.2.1.1.3.2 - Whitelisting Of ALM Proxy](817fabeb-fcd9-42f4-bcdb-863c67105ccf).
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.5 - CCTP Facet [Core]  <!-- UUID: 98a72f0a-52cf-429f-a3ab-9a44bda21fc2 -->
 
@@ -2130,7 +2138,7 @@ The Osero Liquidity Layer uses the ERC-4626 Facet ([A.2.2.10.1.1.1.2.3.3.2.2 - E
 
 ###### A.6.1.1.7.2.6.1.2.2.1.3 - Rate Limit Management [Core]  <!-- UUID: a0fca594-a7b9-45fa-9be1-a209d5341029 -->
 
-The rate limits of the Osero Liquidity Layer are managed as specified in [A.2.2.10.1.1.1.2.5.3 - Rate Limit Management](6f5bc654-a053-4b1f-9ada-6aa13d0a2109). The Osero-specific rate limit values are specified under the [A.6.1.1.7.2.6.1.2.1.1 - Osero Liquidity Layer Architecture](e8f3afd5-d1a8-4379-826c-2c3bcc365947) and in the Rate Limits document of each Instance Configuration Document.
+The Rate Limits of the Osero Liquidity Layer are managed as specified in [A.2.2.10.1.1.1.2.5.3 - Rate Limit Management](6f5bc654-a053-4b1f-9ada-6aa13d0a2109). The Osero-specific Rate Limit values are specified under the [A.6.1.1.7.2.6.1.2.1.1 - Osero Liquidity Layer Architecture](e8f3afd5-d1a8-4379-826c-2c3bcc365947) and in the Rate Limits document of each Instance Configuration Document.
 
 ###### A.6.1.1.7.2.6.1.2.2.1.4 - Instance Lifecycle Management [Core]  <!-- UUID: bbbb38cb-5a0d-4f5f-9361-33ebb954e4ca -->
 
@@ -2202,15 +2210,15 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 3b6e99e5-8e18-4af7-bac6-3c2c90fbb864 -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b -->
+###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b -->
 
-The inflow RateLimitID is: `0xfc26a91cf7b79b531d45dcc431ee59e4f2504f51cb33e2b67960808a104c92ef`.
+The inflow Rate Limit ID is: `0xfc26a91cf7b79b531d45dcc431ee59e4f2504f51cb33e2b67960808a104c92ef`.
 
-###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: d79cd4a4-7c53-4891-9dd1-b757f763cb1e -->
+###### A.6.1.1.7.2.6.1.3.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: d79cd4a4-7c53-4891-9dd1-b757f763cb1e -->
 
-The outflow RateLimitID is: `0xcab6bfa8f90f2360ea56d52b48e71b2b98ee14414a2fd578d01dcfeb41cf97ca`.
+The outflow Rate Limit ID is: `0xcab6bfa8f90f2360ea56d52b48e71b2b98ee14414a2fd578d01dcfeb41cf97ca`.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: cb293144-de0c-4bd8-9971-d96327b38ae9 -->
 
@@ -2218,21 +2226,21 @@ The current `maxAmount` and `slope` for this conduit's inflow/outflow are define
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: cc2247bd-82cb-46af-a0eb-cf4bf253256c -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.1.1 - Deposit Rate Limit Default [Core]  <!-- UUID: 8b15128c-5b5e-4936-b835-eee711617d61 -->
 
-The default registered in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e36bb4f-91db-4dca-bdb1-e4aa385b1129) via [A.2.2.10.1.1.1.2.4.1.3.3.5 - Add Init Rate Limits Function Call](bbdf1e6a-821b-43ec-aabf-e43a3bd6e113) for this Instance's inflow `RateLimitID` ([A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow RateLimitID](25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b)) is:
+The default registered in [A.2.2.10.1.1.1.2.3.1.6 - BeamState](2e36bb4f-91db-4dca-bdb1-e4aa385b1129) via [A.2.2.10.1.1.1.2.4.1.3.3.5 - Add Init Rate Limits Function Call](bbdf1e6a-821b-43ec-aabf-e43a3bd6e113) for this Instance's inflow Rate Limit ID ([A.6.1.1.7.2.6.1.3.1.1.1.2.3.1 - Inflow Rate Limit ID](25e71c76-9cc0-4e2f-bf7a-8b1a27586b9b)) is:
 - `maxAmount`: 5,000,000 USDC
 - `slope`: 650,000 USDC per day
 
-A paired cBEAM may raise the live deposit rate limit's `maxAmount` or `slope` up to the higher of this registered default or the current value multiplied by `maxChange`, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.1.2.1 - Max Change Definition](942d6607-b92c-4779-8012-ea3b259ebf2b) and [A.2.2.10.1.1.1.2.4 - PAS](989171ed-5424-42ee-83f4-199e1149699c). Each such raise may be made only after the `hop` interval set by [A.2.2.10.1.1.1.2.4.1.1.1.1 - Hop Definition](dc0e3a84-b542-4985-a41b-7ae2a3921cf3) has passed since the last raise to this rate limit.
+A paired cBEAM may raise the live deposit Rate Limit's `maxAmount` or `slope` up to the higher of this registered default or the current value multiplied by `maxChange`, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.1.2.1 - Max Change Definition](942d6607-b92c-4779-8012-ea3b259ebf2b) and [A.2.2.10.1.1.1.2.4 - PAS](989171ed-5424-42ee-83f4-199e1149699c). Each such raise may be made only after the `hop` interval set by [A.2.2.10.1.1.1.2.4.1.1.1.1 - Hop Definition](dc0e3a84-b542-4985-a41b-7ae2a3921cf3) has passed since the last raise to this Rate Limit.
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: cf5305cb-703b-4e59-8cd8-e2f4a01f87e2 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.3.1.1.1.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: a72d35e7-811b-4a38-b261-ab6bb6100058 -->
@@ -2415,7 +2423,7 @@ The `maxAmount` and `slope` for this Instance are defined in the subdocuments he
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.1 - Subscribe Rate Limit [Core]  <!-- UUID: 768c48fe-7f35-443e-8ab4-0e5644555069 -->
 
-The subscribe rate limit has the following values for each phase of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879):
+The subscribe Rate Limit has the following values for each phase of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.7 - NFAT Pilot Phases](33f421ba-fe7e-4547-9491-f4ec2fb0f879):
 
 | Phase | `maxAmount` | `slope` |
 | --- | --- | --- |
@@ -2427,13 +2435,13 @@ The subscribe rate limit has the following values for each phase of the NFAT Pil
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.2 - Withdraw Rate Limit [Core]  <!-- UUID: 3b5c74f9-f2aa-4643-a34e-02804569d8ed -->
 
-The withdraw rate limit parameter is:
+The withdraw Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.4.3 - Collect Rate Limit [Core]  <!-- UUID: 9cdc2778-f9e4-4f3e-a1bf-03d3f5463428 -->
 
-The collect rate limit parameter is:
+The collect Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -2507,15 +2515,15 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 8e0fbaff-3fd6-430f-9517-c94d19a1110e -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 843f67fb-7df0-40cf-be78-3d407ff7181a -->
+###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 843f67fb-7df0-40cf-be78-3d407ff7181a -->
 
-The inflow RateLimitID is: `0x4530b5750e1bd4febbd736da62648a217afd5809f6d9f626fdae219ba97adf32`.
+The inflow Rate Limit ID is: `0x4530b5750e1bd4febbd736da62648a217afd5809f6d9f626fdae219ba97adf32`.
 
-###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: 60d0456a-b574-4efe-904d-4de94b0e5aa4 -->
+###### A.6.1.1.7.2.6.1.3.2.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 60d0456a-b574-4efe-904d-4de94b0e5aa4 -->
 
-The outflow RateLimitID is: `0x6962440fb603fec4e7a4a755188471e31b1701e8f60323358e62b6e0f0c596aa`.
+The outflow Rate Limit ID is: `0x6962440fb603fec4e7a4a755188471e31b1701e8f60323358e62b6e0f0c596aa`.
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4 - Rate Limits [Core]  <!-- UUID: 12ead830-00ef-40ae-a520-db8495007efb -->
 
@@ -2523,14 +2531,14 @@ The current `maxAmount` and `slope` for this conduit's inflow/outflow are define
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: 60890000-c9ca-4079-b40a-4bfef616685c -->
 
-The deposit rate limit parameters are:
+The deposit Rate Limit parameters are:
 
 - `maxAmount`: 50,000,000 USDC
 - `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.7.2.6.1.3.2.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: 261f9090-504c-4b60-97bf-e33668ac3183 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 
 - `maxAmount`: Unlimited
 
@@ -2690,46 +2698,34 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.3 - Rate Limit IDs [Core]  <!-- UUID: 7955432c-9f6e-428f-81ed-107a4f78981a -->
 
-The specific `RateLimitID`(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
+The specific Rate Limit ID(s) for this conduit's inflow and outflow are defined in the subdocuments herein.
 
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.1 - Inflow RateLimitID [Core]  <!-- UUID: 5a8c4661-e07f-4182-becc-ff724b7d16e9 -->
+###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 5a8c4661-e07f-4182-becc-ff724b7d16e9 -->
 
-The inflow RateLimitID is: `0x5534da2f28b3dd200cb0042c0876cd6e2beca93d3232c366ec077018c82da73d`.
+The inflow Rate Limit ID is: `0x5534da2f28b3dd200cb0042c0876cd6e2beca93d3232c366ec077018c82da73d`.
 
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.2 - Outflow RateLimitID [Core]  <!-- UUID: b9360d7a-7cd4-4019-909d-bd729334cd5c -->
+###### A.6.1.1.7.2.6.1.4.1.1.1.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: b9360d7a-7cd4-4019-909d-bd729334cd5c -->
 
-The outflow RateLimitID is: `0xf9ac1455c7ba8e0bacb7a3eca4a2cf412eda3cbc0f6aa1b071d73b37d49925d8`.
+The outflow Rate Limit ID is: `0xf9ac1455c7ba8e0bacb7a3eca4a2cf412eda3cbc0f6aa1b071d73b37d49925d8`.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4 - Rate Limits [Core]  <!-- UUID: d0d163d7-b9d3-4e7d-9371-0a8c48bf2d9f -->
 
-The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein. These values are set via a cBEAM, as specified in [A.6.1.1.7.2.6.1.2.1.1.2.2 - Diamond PAU Rate Limits](325731dc-5e89-4a8a-9d64-91b203febf48).
+The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein. These values are set via a cBEAM, as specified in [A.6.1.1.7.2.6.1.2.1.1.2.2.1 - Ethereum Mainnet](e5f9f2ff-ae18-4dd2-b524-09171b6f9289).
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4.1 - Deposit Rate Limit [Core]  <!-- UUID: e3b12e29-eb67-40be-8cac-85913eff958c -->
 
-The deposit rate limit parameters are:
-- `maxAmount`: 50,000,000 USDS
-- `slope`: 50,000,000 USDS per day
+The deposit Rate Limit parameters are:
+- `maxAmount`: 0
+- `slope`: 0
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.4.2 - Withdrawal Rate Limit [Core]  <!-- UUID: b021fcff-b1e3-456d-a1e6-f14604784100 -->
 
-The withdrawal rate limit parameter is:
+The withdrawal Rate Limit parameter is:
 - `maxAmount`: Unlimited
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 9781b3b4-bc78-49e6-9f4d-8da869ee113f -->
 
 The documents herein contain specific off-chain parameters for this Instance.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.1 - Max Slippage [Core]  <!-- UUID: b650660f-a579-42ce-bc7e-6f6046d9a7b4 -->
-
-The `maxSlippage` for this Instance is 0.01%.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.2 - Maximum Exposure [Core]  <!-- UUID: 7baff09a-9aae-4abc-9643-dcb20940fe4d -->
-
-The Maximum Exposure for this Instance is 100,000,000 USDS.
-
-###### A.6.1.1.7.2.6.1.4.1.1.1.2.5.3 - Capital Ratio Requirement [Core]  <!-- UUID: 771b1a44-5bb6-4c9b-92de-e45485c5a11f -->
-
-The Capital Ratio Requirement for this Instance, as specified in [A.3.2.1.1.1 - Capital Ratio Requirement](3828778e-0197-4ce9-a836-6770d04f2ea9), is 5%.
 
 ###### A.6.1.1.7.2.6.1.4.1.1.1.3 - Instance-specific Operational Processes [Core]  <!-- UUID: ff10e260-7465-4dd0-a1c3-899a66f3bbcb -->
 
