@@ -114,6 +114,10 @@ The documents herein define the custom parameters of the Single Instance of the 
 
 Spark Assets Foundation is an entity, the purpose of which is to support the Spark Liquidity Layer through real world engagements and allocations. Spark Assets Foundation will deploy assets which are held in the ALM Contracts.
 
+###### A.6.1.1.1.2.1.1.3.1.1.7.2 - Spark Operations Multisig [Core]  <!-- UUID: bd810dc4-0881-4edb-aad6-8c7e98f5e6d8 -->
+
+The Spark Operations Multisig is the multisig wallet at 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC, on each chain where it is deployed. It is controlled by the Spark Foundation, and persons who sign transactions from it act on behalf of the Spark Foundation.
+
 ###### A.6.1.1.1.2.1.1.3.1.2 - Operational Process Definition [Core]  <!-- UUID: b660c45c-7837-4cc8-b91a-6911c74e9342 -->
 
 Because the Agent Creation Primitive is deployed solely for the one-time creation of the Agent, no further operational process is needed post-deployment.
@@ -344,7 +348,7 @@ The documents herein define the custom parameters of the Single Instance of the 
 
 ###### A.6.1.1.1.2.1.4.2.1.1.7.1 - Staking [Core]  <!-- UUID: 1bdf366d-1955-4ddb-8fb7-794ddcf1dc1e -->
 
-SPK token holders can stake their tokens. The rewards for staking will be specified in a future iteration of the Spark Artifact.
+SPK token holders can stake their tokens. Rewards for SPK staked as stSPK are specified in [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa).
 
 ###### A.6.1.1.1.2.1.4.2.1.2 - Operational Process Definition [Core]  <!-- UUID: 978226ce-4c97-4a57-b4e0-d05b3e575c2d -->
 
@@ -1298,6 +1302,10 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 
 This Instance’s associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.1.3.3 - Ethereum Mainnet - Sentora RLUSD Morpho Vault V2 Instance Configuration Document](111e9f8c-170b-4373-827a-68f3277cacf1).
 
+###### A.6.1.1.1.2.6.1.1.2.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document Location [Core]  <!-- UUID: 06705e51-f5f0-4f44-a20d-793aba721bbd -->
+
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document](84a11305-68b2-4d9a-b4e0-5542c085ad40).
+
 ###### A.6.1.1.1.2.6.1.1.2.1.4 - Spark Savings V2 [Core]  <!-- UUID: e59ca947-aa8d-4ab7-84b1-78422348a2d5 -->
 
 The Ethereum Mainnet Instances Directory of the Spark Savings v2 with `Active` Status are stored herein.
@@ -1465,6 +1473,10 @@ The X Layer Instances Directory of the Morpho Protocol with `Active` Status are 
 ###### A.6.1.1.1.2.6.1.1.2.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document Location [Core]  <!-- UUID: 67242c77-3b60-4e49-8251-8aa941363033 -->
 
 This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
+
+###### A.6.1.1.1.2.6.1.1.2.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document Location [Core]  <!-- UUID: 3eba3346-97a7-4ffc-b035-2f9d9ad00058 -->
+
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document](48dffa63-641d-4da0-b186-62515cb56d79).
 
 ###### A.6.1.1.1.2.6.1.1.3 - Completed Instances Directory [Core]  <!-- UUID: 1df4d054-4443-4c64-b34b-c9fce456276b -->
 
@@ -2666,7 +2678,7 @@ The documents herein list the rate limits for the Spark Diamond PAU deployments.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 377cd36c-d686-4ffb-adfa-1797026d9d7f -->
 
-The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 82ca150f-9b76-4225-9426-18236a155ff2 -->
 
@@ -2683,7 +2695,7 @@ The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to th
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 10e1ccf4-86c0-4f9c-9a8c-aa56775b999a -->
 
@@ -2695,26 +2707,26 @@ The aggregate CCTP limit is specified in the document herein.
 
 The maximum amount of USDC that can be bridged from the Base ALM Proxy to the Ethereum ALM Proxy through CCTP v2 is specified in the document herein.
 
-- `maxAmount`: 25,000,000 USDC
-- `slope`: 100,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 59d9aea4-8549-4a05-a227-28c1902ec1e3 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.1 - USDS Swap Initiation Limit [Core]  <!-- UUID: 8235f221-6df6-438e-8a0d-199a035e0b8c -->
 
 The maximum amount of USDS that can be sent from the Spark Liquidity Layer ALM Proxy to the Ethereum Spark Savings USDT Diamond PAU ALM Proxy in exchange for USDT is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDS
-- `slope`: 200,000,000 USDS per day
+- `maxAmount`: 25,000,000 USDS
+- `slope`: 500,000,000 USDS per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.2 - USDT Swap Initiation Limit [Core]  <!-- UUID: 2664ab1c-78ec-4bbf-ab18-cfd4d930608d -->
 
 The maximum amount of USDT that can be sent from the Spark Liquidity Layer ALM Proxy to the Ethereum Spark Savings USDT Diamond PAU ALM Proxy in exchange for USDS is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.2.1.2 - Governance Processes [Core]  <!-- UUID: 9e74aa40-898f-4389-ba3d-8590c12f075d -->
 
@@ -2873,7 +2885,7 @@ The documents herein define the roles and permissions of the Spark Diamond PAU d
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 25e313e8-0df4-4198-85f7-a133d81e562f -->
 
-The documents herein define the roles and permissions of the Arbitrum Diamond PAU. The existing ForeignController and its role configuration remain in service independently.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Arbitrum. The existing ForeignController and its role configuration remain in service independently.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1.1 - Default Admin Role [Core]  <!-- UUID: cf2088f4-c708-4b07-96f1-c040659a2ac7 -->
 
@@ -2915,7 +2927,7 @@ The Spark Planner Administered Agent is shared by the Arbitrum Spark Liquidity L
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2 - Base [Core]  <!-- UUID: 9f23570b-83ac-4513-a431-6582576e8a57 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Base. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Base. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2.1 - Default Admin Role [Core]  <!-- UUID: bfc31251-e9ad-4d87-bb1b-3c20763dfa6d -->
 
@@ -2944,7 +2956,7 @@ The Grantor is authorized to add actors to the AdministeredAgent. The grantor is
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 49059a7d-c818-48ee-b20c-67c218ffa5d7 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Ethereum Mainnet. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Ethereum Mainnet. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3.1 - Default Admin Role [Core]  <!-- UUID: 6a3ed36e-869b-4609-9550-87d4a9dfc666 -->
 
@@ -5242,6 +5254,207 @@ The documents herein contain exposure details for this Instance.
 - Absolute cap: 250 million
 - Relative cap: 10%
 
+###### A.6.1.1.1.2.6.1.3.1.3.4 - Ethereum Mainnet - Sentora PYUSD Morpho Vault V2 Instance Configuration Document [Core]  <!-- UUID: 84a11305-68b2-4d9a-b4e0-5542c085ad40 -->
+
+The documents herein contain the Instance Configuration Document for the Sentora PYUSD Morpho Vault V2 Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.1 - RRC Framework Full Implementation [Core]  <!-- UUID: ba2e7cad-55e5-443f-81cb-c4e273f6780d -->
+
+**`Pending`**
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2 - Parameters [Core]  <!-- UUID: ca4b313e-5f80-421f-9b14-605a4891c9d1 -->
+
+The documents herein define the parameters of the Sentora PYUSD Morpho Vault V2 Instance of the Allocation System Primitive.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1 - Instance Identifiers [Core]  <!-- UUID: de602abe-9845-44dd-a179-0a0e04985ff9 -->
+
+The documents herein define the Instance identifiers
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.1 - Network [Core]  <!-- UUID: da561075-62b6-4058-9e52-11dc04e7a869 -->
+
+Ethereum Mainnet
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.2 - Target Protocol [Core]  <!-- UUID: 22cec149-e052-4e2a-a394-f77740bef307 -->
+
+Morpho Vaults V2
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.3 - Asset Supplied By Spark Liquidity Layer [Core]  <!-- UUID: 0039680a-5188-43a9-a051-875b464c631e -->
+
+PYUSD
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.1.4 - Token [Core]  <!-- UUID: db6975bf-2702-4ee3-b61d-7cd8d722410a -->
+
+sxsPYUSD
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2 - Contract Addresses [Core]  <!-- UUID: 0687da9c-f1a1-4f02-a4a6-a65d5a6aa7bc -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.1 - Token Address [Core]  <!-- UUID: d69d8345-ebbb-4a42-a1cd-bfccaefca087 -->
+
+`0x5c0896de1d85AeEb77731f16f2cAfB3133947316`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: 085be266-3ad3-45f7-96dc-07c071f84d71 -->
+
+`0x6c3ea9036406852006290770BEdFcAbA0e23A0e8`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.2.3 - Allocator Role Addresses [Core]  <!-- UUID: 88797252-ebea-4274-9811-9ae7b962450b -->
+
+The Allocator role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+| Sentora | `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3 - Rate Limit IDs [Core]  <!-- UUID: 8498cda6-0cf9-463b-baf0-d4c35e2a2b9b -->
+
+The specific `RateLimitID`(s) for this conduit’s inflow and outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: 53b08caa-c2f6-48aa-abf9-ffee19f4d443 -->
+
+The inflow RateLimitID is: `0x45b7c54fc7cfe6a274180d45c23af3759ebf0173e0b6355c4dd2768f20baf2d8`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 58646b7c-9aed-4c58-9c86-44823418a6c6 -->
+
+The outflow RateLimitID is: `0x1bc8ed0bf9e3f313467385c779b79358f74ee1313d31d099ab7e6c7947f027f6`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4 - Rate Limits [Core]  <!-- UUID: 50253f36-4e28-4b14-9949-9eefcb7a9d49 -->
+
+The current `maxAmount` and `slope` for this conduit’s inflow/outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 52dad504-7807-4594-b465-06674cb502e4 -->
+
+The inflow rate limit parameters are:
+
+- `maxAmount`: 10,000,000 PYUSD
+- `slope`: 100,000,000 PYUSD per day
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 771e9890-9d01-477d-a9f6-793689524a13 -->
+
+The outflow rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 230106a5-6078-46fd-8237-e237d457719e -->
+
+The documents herein contain specific off-chain parameters for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.3 - Instance-specific Operational Processes [Core]  <!-- UUID: 0b159442-9174-4631-bbe8-b40d6dd8e346 -->
+
+The documents herein contain operational procedures or monitoring requirements unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer processes.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4 - Instance-specific Operational Parameters [Core]  <!-- UUID: c55f3c70-bfd2-4d9a-8ffa-35051898747f -->
+
+The documents herein contain operational parameters or configuration details unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer parameters.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1 - Contract Addresses [Core]  <!-- UUID: 07a58f6a-beca-4197-87c6-8dd9a8d034e0 -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.1 - Curator Role Address [Core]  <!-- UUID: 507beab6-0685-4581-b6bb-9bd48f0e26b6 -->
+
+The Curator role is held jointly by Soter Labs and Sentora through the Curator Multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`.
+
+The co-curator addresses are:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xAB5710211458FC8d7E0Be628202F47DdbD3F38Eb` |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.2 - Sentinel Role Addresses [Core]  <!-- UUID: 73ba7522-089a-4d47-a091-685499218015 -->
+
+The Sentinel role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Operational GovOps Soter Labs | `0xf5748bBeFa17505b2F7222B23ae11584932C908B` |
+| Soter Labs | `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80` |
+| Sentora | `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.1.3 - Owner Role Address [Core]  <!-- UUID: 21901fd3-acc4-42fb-b950-b0d27395dc6c -->
+
+The Owner role is held by Spark through its SubProxy at `0x3300f198988e4C9C63F75dF86De36421f06af8c4`.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2 - Timelocks [Core]  <!-- UUID: 90546224-135b-461f-9220-e1127fd5f577 -->
+
+The vault timelocks for this Instance are defined in the subdocuments herein, following [A.2.2.10.1.1.1.3.3.1 - Vault Timelock Requirements](14aba6cb-eb34-4780-84c1-908666835569). The adapter timelocks follow [A.2.2.10.1.1.1.3.3.2 - Adapter Timelock Requirements](91ba9acf-6ed7-4214-8b6b-adfb03427ae1).
+
+The following vault functions are intended to be permanently abdicated:
+
+- `setAdapterRegistry`
+- `setReceiveSharesGate`
+- `setSendSharesGate`
+- `setReceiveAssetsGate`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.1 - Seven-Day Timelocks [Core]  <!-- UUID: a8c26a36-8c0c-43bb-9a6f-fa9be57f6a67 -->
+
+The following functions have a timelock delay of 168 hours (7 days):
+
+- `addAdapter`
+- `removeAdapter`
+- `increaseAbsoluteCap`
+- `increaseRelativeCap`
+- `setSendAssetsGate`
+- `increaseTimelock`
+- `abdicate`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.2 - Three-Day Timelocks [Core]  <!-- UUID: b529c8de-eddb-4a8a-8dd0-4e259ad4379a -->
+
+The following functions have a timelock delay of 72 hours (3 days):
+
+- `setPerformanceFee`
+- `setManagementFee`
+- `setPerformanceFeeRecipient`
+- `setManagementFeeRecipient`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.2.3 - Functions Without A Timelock [Core]  <!-- UUID: cd80a39b-147c-4c10-9638-66e36004a642 -->
+
+The following functions have a timelock delay of 0 hours (no delay):
+
+- `setIsAllocator`
+- `setForceDeallocatePenalty`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.3 - Max Exchange Rate [Core]  <!-- UUID: 2d6f8988-8340-4142-8223-805ff5536a9f -->
+
+Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 PYUSD:
+
+- `setMaxExchangeRate(SENTORA_PYUSD_VAULT, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.4 - Force-Deallocate Penalty [Core]  <!-- UUID: a6e78ecc-96e4-44f4-98e5-6650f68fd6cf -->
+
+Force-Deallocate Penalty: 0.01%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5 - Market Exposure [Core]  <!-- UUID: c711709c-4b60-4c7a-99df-59d82d02fd9e -->
+
+The documents herein contain exposure details for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.1 - WBTC/PYUSD 86% LLTV Pool [Core]  <!-- UUID: e01d3004-ba91-41c9-9654-3d55107c5d33 -->
+
+- Pool ID: 0x83b08b4d9c65bb4fc436e404a97a0597258967f916be46f3035cb803abc64de6
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.2 - WETH/PYUSD 86% LLTV Pool [Core]  <!-- UUID: a17cbd0c-a145-4d5b-996b-01724384a019 -->
+
+- Pool ID: 0x1669f02dddb7b2e6f765c86bd4510c5d7ad24a9f9411c6c025ea7d69f38512e7
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.3 - cbBTC/PYUSD 86% LLTV Pool [Core]  <!-- UUID: 8d5ab987-7cc4-43f6-bfa9-62d644ae9463 -->
+
+- Pool ID: 0xb9c683303636f1907455ac7c10358ac95b1b61df2d2f972545bed0b9d02d8fdc
+- Absolute cap: 50 million
+- Relative cap: 100%
+
+###### A.6.1.1.1.2.6.1.3.1.3.4.4.5.4 - weETH/PYUSD 77% LLTV Pool [Core]  <!-- UUID: 193200f2-05d1-4173-a2d8-8b3e85a11e8a -->
+
+- Pool ID: 0x33645b978cd82c7a8992c6dde683512911f8974a362e5240ef2df5350ac734a7
+- Absolute cap: 5 million
+- Relative cap: 100%
+
 ###### A.6.1.1.1.2.6.1.3.1.4 - Spark Savings V2 [Core]  <!-- UUID: 47f2b461-1d82-4ee8-8cd2-39c95184c51b -->
 
 The Ethereum Mainnet Instances of the Spark Savings v2 with `Active` Status are stored herein.
@@ -5368,7 +5581,7 @@ The documents herein contain the Instance Configuration Document for the Spark S
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.2 - Parameters [Core]  <!-- UUID: 14fe988d-d2a9-4c95-b0d3-63fe58ab40d5 -->
 
-The documents herein define the parameters of the Spark Savings v2 ETH Instance of the Allocation System Primitive.
+The documents herein define the parameters of the Spark Savings v2 USDC Instance of the Allocation System Primitive.
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.2.1 - Instance Identifiers [Core]  <!-- UUID: a4a68c40-17d3-4a60-ac15-c2bfe0fa7a3e -->
 
@@ -5436,11 +5649,11 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.1.3 - Setter [Core]  <!-- UUID: ca64abf7-8cd3-4368-8c83-bca52968008d -->
 
-`0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC`
+`0x7c9879C80B3B00D3965545e751784f44a3376098`
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.1.4 - Taker [Core]  <!-- UUID: 35c9a6ce-92f8-4a3a-a95a-0e2513360afd -->
 
-`0x1601843c5E9bC251A3272907010AFa41Fa18347E`
+`0x8D719A830b00e5571db00D173505CD56c0Ec224a`
 
 ###### A.6.1.1.1.2.6.1.3.1.4.2.4.2 - Risk Parameters Current Configuration [Core]  <!-- UUID: 135300b0-5b11-4d6f-8b26-9aef99f5fb39 -->
 
@@ -5454,17 +5667,29 @@ The Risk parameters are:
 - Max yield: 10%
 - Current yield (at launch): 0%
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2 - Rate Limits [Core]  <!-- UUID: 9ea0e72b-2fc7-4291-b589-3414cdb7baac -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2 - Rate Limit IDs [Core]  <!-- UUID: 6a004304-a192-41b5-ab19-a4d345acaef8 -->
+
+The specific `RateLimitID`(s) for this conduit's take and transfer operations are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.1 - Take Rate Limit ID [Core]  <!-- UUID: 616f38bc-d0f7-4997-9d7d-64a4433499bd -->
+
+The Take RateLimitID is: `0x551ef1c80901ee595b1b050448a47310d62b478340eeadc1b630250809d5b5b6`
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.2 - Transfer Rate Limit ID [Core]  <!-- UUID: 38e68204-cb7c-46b8-8101-0649130846fe -->
+
+The Transfer RateLimitID is: `0x4c0f2ac6cd9c5fec4a4fbe464c7a389699aaa5e30f881eff343b4dc52358d030`
+
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3 - Rate Limits [Core]  <!-- UUID: 9ea0e72b-2fc7-4291-b589-3414cdb7baac -->
 
 The current `maxAmount` for this conduit's take and transfer operations are defined in the subdocuments herein.
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.1 - Take Rate Limit [Core]  <!-- UUID: 4b64fc4a-b6ef-49d9-b212-8894526b680d -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 4b64fc4a-b6ef-49d9-b212-8894526b680d -->
 
 The take rate limit parameter is:
 
 - `maxAmount`: Unlimited
 
-###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.2.2 - Transfer Rate Limit [Core]  <!-- UUID: a3af1ab3-c7a5-4f27-90db-0c01ac73f39e -->
+###### A.6.1.1.1.2.6.1.3.1.4.2.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: a3af1ab3-c7a5-4f27-90db-0c01ac73f39e -->
 
 The transfer rate limit parameter is:
 
@@ -5696,17 +5921,16 @@ The current `maxAmount` and `slope` for this conduit's take and transfer operati
 
 ###### A.6.1.1.1.2.6.1.3.1.4.4.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 57d3c62e-4228-449c-85a5-e1113abdb51d -->
 
-The take rate limit parameters are:
+The take rate limit parameter is:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.1.4.4.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: 94135e76-ac12-446c-9591-ab6ed7e6379b -->
 
 The transfer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.3.1.5 - Arkis [Core]  <!-- UUID: 61ad54f3-9faa-4a9a-9cee-e685fb8fc4cf -->
 
@@ -7310,17 +7534,16 @@ The current `maxAmount` and `slope` for this conduit's take and transfer operati
 
 ###### A.6.1.1.1.2.6.1.3.3.1.1.4.2.3.1 - Take Rate Limit [Core]  <!-- UUID: 2cbaab8c-0f32-4277-96e7-81b92ec831d5 -->
 
-The take rate limit parameters are:
+The take rate limit parameter is:
 
-- `maxAmount`: 10,000,000 USDT0
-- `slope`: 200,000,000 USDT0 per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.3.3.1.1.4.2.3.2 - Transfer Rate Limit [Core]  <!-- UUID: f215f7fb-edb9-44a0-9efe-0529972b4906 -->
 
 The transfer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT0
-- `slope`: 200,000,000 USDT0 per day
+- `maxAmount`: 25,000,000 USDT0
+- `slope`: 300,000,000 USDT0 per day
 
 ###### A.6.1.1.1.2.6.1.3.4 - Robinhood Chain [Core]  <!-- UUID: 21c64d57-704c-4be8-9fea-a144f2f6d823 -->
 
@@ -7935,12 +8158,12 @@ The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
 
-The Allocator role is held by the following entities at the corresponding addresses:
+The Allocator role is held at the following addresses:
 
 | Entity | Address |
 | --- | --- |
 | Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
-| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+| Spark | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 
@@ -7987,6 +8210,175 @@ The following functions have a timelock delay of 0 hours (no delay):
 Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDC:
 
 - `setMaxExchangeRate(MORPHO_VAULT_USDC, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document [Core]  <!-- UUID: 48dffa63-641d-4da0-b186-62515cb56d79 -->
+
+The documents herein contain the Instance Configuration Document for the Spark-curated Morpho USDT0 Vault Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.1 - RRC Framework Full Implementation [Core]  <!-- UUID: e4b56c56-63f2-4930-bfc4-61136fd767f1 -->
+
+**`Pending`**
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2 - Parameters [Core]  <!-- UUID: ba2c37b9-997c-4f65-93f2-d209bb816804 -->
+
+The documents herein define the parameters of the Spark-curated Morpho USDT0 Vault Instance of the Allocation System Primitive.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1 - Instance Identifiers [Core]  <!-- UUID: b27242c1-b2a4-4c0a-b00e-ff35ab1b336f -->
+
+The documents herein define the Instance identifiers.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.1 - Network [Core]  <!-- UUID: e679a266-6219-40cc-9d52-ef07753f272e -->
+
+X Layer
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.2 - Target Protocol [Core]  <!-- UUID: 2f5420e0-0b1f-4159-ad7d-d2e37ffe8760 -->
+
+Morpho Vaults V2
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.3 - Asset Supplied By Spark Savings USDT ALM Proxy [Core]  <!-- UUID: cda977ee-f008-4ecf-b4b4-ac463c5dc043 -->
+
+USDT0
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.4 - Token [Core]  <!-- UUID: a35ae104-ea04-4891-931e-69cdb969786c -->
+
+sparkUSDT0bc
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2 - Contract Addresses [Core]  <!-- UUID: fb5afe8b-18e4-4706-b6d7-0c2f25f0bec8 -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2.1 - Token Address [Core]  <!-- UUID: 43dffe2f-d262-47a3-8732-e6b26c2e0d28 -->
+
+`0x30382798803c8911828c6c08d62b03267ED5Cfce`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: 297a1343-66fc-4cab-bf89-296b474b35b5 -->
+
+`0x779Ded0c9e1022225f8E0630b35a9b54bE713736`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3 - Rate Limit IDs [Core]  <!-- UUID: 71ae2254-3273-48c7-bebe-50ed91964901 -->
+
+The specific `RateLimitID`(s) for this conduit’s inflow and outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: c0fee28e-487f-4aaf-b645-8bd0f0f1b0ac -->
+
+The inflow RateLimitID is: `0xb81408acfc6c12e3e71e520ce9b3e8f0426346f49c82defcc24c8410afc8d9f1`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 7a7f9c52-d9d1-4b9d-bfff-4fd5e16678ca -->
+
+The outflow RateLimitID is: `0x7bf7f68a8ac2f54dfce5f927ccb37fb51fa0d5be0004ce2fbb33e9246f59ff32`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4 - Rate Limits [Core]  <!-- UUID: 6d90ab70-7170-4c52-aab2-f5aff5b27428 -->
+
+The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 21aa4ca1-70fe-412e-903f-e42a04137931 -->
+
+The inflow rate limit parameters are:
+
+- `maxAmount`: 10,000,000 USDT0
+- `slope`: 100,000,000 USDT0 per day
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 4559b9c4-68cd-42b7-8662-d2f57b750c1d -->
+
+The outflow rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: d77f594b-1d25-44aa-a5aa-2fcc3cf94436 -->
+
+The documents herein contain specific off-chain parameters for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.3 - Instance-specific Operational Processes [Core]  <!-- UUID: 7461f1ed-4a17-4632-9cba-5a9469c002c0 -->
+
+The documents herein contain operational procedures or monitoring requirements unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer processes.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4 - Instance-specific Operational Parameters [Core]  <!-- UUID: 2a750837-5cfe-4675-b4f7-ee0ebd68455a -->
+
+The documents herein contain operational parameters or configuration details unique to this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1 - Contract Addresses [Core]  <!-- UUID: 81cc8774-98cf-4c7c-87c6-4f1c1a3624c0 -->
+
+The documents herein define the Instance role holders.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.1 - Curator Role Address [Core]  <!-- UUID: e51338c8-e8d2-4459-ac92-cd3d456c8024 -->
+
+The Curator role is held jointly by Soter Labs and Spark through the Curator Multisig at `0x0f963A8A8c01042B69054e787E5763ABbB0646A3`.
+
+The co-curator Safe addresses are:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xAB5710211458FC8d7E0Be628202F47DdbD3F38Eb` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.2 - Sentinel Role Addresses [Core]  <!-- UUID: e68d08e3-bd4e-41a3-b02d-0b0c0a539097 -->
+
+The Sentinel roles are held at the following addresses:
+
+| Entity | Address |
+| --- | --- |
+| Operational GovOps Soter Labs | `0xf5748bBeFa17505b2F7222B23ae11584932C908B` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.3 - Owner Role Address [Core]  <!-- UUID: 9e3259cb-c6d3-4ad5-b990-4af3dda9c54d -->
+
+The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: de8dd6e1-2064-4e4b-b94e-013a7884a47e -->
+
+The Allocator role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
+| X Layer ALM Proxy Freezable | `0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94` |
+| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2 - Timelocks [Core]  <!-- UUID: 45ff943d-fd52-4f13-a3ef-357a6e771b3d -->
+
+The vault timelocks for this Instance are defined in the subdocuments herein, following [A.2.2.10.1.1.1.3.3.1 - Vault Timelock Requirements](14aba6cb-eb34-4780-84c1-908666835569).
+
+The following vault functions are intended to be permanently abdicated:
+
+- `setAdapterRegistry`
+- `setReceiveSharesGate`
+- `setSendSharesGate`
+- `setReceiveAssetsGate`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.1 - Seven-Day Timelocks [Core]  <!-- UUID: 80b9e991-1c02-4d9c-ae62-8fc27b4524cb -->
+
+The following functions have a timelock delay of 168 hours (7 days):
+
+- `addAdapter`
+- `removeAdapter`
+- `increaseAbsoluteCap`
+- `increaseRelativeCap`
+- `setSendAssetsGate`
+- `increaseTimelock`
+- `abdicate`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.2 - Three-Day Timelocks [Core]  <!-- UUID: e901d081-42ed-4558-b262-01185c15d52c -->
+
+The following functions have a timelock delay of 72 hours (3 days):
+
+- `setPerformanceFee`
+- `setManagementFee`
+- `setPerformanceFeeRecipient`
+- `setManagementFeeRecipient`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.3 - Functions Without A Timelock [Core]  <!-- UUID: 0e6cb99a-6ab9-41d7-b098-d9db640e244f -->
+
+The following functions have a timelock delay of 0 hours (no delay):
+
+- `setIsAllocator`
+- `setForceDeallocatePenalty`
+- `decreaseTimelock`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.3 - Max Exchange Rate [Core]  <!-- UUID: 2b1f00f3-58bb-4771-97a5-d84c5a439c43 -->
+
+Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDT0:
+
+- `setMaxExchangeRate(MORPHO_VAULT_USDT0, 1e18, 3e6)`
 
 ##### A.6.1.1.1.2.6.1.4 - Completed Instances [Core]  <!-- UUID: ed8c3394-ee05-496c-8dd6-4d5275d2ed1f -->
 
@@ -13085,7 +13477,11 @@ The Enhanced Buyback Threshold defines the threshold over which the Enhanced Buy
 
 ###### A.6.1.1.1.3.4.2.3.1.5 - Buyback Executor [Core]  <!-- UUID: d6be588d-e76e-4413-8a3e-c1b59e5bd106 -->
 
-The Buyback Executor is the entity responsible for receiving excess SubProxy funds in USDS, purchasing SPK, and returning the SPK to the Spark SubProxy. Initially, this role will be performed by the Spark Operations Multisig.
+The Buyback Executor is the entity responsible for receiving excess SubProxy funds in USDS, purchasing SPK, and transferring the SPK to the Buyback Recipient. Initially, this role will be performed by the Spark Operations Multisig.
+
+###### A.6.1.1.1.3.4.2.3.1.6 - Buyback Recipient [Core]  <!-- UUID: 6d1a60ea-08ac-49eb-9468-cc8a0a688cfa -->
+
+The Buyback Recipient is the address that receives the SPK tokens purchased by the Buyback Executor, for disposition in accordance with [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa). Initially, this role will be performed by the Spark Operations Multisig ([A.6.1.1.1.2.1.1.3.1.1.7.2 - Spark Operations Multisig](bd810dc4-0881-4edb-aad6-8c7e98f5e6d8)) at 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC, the same address that performs the Buyback Executor role.
 
 ###### A.6.1.1.1.3.4.2.3.2 - Operational Process [Core]  <!-- UUID: dfa483c7-5adb-480e-9f82-c97cf4d0f74e -->
 
@@ -13097,7 +13493,9 @@ For the avoidance of doubt, if the Current SubProxy Value is less than or equal 
 
 Spark must include the relevant buyback transfer to the designated Buyback Executor in the next available Spark proxy Spell with a voting date scheduled on or after the twenty-second (22nd) day of the month to which the calculation relates, subject to the Prime Spell Process.
 
-In respect of each buyback transfer, the Buyback Executor must use an onchain time-weighted average price (TWAP) mechanism to purchase SPK tokens with the transferred USDS over a period of ninety (90) days beginning from the Buyback Executor’s receipt of the relevant buyback transfer. After using the transferred funds to purchase SPK, the Buyback Executor must transfer any and all SPK tokens purchased pursuant to the relevant buyback transfer to the Spark SubProxy as soon as is reasonably practicable. For the avoidance of doubt, buyback transfers executed onchain before this amendment comes into effect remain subject to the Operational Process that was in effect at the time of the buyback transfer.
+In respect of each buyback transfer, the Buyback Executor must use an onchain time-weighted average price (TWAP) mechanism to purchase SPK tokens with the transferred USDS over a period of ninety (90) days beginning from the Buyback Executor’s receipt of the relevant buyback transfer. The Buyback Executor may delegate execution of the TWAP mechanism to another address; SPK tokens purchased by that address are treated as purchased by the Buyback Executor, which remains responsible for their transfer to the Buyback Recipient. The Buyback Executor must transfer any and all SPK tokens purchased pursuant to the relevant buyback transfer to the Buyback Recipient as soon as is reasonably practicable after each purchase is executed, without waiting for the end of the TWAP period (no transfer is required where the Buyback Executor and the Buyback Recipient are the same address). The Buyback Recipient must dispose of the SPK tokens it receives in accordance with [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa).
+
+For the avoidance of doubt, buyback transfers executed onchain before September 17, 2026 remain subject to the Operational Process that was in effect at the time of the buyback transfer, except as provided in this paragraph. SPK tokens purchased on or after the first (1st) day of the calendar month preceding the month in which [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa) is added to the Spark Artifact, and not transferred to the Spark SubProxy before it is added, are transferred to the Buyback Recipient, regardless of when the buyback transfer that funded them was made. SPK tokens purchased via buybacks and transferred to the Spark SubProxy before the SPK Disposition Policy is added to the Spark Artifact are not Acquired SPK as defined in [A.6.1.1.1.3.4.2.5.1.1 - Acquired SPK](cc1ff531-9d6b-4421-b7f2-55c262bcbba5). Spark must burn those SPK tokens from the Spark SubProxy by calling the `burn` function of the SPK token contract in the next available Spark proxy Spell after the SPK Disposition Policy is added to the Spark Artifact, subject to the Prime Spell Process. The amount burned equals the total SPK transferred from the Buyback Executor to the Spark SubProxy under this Operational Process before the SPK Disposition Policy is added to the Spark Artifact, as shown by the Transfer events of the SPK token contract. This burn is a strategic disposition of SubProxy assets for the purposes of [A.6.1.1.1.3.4.2.2.1.1 - Target SubProxy Value Definition](3baabdcc-d715-419d-97b7-28936d4b0f95).
 
 Spark remains subject at all times to the Target SubProxy Value restriction in section [A.6.1.1.1.3.4.2.2.1.1 - Target SubProxy Value Definition](3baabdcc-d715-419d-97b7-28936d4b0f95) and the capital management obligations in section [A.6.1.1.1.3.4.2.1.2 - Operational Process](7bc96051-ce11-4e29-aa30-b535183aeaa7), including during the time between the monthly valuation of the Spark SubProxy and execution of the buyback transfer.
 
@@ -13109,7 +13507,7 @@ The current buyback policy parameters are:
 - Enhanced Buyback rate: 100%
 - Enhanced Buyback threshold: 200%
 - Buyback executor: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
-- Buyback recipient: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
+- Buyback recipient: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
 
 ##### A.6.1.1.1.3.4.2.4 - SPK Contributor Vesting [Core]  <!-- UUID: 3b2d9368-7dd5-424a-b9da-b6218ffb5c55 -->
 
@@ -13134,6 +13532,72 @@ The current SPK contributor vesting parameters are:
     - Approve SPK
         - Address: `0x6Bad07722818Ceff1deAcc33280DbbFdA4939A09`
         - Amount: 1.2 billion SPK (12% of total supply)
+
+##### A.6.1.1.1.3.4.2.5 - SPK Disposition Policy [Core]  <!-- UUID: 0cf0012a-61b4-498f-83dd-da97f139f2fa -->
+
+The documents herein define Spark's policy for disposition of SPK tokens purchased in accordance with [A.6.1.1.1.3.4.2.3 - Excess SubProxy Funds Disposition Policy](6a4870fa-73f1-4d49-b7ee-d531fb59a971), including the distribution of staking rewards to holders of stSPK, the staked SPK token on Ethereum at 0xc6132FAF04627c8d05d6E759FAbB331Ef2D8F8fD.
+
+###### A.6.1.1.1.3.4.2.5.1 - Definitions [Core]  <!-- UUID: 0719f963-6f30-4567-b07d-e8d694d521e5 -->
+
+The subdocuments herein provide definitions for relevant parameters and values.
+
+###### A.6.1.1.1.3.4.2.5.1.1 - Acquired SPK [Core]  <!-- UUID: cc1ff531-9d6b-4421-b7f2-55c262bcbba5 -->
+
+Acquired SPK is the amount of SPK tokens purchased via buybacks in accordance with [A.6.1.1.1.3.4.2.3.2 - Operational Process](dfa483c7-5adb-480e-9f82-c97cf4d0f74e) during a given period.
+
+###### A.6.1.1.1.3.4.2.5.1.2 - Burn Ratio [Core]  <!-- UUID: c34721a2-d457-464b-8842-46cb0e5f68ae -->
+
+The Burn Ratio is the percentage of Acquired SPK burned by calling the `burn` function of the SPK token contract, which reduces the SPK total supply.
+
+###### A.6.1.1.1.3.4.2.5.1.3 - Staking Rewards Ratio [Core]  <!-- UUID: a5645125-2321-4748-8695-36836da83f61 -->
+
+The Staking Rewards Ratio is the percentage of Acquired SPK used for stSPK staking rewards.
+
+###### A.6.1.1.1.3.4.2.5.1.4 - Staking Rewards Infrastructure [Core]  <!-- UUID: 30ab166e-7689-45a2-9883-d53a3c520bfa -->
+
+The Staking Rewards Infrastructure is the infrastructure used for distributing stSPK staking rewards.
+
+###### A.6.1.1.1.3.4.2.5.1.5 - Rewards Manager [Core]  <!-- UUID: 471ebc6b-f44d-4014-9c4e-e93dc3a7f488 -->
+
+The Rewards Manager is the address that manages rewards distribution actions via the Staking Rewards Infrastructure.
+
+###### A.6.1.1.1.3.4.2.5.1.6 - Claim Period [Core]  <!-- UUID: 9dfaa20b-d490-4f44-b0f9-336d5b61832a -->
+
+The Claim Period is the amount of time stSPK holders have to claim staking rewards after the relevant rewards distribution period ends, after which the unclaimed rewards are forfeited and can be reclaimed by the Rewards Manager.
+
+###### A.6.1.1.1.3.4.2.5.2 - Operational Process [Core]  <!-- UUID: fa831de8-5120-41ba-ac6d-fa2ffc97f6d1 -->
+
+On the first (1st) day of each month, Spark must calculate the Acquired SPK as the sum of all SPK tokens purchased via buybacks during the preceding calendar month. A purchase counts toward the calendar month (in UTC) in which the block that includes it was produced.
+
+The amounts of Acquired SPK to be burned and distributed as staking rewards are calculated by applying the Burn Ratio and the Staking Rewards Ratio then in effect to the Acquired SPK.
+
+The Buyback Recipient must, as soon as is reasonably practicable, burn the calculated burn amount of SPK and, where the Rewards Manager is a different address, transfer the calculated staking rewards amount to the Rewards Manager.
+
+On the first (1st) day of each month, the Rewards Manager must calculate the staking rewards reclaimable in respect of the immediately preceding month. As soon as is reasonably practicable after the end of each rewards distribution period, the Rewards Manager must reclaim from the Staking Rewards Infrastructure any allocated staking rewards in respect of which the Claim Period has elapsed during that rewards distribution period.
+
+The Staking Rewards Budget for any month is the sum of the staking rewards reclaimed by the Rewards Manager under this section in respect of the immediately preceding month, any amount rolled forward to that month under this section, and the amount calculated by applying the Staking Rewards Ratio to the Acquired SPK for the immediately preceding month. Any staking rewards reclaimable in respect of the immediately preceding month that have not been reclaimed by the Rewards Manager by 12:00 UTC on the seventh (7th) calendar day of the month are excluded from the Staking Rewards Budget for that month and roll forward to the next rewards distribution period.
+
+The Rewards Manager must then initiate a rewards distribution campaign for the Staking Rewards Budget using the Staking Rewards Infrastructure. The rewards distribution period runs from 00:00 UTC on the first (1st) calendar day of the current month to 23:59:59 UTC on the last calendar day of the current month. The campaign may be initiated after the start of the rewards distribution period, in which case staking rewards still accrue from the start of that period.
+
+If the Staking Rewards Budget is below the minimum campaign size accepted by the Staking Rewards Infrastructure, the Rewards Manager must not initiate a campaign for that month, and the full budget rolls forward to the next rewards distribution period. Fees charged by the Staking Rewards Infrastructure are paid from the Staking Rewards Budget.
+
+Where a campaign is initiated, staking rewards are paid in SPK and accrue to each stSPK holder, other than an address excluded by sanctions screening applied through the Staking Rewards Infrastructure, block by block during the rewards distribution period, pro rata to the holder's balance of stSPK at each block. Accrued staking rewards become claimable once the Staking Rewards Infrastructure publishes an allocation update that includes them, and are paid when the holder claims them. The Claim Period for staking rewards accrued in a rewards distribution period starts at the end of that rewards distribution period. The Rewards Manager may correct an error in the calculation or allocation of staking rewards by adjusting a later rewards distribution campaign.
+
+For the first cycle after the SPK Disposition Policy is added to the Spark Artifact, Spark must calculate the Acquired SPK for the preceding calendar month as soon as is reasonably practicable after that date, and the first rewards distribution period runs from the time the policy is added to the Spark Artifact to 23:59:59 UTC on the last calendar day of the same month. In the first rewards distribution period, staking rewards accrue block by block pro rata to each holder's balance of stSPK, as for any other rewards distribution period.
+
+Any SPK tokens received by the Buyback Recipient or the Rewards Manager under [A.6.1.1.1.3.4.2.3.2 - Operational Process](dfa483c7-5adb-480e-9f82-c97cf4d0f74e) or this section that this section does not require to be burned, distributed as staking rewards, or rolled forward to a later rewards distribution period must be transferred to the Spark SubProxy as soon as is reasonably practicable. If the SPK Disposition Policy is removed from the Spark Artifact, the Buyback Recipient and the Rewards Manager must transfer to the Spark SubProxy, as soon as is reasonably practicable, all Acquired SPK and Staking Rewards Budget they hold that has not been burned or committed to a rewards distribution campaign. The Rewards Manager must also transfer to the Spark SubProxy any staking rewards it reclaims after that removal.
+
+For the avoidance of doubt, the requirements of this section are obligations of Spark under the Spark Artifact, owed to Spark governance. They do not create any contractual or other entitlement of any stSPK holder or any other person to staking rewards. A holder's eligibility for or receipt of staking rewards in any rewards distribution period does not create an entitlement to staking rewards in any later rewards distribution period, and staking rewards made available to one holder do not create an entitlement for any other holder. Staking rewards not claimed within the Claim Period are irrevocably forfeited.
+
+###### A.6.1.1.1.3.4.2.5.3 - Parameters [Core]  <!-- UUID: 89435975-132c-468f-8072-64f5ad8d5059 -->
+
+The current SPK disposition policy parameters are:
+
+- Burn ratio: 30%
+- Staking rewards ratio: 70%
+- Staking rewards infrastructure: Merkl
+- Rewards manager: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
+- Claim period: 300 days
 
 ### A.6.1.1.1.3.5 - Spark Savings Configuration [Core]  <!-- UUID: 9b4ce799-3baa-42e8-a742-7e8deb377dfc -->
 
@@ -13192,8 +13656,8 @@ The subdocuments herein provide the current configuration of Spark Savings oncha
 The current parameters for Spark Savings USDC on Ethereum are:
 
 - Default admin role: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
-- Setter role: 0xe5c6318456a7Cb6f74f93B4eee4616dB5fcef699
-- Taker role: 0x1601843c5E9bC251A3272907010AFa41Fa18347E
+- Setter role: 0x7c9879C80B3B00D3965545e751784f44a3376098
+- Taker role: 0x8D719A830b00e5571db00D173505CD56c0Ec224a
 - Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 10%
@@ -13206,7 +13670,7 @@ The current parameters for Spark Savings USDT on Ethereum are:
 - Default admin role: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
 - Setter role: 0x7c9879C80B3B00D3965545e751784f44a3376098
 - Taker role: 0x982e90885e21cfDE0557A96bac1a65Fdafc0D29b
-- Take rate limit: 10,000,000 USDT maximum and 200,000,000 USDT per day
+- Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 10%
 - Supply cap: 4 billion
@@ -13266,7 +13730,7 @@ The current parameters for Spark Savings USDT on Arbitrum are:
 - Default admin role: 0x65d946e533748A998B1f0E430803e39A6388f7a1
 - Setter role: 0x01F45C14E8A56560b84a8CcB422ca75379224951
 - Taker role: 0x6172A812bd36a7C21733bFc99991250E81768aaf
-- Take rate limit: 10,000,000 USDT0 maximum and 200,000,000 USDT0 per day
+- Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 6%
 - Supply cap: 250 million
@@ -13574,28 +14038,28 @@ The sUSDS Withdrawal rate limit parameters are:
 The LayerZero To Arbitrum rate limit parameters are:
 
 - `maxAmount`: 5,000,000 USDT
-- `slope`: 25,000,000 USDT per day
+- `slope`: 50,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.4 - LayerZero To X Layer Rate Limit [Core]  <!-- UUID: 07221513-5231-47a1-b62c-ed26df3fcb90 -->
 
 The LayerZero To X Layer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 100,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 200,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.5 - USDT Swap Completion Rate Limit [Core]  <!-- UUID: c7d9846d-df95-4a30-8aae-f9a2cc2853ec -->
 
 The USDT Swap Completion rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDT
-- `slope`: 200,000,000 USDT per day
+- `maxAmount`: 25,000,000 USDT
+- `slope`: 500,000,000 USDT per day
 
 ###### A.6.1.1.1.3.5.4.1.1.5.6 - USDS Swap Completion Rate Limit [Core]  <!-- UUID: ff5f679f-2a36-47f9-9129-51dd9ede75a9 -->
 
 The USDS Swap Completion rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDS
-- `slope`: 200,000,000 USDS per day
+- `maxAmount`: 25,000,000 USDS
+- `slope`: 500,000,000 USDS per day
 
 ###### A.6.1.1.1.3.5.4.1.1.6 - Operational Configuration [Core]  <!-- UUID: 54fbe1c0-7c23-4385-b47a-cf9a91f54140 -->
 
@@ -13633,6 +14097,169 @@ Phoenix Labs monitors takes, transfers, LayerZero sends, sUSDS deposits and rede
 A revoker may call `removeActor(actor)` on an Administered Agent without a spell or delay. Removing the Spark Vaults Administered Agent's actor stops Diamond PAU operations. Withdrawals beyond the vault's available USDT wait until operations resume.
 
 A Spark spell may zero an affected rate limit or call `removeIntegrations` on the Spark Savings USDT Diamond PAU Controller.
+
+###### A.6.1.1.1.3.5.4.1.2 - Spark Savings USDC Diamond PAU [Core]  <!-- UUID: d0108362-f6c9-4920-8f98-6a4558d25e85 -->
+
+The documents herein specify the Spark Savings USDC Diamond PAU on Ethereum Mainnet.
+
+###### A.6.1.1.1.3.5.4.1.2.1 - Contract Addresses [Core]  <!-- UUID: 89d0e4af-d16c-48bb-8c1a-a56041fb22e8 -->
+
+The documents herein define the addresses of the Ethereum Spark Savings USDC Diamond PAU contracts.
+
+###### A.6.1.1.1.3.5.4.1.2.1.1 - Controller Contract [Core]  <!-- UUID: cb94d2bb-34d7-4a38-bdee-a11528e7c9a9 -->
+
+`0x4623cdEf0FB92499fd20f710318Cf17B8a7EB6bC`
+
+###### A.6.1.1.1.3.5.4.1.2.1.2 - ALM Proxy Contract [Core]  <!-- UUID: 9d5557c2-f33c-4993-bb44-8c0291633252 -->
+
+`0x8D719A830b00e5571db00D173505CD56c0Ec224a`
+
+###### A.6.1.1.1.3.5.4.1.2.1.3 - AccessControls Contract [Core]  <!-- UUID: 973fd16b-4288-402b-81aa-a0b432991658 -->
+
+`0x36F61446638BE126a189689552f38159d30f95ef`
+
+###### A.6.1.1.1.3.5.4.1.2.1.4 - RateLimits Contract [Core]  <!-- UUID: eb37f5f7-05e3-413d-9713-57328bdd646b -->
+
+`0x222712581c3631DDF938f98Dab29a6D098ec6829`
+
+###### A.6.1.1.1.3.5.4.1.2.1.5 - Spark Vaults Administered Agent Contract [Core]  <!-- UUID: ee8c4550-46f5-4430-8480-4b6b7a42b7a1 -->
+
+`0x7c9879C80B3B00D3965545e751784f44a3376098`
+
+###### A.6.1.1.1.3.5.4.1.2.1.6 - Spark Planner Administered Agent Contract [Core]  <!-- UUID: 61158fbb-4642-4800-9bf3-1dc4602de827 -->
+
+`0x9439560FA9a4751CF011d398fDFb6d70ec25ba6c`
+
+###### A.6.1.1.1.3.5.4.1.2.1.7 - Spark Beacon Contract [Core]  <!-- UUID: 19f79b19-660a-423d-94fd-93c256676f80 -->
+
+`0xd47230358AB6c52A0a988150Ac4Ab888FE8B7786`
+
+###### A.6.1.1.1.3.5.4.1.2.2 - Roles and Permissions [Core]  <!-- UUID: 2782fde3-99af-4dc5-b22a-5c9f31e70def -->
+
+The documents herein define the Ethereum Spark Savings USDC Diamond PAU roles and permissions.
+
+###### A.6.1.1.1.3.5.4.1.2.2.1 - Diamond PAU Roles [Core]  <!-- UUID: 8281927c-c32c-41e9-a459-d67c24c56d4e -->
+
+The Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`) is the sole holder of `DEFAULT_ADMIN_ROLE` on the Spark Beacon and the Diamond PAU's `AccessControls`, `RateLimits` and `ALMProxy`. The Controller holds `CONTROLLER` on its `ALMProxy` and `RateLimits`. The Spark Vaults Administered Agent holds `ALLOCATOR_ROLE` on `AccessControls`.
+
+###### A.6.1.1.1.3.5.4.1.2.2.2 - Spark Vaults Administered Agent Roles [Core]  <!-- UUID: 78d8d260-c1ec-410e-8613-f941098074a0 -->
+
+The Spark Vaults Administered Agent's roles are:
+
+- Admin: Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`).
+- Actor: Spark Planner Administered Agent (`0x9439560FA9a4751CF011d398fDFb6d70ec25ba6c`).
+- Revokers: Spark Low Threshold Multisig (`0xeC7edCD85460018BA71823076343Cd8D1721972b`) and Soter Labs Revoker Multisig (`0x747BF29B189e2a070a921Af7Cf65681E3d5F5967`).
+- Grantor: Soter Labs Grantor Multisig (`0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7`).
+
+###### A.6.1.1.1.3.5.4.1.2.2.3 - Spark Planner Administered Agent Roles [Core]  <!-- UUID: b022af1f-7cbe-44d8-96ba-a0e3784a2c26 -->
+
+The Spark Planner Administered Agent's roles are:
+
+- Admin: Spark SubProxy (`0x3300f198988e4C9C63F75dF86De36421f06af8c4`).
+- Actors: Spark planner hot wallet (`0x062cE42caE04c51D04E77e3D64cc8953a2296FfE`) and ALM Relayer Multisig (`0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`).
+- Revoker: Spark Low Threshold Multisig (`0xeC7edCD85460018BA71823076343Cd8D1721972b`).
+- Grantor: Spark Medium Threshold Multisig (`0x71c738C6838A5491d9b9226eCBc2E74794855153`).
+
+###### A.6.1.1.1.3.5.4.1.2.3 - Diamond PAU Controller Functions [Core]  <!-- UUID: 19dcfad0-6e61-48de-bb04-d432d5315752 -->
+
+The Facets used by the Spark Savings USDC Diamond PAU on Ethereum Mainnet are specified in the documents herein. The Controller obtains these integrations from the Ethereum Spark Beacon.
+
+###### A.6.1.1.1.3.5.4.1.2.3.1 - CCTP Facet [Core]  <!-- UUID: 8dfc18f3-742d-4d43-83f2-96e845a887da -->
+
+The Spark Savings USDC Diamond PAU uses the CCTP Facet (`CCTP_FACET`) to bridge USDC cross-chain through Circle's Cross-Chain Transfer Protocol (CCTP), as specified in [A.2.2.10.1.1.1.2.3.1.2.3 - CCTP Facet](ce25217f-c37d-4415-b0d6-adecab3c7855).
+
+###### A.6.1.1.1.3.5.4.1.2.3.2 - ERC-4626 Facet [Core]  <!-- UUID: 013fb1e8-4461-41e8-93d4-6827caa8d3d2 -->
+
+The Spark Savings USDC Diamond PAU uses the ERC-4626 Facet (`ERC4626_FACET`) to deposit USDC into legacy sUSDC (`0xBc65ad17c5C0a2A4D159fa5a503f4992c7B545FE`) and withdraw USDC from sUSDC, as specified in [A.2.2.10.1.1.1.2.3.1.2.7 - ERC-4626 Facet](05f5d939-712b-4204-8f77-4ef5ea598dcc).
+
+###### A.6.1.1.1.3.5.4.1.2.3.3 - Spark Vault Facet [Core]  <!-- UUID: f58f4754-b811-4191-a56c-576791e92ec6 -->
+
+The Spark Savings USDC Diamond PAU uses the Spark Vault Facet (`SPARK_VAULT_FACET`) to take USDC from the Spark Savings USDC vault, as specified in [A.2.2.10.1.1.1.2.3.1.2.17 - Spark Vault Facet](ad11b1de-41d7-4529-920b-55583445648e).
+
+###### A.6.1.1.1.3.5.4.1.2.3.4 - Transfer Asset Facet [Core]  <!-- UUID: f4b59ca9-8bfa-41fc-8d88-7ade37badc42 -->
+
+The Spark Savings USDC Diamond PAU uses the Transfer Asset Facet (`TRANSFER_ASSET_FACET`) to transfer USDC from its ALM Proxy to the Spark Savings USDC vault, as specified in [A.2.2.10.1.1.1.2.3.1.2.19 - Transfer Asset Facet](e59b91c8-05c9-47b2-a115-8a41b12de659).
+
+###### A.6.1.1.1.3.5.4.1.2.4 - Rate Limit IDs [Core]  <!-- UUID: 98995089-740f-45a4-8f36-1319a130869c -->
+
+The rate limit IDs for the Ethereum Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.1.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: edf0f4fc-389e-4f4d-8c14-2b6ecd828025 -->
+
+The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
+
+###### A.6.1.1.1.3.5.4.1.2.4.2 - CCTP To X Layer Rate Limit ID [Core]  <!-- UUID: 3b8c377a-9c61-486a-8d0f-bd22b17905f4 -->
+
+The CCTP To X Layer RateLimitID (`cctp_getToDomainRateLimitKey(37)`, Circle domain 37) is: `0xc1aa7439efd4b479c0845ec30146acf8282c97f6d88575fc8f7b72edfecfb0b4`.
+
+###### A.6.1.1.1.3.5.4.1.2.4.3 - sUSDC Deposit Rate Limit ID [Core]  <!-- UUID: 1275f298-a76e-4c4a-a283-4a30318a21b4 -->
+
+The sUSDC Deposit RateLimitID is: `0xa5318dc773d015a5a65e4f9bf13dd88f891d23b518a25e89dc338d35d68f1557`
+
+###### A.6.1.1.1.3.5.4.1.2.4.4 - sUSDC Withdrawal Rate Limit ID [Core]  <!-- UUID: af1e969d-def4-45fe-b54d-872e61de565f -->
+
+The sUSDC Withdrawal RateLimitID is: `0x872f06ba3937e7202a882fa753446391990b0e740af368e0800e999be4771599`
+
+###### A.6.1.1.1.3.5.4.1.2.5 - Rate Limits [Core]  <!-- UUID: f897b6e1-e17b-4f96-b163-aca93b488dab -->
+
+The rate limits for the Ethereum Spark Savings USDC Diamond PAU are specified in the subdocuments herein.
+
+###### A.6.1.1.1.3.5.4.1.2.5.1 - Aggregate CCTP Rate Limit [Core]  <!-- UUID: e8312890-c8ba-43a7-92ac-50e09a2aa751 -->
+
+The aggregate CCTP rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.5.2 - CCTP To X Layer Rate Limit [Core]  <!-- UUID: 0d97118a-e3e6-477a-a753-34de2cad5d34 -->
+
+The CCTP To X Layer rate limit parameters are:
+
+- `maxAmount`: 10,000,000 USDC
+- `slope`: 250,000,000 USDC per day
+
+###### A.6.1.1.1.3.5.4.1.2.5.3 - sUSDC Deposit Rate Limit [Core]  <!-- UUID: 0994224d-171f-463d-99f7-7db0abded6bc -->
+
+The sUSDC Deposit rate limit parameters are:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.5.4 - sUSDC Withdrawal Rate Limit [Core]  <!-- UUID: 165d43d6-8c1a-47fa-a20d-cd0e9bf7f1d1 -->
+
+The sUSDC Withdrawal rate limit parameters are:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.3.5.4.1.2.6 - Operational Configuration [Core]  <!-- UUID: d4f0f031-3ac4-4b68-9f77-d1ba436540a6 -->
+
+The documents herein specify the backing, CCTP route and monitoring of the Ethereum Spark Savings USDC Diamond PAU.
+
+###### A.6.1.1.1.3.5.4.1.2.6.1 - sUSDC Backing [Core]  <!-- UUID: 5ce38768-0419-444d-8956-b172c35101de -->
+
+The Diamond PAU deposits USDC received from the X Layer Spark Savings USDC Diamond PAU into legacy sUSDC (`0xBc65ad17c5C0a2A4D159fa5a503f4992c7B545FE`). To replenish vault liquidity on X Layer, it withdraws USDC from sUSDC and returns the USDC through CCTP v2.
+
+The Diamond PAU also holds sUSDC as backing for Spark Savings USDC on Ethereum Mainnet. To replenish vault liquidity on Ethereum Mainnet, it withdraws USDC from sUSDC and transfers USDC to Spark Savings USDC.
+
+###### A.6.1.1.1.3.5.4.1.2.6.2 - Max Exchange Rate [Core]  <!-- UUID: a9d3b48d-7f64-47cf-8077-b34110131906 -->
+
+The ERC-4626 Facet requires a `maxExchangeRate` to be set for deposits into sUSDC. The following ensures 1 sUSDC share can represent at most 10 USDC:
+
+- `erc4626_setMaxExchangeRate(sUSDC, 1e18, 10e6)`
+
+###### A.6.1.1.1.3.5.4.1.2.6.3 - CCTP Domain Parameters [Core]  <!-- UUID: da586a72-777f-4ab5-b2db-40b97e353fbb -->
+
+The CCTP domain parameters for transfers from the Ethereum Spark Savings USDC Diamond PAU to X Layer are:
+
+- Destination domain: `37` (X Layer).
+- Mint recipient: X Layer Spark Savings USDC Diamond PAU ALM Proxy (`0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667`), encoded as `bytes32(uint256(uint160(recipient)))`.
+- Both fee caps: `0`.
+
+###### A.6.1.1.1.3.5.4.1.2.6.4 - Monitoring [Core]  <!-- UUID: 6bbc43ee-ea12-4791-9281-00af28021875 -->
+
+Phoenix Labs monitors takes, transfers, sUSDC deposits and withdrawals, CCTP transfers and role changes on the Diamond PAU and Spark Vaults Administered Agent. CCTP transfers to X Layer are checked to confirm receipt by the X Layer Spark Savings USDC Diamond PAU ALM Proxy.
+
+###### A.6.1.1.1.3.5.4.1.2.7 - Emergency Protocol [Core]  <!-- UUID: b6f36abf-cc63-422b-91d7-efb467f2855a -->
+
+A revoker may call `removeActor(actor)` on the Spark Vaults Administered Agent without a spell or delay. The agent operates both the Spark Savings USDC and the Spark Savings USDT Diamond PAUs on Ethereum Mainnet, so removing its actor stops its operations through both.
 
 ##### A.6.1.1.1.3.5.4.2 - Arbitrum [Core]  <!-- UUID: 17aba051-2fff-4f5f-a200-f8e86c57c213 -->
 
@@ -13722,7 +14349,7 @@ The rate limits for the Arbitrum Spark Savings USDT Diamond PAU are specified in
 The LayerZero To Ethereum rate limit parameters are:
 
 - `maxAmount`: 5,000,000 USDT0
-- `slope`: 25,000,000 USDT0 per day
+- `slope`: 50,000,000 USDT0 per day
 
 ###### A.6.1.1.1.3.5.4.2.1.6 - Operational Configuration [Core]  <!-- UUID: 2cd96737-9c95-48f0-91a6-a619b9659f53 -->
 
@@ -14810,6 +15437,17 @@ The Sentora RLUSD Morpho Vault on Ethereum Mainnet is an approved instance with 
 - Curator: Soter Labs and Sentora, implemented via a Gnosis Safe multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`, requiring a 2 of 2 signer approval threshold
 - Scope of Curator Authority: Execution of risk parameter changes and operational actions approved by Spark governance in accordance with [A.6.1.1.1.3.9.4 - Governance Approval Process](e3ddbd39-ee57-4b17-b66e-8bc823a03098)
 - Cancellation Authority: Sentinel role held by the Operational GovOps Soter Labs multisig at `0xf5748bBeFa17505b2F7222B23ae11584932C908B`, requiring a 2 of 3 signer approval threshold, together with a Soter Labs multisig at `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80`, requiring a 2 of 3 signer approval threshold, and a Sentora multisig at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0`, requiring a 1 of 1 signer approval threshold
+- Allocator: Sentora, at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` and at `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3`
+
+###### A.6.1.1.1.3.9.7.2.5 - Sentora PYUSD Morpho Vault - Ethereum Mainnet [Core]  <!-- UUID: dde4b9f0-7324-4ccc-8283-3ccdb486d7ce -->
+
+The Sentora PYUSD Morpho Vault on Ethereum Mainnet is an approved instance with the following details:
+
+- Instance Name: Sentora PYUSD Morpho Vault (Ethereum Mainnet)
+- Contract Address: `0x5c0896de1d85AeEb77731f16f2cAfB3133947316`
+- Curator: Soter Labs and Sentora, implemented via a Gnosis Safe multisig at `0xff070333654aaE76A0A77465E4F0fd101C57c03F`, requiring a 2 of 2 signer approval threshold
+- Scope of Curator Authority: Execution of risk parameter changes and operational actions approved by Spark governance in accordance with [A.6.1.1.1.3.9.4 - Governance Approval Process](e3ddbd39-ee57-4b17-b66e-8bc823a03098)
+- Cancellation Authority: Sentinel role held by the Operational GovOps Soter Labs multisig at `0xf5748bBeFa17505b2F7222B23ae11584932C908B`, requiring a 2 of 3 signer approval threshold, together with a Soter Labs multisig at `0xb5bFd4883256089Dc58D962b80ab7068e71E7c80`, requiring a 2 of 3 signer approval threshold, and a Sentora multisig at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0`, requiring a 1 of 1 signer approval threshold, and a Spark multisig at `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2`, requiring a 3 of 5 signer approval threshold
 - Allocator: Sentora, at `0x9e396dE3312D373b87F9BD8763fb48184b42aac0` and at `0xC4Ba4e822C420452fe2BAB93211208D3CcBd79D3`
 
 ### A.6.1.1.1.3.10 - Confidential Strategic Integrations and Deployments [Core]  <!-- UUID: 5902deeb-0c4d-4df6-89bb-22212b81e96a -->
