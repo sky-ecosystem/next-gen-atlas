@@ -7952,7 +7952,7 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.1 - Token Address [Core]  <!-- UUID: 31702dfa-64ab-4b3e-9ef3-0f5403006ce9 -->
 
-`TBD`
+`0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: f41390de-d549-4f63-9b22-0db255c6d57a -->
 
@@ -7996,7 +7996,7 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.1.4 - Taker [Core]  <!-- UUID: d2d11827-5821-4e7e-84a0-8107288bd1d9 -->
 
-`TBD`
+`0x9531B24c0029ec1C87579e24c7f622028614AbFC`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2 - Risk Parameters Current Configuration [Core]  <!-- UUID: c097080e-a76b-4b7d-acef-a66b76ee2ac7 -->
 
@@ -8017,11 +8017,11 @@ The specific RateLimitID(s) for this conduit's take and transfer operations are 
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.1 - Take Rate Limit ID [Core]  <!-- UUID: be4cbc1a-67fe-4063-8bfd-dbdfd1d22e4c -->
 
-The Take RateLimitID is: `TBD`
+The Take RateLimitID is: `0x90d8c4ad8d18e511cd1daa5c08295e3db6326b1df3bc537da315cc34ded1041e`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.2.2 - Transfer Rate Limit ID [Core]  <!-- UUID: e9970fa8-722b-421c-974f-91d09d8f79a1 -->
 
-The Transfer RateLimitID is: `TBD`
+The Transfer RateLimitID is: `0x5236f8798c49bab7d26038c5a2caa24069e13a662c0fe7347b78ecf245b1e616`
 
 ###### A.6.1.1.1.2.6.1.3.5.1.3.4.2.3 - Rate Limits [Core]  <!-- UUID: fc22fa93-c68b-4dc6-85ac-1724de9c677e -->
 
@@ -13765,7 +13765,7 @@ The current parameters for Spark Savings USDG on X Layer are:
 
 - Default admin role: 0xCF5af6F53ceC74B791cb4182aC778ca9CD323510
 - Setter role: 0x79b4055Eda153f739B5EA63C9B647c1a095059f5
-- Taker role: `TBD`
+- Taker role: 0x9531B24c0029ec1C87579e24c7f622028614AbFC
 - Take rate limit: unlimited
 - Min yield: 0%
 - Max yield: 6%
@@ -14383,19 +14383,19 @@ The documents herein define the addresses of the X Layer Spark Savings USDG Diam
 
 ###### A.6.1.1.1.3.5.4.3.1.1.1 - Controller Contract [Core]  <!-- UUID: cad73ef2-a371-4b87-a7a6-044e2223419e -->
 
-`TBD`
+`0xA72BD04B19c5Ea96a1A6ee9A8b1680604DcD251b`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.2 - ALM Proxy Contract [Core]  <!-- UUID: 7d1b7231-d29a-4f01-bcbe-334d393c3472 -->
 
-`TBD`
+`0x9531B24c0029ec1C87579e24c7f622028614AbFC`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.3 - AccessControls Contract [Core]  <!-- UUID: eca4ec94-f07a-4291-877e-15e543a1a958 -->
 
-`TBD`
+`0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.4 - RateLimits Contract [Core]  <!-- UUID: ae4fe70d-9112-4c3b-9042-c9d24711bb38 -->
 
-`TBD`
+`0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC`
 
 ###### A.6.1.1.1.3.5.4.3.1.1.5 - AdministeredAgent Contract [Core]  <!-- UUID: f971973d-f6f5-4c5c-834b-29a2699821ee -->
 
