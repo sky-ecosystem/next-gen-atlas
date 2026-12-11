@@ -2698,8 +2698,8 @@ The aggregate CCTP limit is specified in the document herein.
 
 The maximum amount of USDC that can be bridged from the Base ALM Proxy to the Ethereum ALM Proxy through CCTP v2 is specified in the document herein.
 
-- `maxAmount`: 25,000,000 USDC
-- `slope`: 100,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 59d9aea4-8549-4a05-a227-28c1902ec1e3 -->
 
