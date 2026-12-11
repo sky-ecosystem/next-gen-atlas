@@ -14521,11 +14521,11 @@ The rate limit IDs for the X Layer Spark Savings USDC Diamond PAU are specified 
 
 ###### A.6.1.1.1.3.5.4.3.2.4.1 - Aggregate CCTP Rate Limit ID [Core]  <!-- UUID: 98fd447a-708a-480f-a65a-05ed6e30694f -->
 
-The Aggregate CCTP RateLimitID is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`
+The Aggregate CCTP RateLimitID (`cctp_toCCTPRateLimitKey()`) is: `0x0476a9fd902eafdb5bcdabd9f0523dd7aacf7aa0c38c0e6ab912f5fed00f8e11`.
 
 ###### A.6.1.1.1.3.5.4.3.2.4.2 - CCTP To Ethereum Rate Limit ID [Core]  <!-- UUID: 6708cadd-2db2-4bfe-940d-d5252a21af78 -->
 
-The CCTP To Ethereum RateLimitID is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`
+The CCTP To Ethereum RateLimitID (`cctp_getToDomainRateLimitKey(0)`, Circle domain 0) is: `0x90b598dae614822d554ec4f627bb5feab505106473a7911f34b36c0b3b9695c7`.
 
 ###### A.6.1.1.1.3.5.4.3.2.5 - Rate Limits [Core]  <!-- UUID: 57065b61-1c35-48c8-87ca-827dc58766fe -->
 
