@@ -8245,8 +8245,8 @@ The withdrawal rate limits are:
 
 The swap rate limits are:
 
-- AUSD: `maxAmount`: 5,000,000 AUSD, `slope`: 25,000,000 AUSD per day
-- USDC: `maxAmount`: 5,000,000 USDC, `slope`: 25,000,000 USDC per day
+- AUSD: `maxAmount`: 0, `slope`: 0
+- USDC: `maxAmount`: 0, `slope`: 0
 - `maxSlippage`: 0.1%
 
 ###### A.6.1.1.2.2.6.1.3.1.12.3.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: 2e60fa48-4088-4ea3-86d5-80d7fb45979c -->
