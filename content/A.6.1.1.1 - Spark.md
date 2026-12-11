@@ -114,6 +114,10 @@ The documents herein define the custom parameters of the Single Instance of the 
 
 Spark Assets Foundation is an entity, the purpose of which is to support the Spark Liquidity Layer through real world engagements and allocations. Spark Assets Foundation will deploy assets which are held in the ALM Contracts.
 
+###### A.6.1.1.1.2.1.1.3.1.1.7.2 - Spark Operations Multisig [Core]  <!-- UUID: bd810dc4-0881-4edb-aad6-8c7e98f5e6d8 -->
+
+The Spark Operations Multisig is the multisig wallet at 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC, on each chain where it is deployed. It is controlled by the Spark Foundation, and persons who sign transactions from it act on behalf of the Spark Foundation.
+
 ###### A.6.1.1.1.2.1.1.3.1.2 - Operational Process Definition [Core]  <!-- UUID: b660c45c-7837-4cc8-b91a-6911c74e9342 -->
 
 Because the Agent Creation Primitive is deployed solely for the one-time creation of the Agent, no further operational process is needed post-deployment.
@@ -344,7 +348,7 @@ The documents herein define the custom parameters of the Single Instance of the 
 
 ###### A.6.1.1.1.2.1.4.2.1.1.7.1 - Staking [Core]  <!-- UUID: 1bdf366d-1955-4ddb-8fb7-794ddcf1dc1e -->
 
-SPK token holders can stake their tokens. The rewards for staking will be specified in a future iteration of the Spark Artifact.
+SPK token holders can stake their tokens. Rewards for SPK staked as stSPK are specified in [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa).
 
 ###### A.6.1.1.1.2.1.4.2.1.2 - Operational Process Definition [Core]  <!-- UUID: 978226ce-4c97-4a57-b4e0-d05b3e575c2d -->
 
@@ -2661,7 +2665,7 @@ The documents herein list the rate limits for the Spark Diamond PAU deployments.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 377cd36c-d686-4ffb-adfa-1797026d9d7f -->
 
-The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein define the rate limits for the Arbitrum Diamond PAU. These values are managed through the Arbitrum PAS Configurator by a registered and accordant cBEAM, within the bounds held in BeamState, as specified in [A.2.2.10.1.1.1.2.4.2.4.1 - Operator Execution](ebc97af0-11d3-4c66-8a7d-bbd34fc92a9b). The current on-chain values can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.1.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 82ca150f-9b76-4225-9426-18236a155ff2 -->
 
@@ -2678,7 +2682,7 @@ The maximum amount of USDC that can be bridged from the Arbitrum ALM Proxy to th
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2 - Base [Core]  <!-- UUID: 88c9fce7-e442-44f5-b2cc-aec37a1f7b33 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Base. These values are set via a cBEAM, which updates the on-chain value incrementally, through bounded adjustments, as specified in [A.2.2.10.1.1.1.2.4.3.4.1 - Operator Execution](56da9559-54be-4fb5-b39d-8c31c4aeed67). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.2.1 - Aggregate CCTP Limit [Core]  <!-- UUID: 10e1ccf4-86c0-4f9c-9a8c-aa56775b999a -->
 
@@ -2695,7 +2699,7 @@ The maximum amount of USDC that can be bridged from the Base ALM Proxy to the Et
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 59d9aea4-8549-4a05-a227-28c1902ec1e3 -->
 
-The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - RateLimits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
+The documents herein list the controller-wide rate limits for the Spark Diamond PAU on Ethereum Mainnet. These values are initially set at deployment and may subsequently be adjusted through a cBEAM, within the applicable bounds, as specified in [A.2.2.10.1.1.1.2.4.1.4.1 - Operator Execution](7a98000b-c069-42f3-b1a4-8a3e7323a960). The current on-chain value can be queried, as specified in [A.2.2.10.1.1.1.2.5.3.1 - Rate Limits Query](1cb17b82-a294-4942-8183-4d90b224a79d).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.5.3.1 - USDS Swap Initiation Limit [Core]  <!-- UUID: 8235f221-6df6-438e-8a0d-199a035e0b8c -->
 
@@ -2868,7 +2872,7 @@ The documents herein define the roles and permissions of the Spark Diamond PAU d
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1 - Arbitrum [Core]  <!-- UUID: 25e313e8-0df4-4198-85f7-a133d81e562f -->
 
-The documents herein define the roles and permissions of the Arbitrum Diamond PAU. The existing ForeignController and its role configuration remain in service independently.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Arbitrum. The existing ForeignController and its role configuration remain in service independently.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.1.1 - Default Admin Role [Core]  <!-- UUID: cf2088f4-c708-4b07-96f1-c040659a2ac7 -->
 
@@ -2910,7 +2914,7 @@ The Spark Planner Administered Agent is shared by the Arbitrum Spark Liquidity L
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2 - Base [Core]  <!-- UUID: 9f23570b-83ac-4513-a431-6582576e8a57 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Base. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Base. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.2.1 - Default Admin Role [Core]  <!-- UUID: bfc31251-e9ad-4d87-bb1b-3c20763dfa6d -->
 
@@ -2939,7 +2943,7 @@ The Grantor is authorized to add actors to the AdministeredAgent. The grantor is
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3 - Ethereum Mainnet [Core]  <!-- UUID: 49059a7d-c818-48ee-b20c-67c218ffa5d7 -->
 
-The documents herein define the roles and permissions of the Diamond PAU Instance of the Allocation System Primitive on Ethereum Mainnet. Roles are managed by the AccessControls contract.
+The documents herein define the roles and permissions of the Spark Liquidity Layer Diamond PAU on Ethereum Mainnet. Roles are managed by the AccessControls contract.
 
 ###### A.6.1.1.1.2.6.1.2.2.1.1.5.3.1 - Default Admin Role [Core]  <!-- UUID: 6a3ed36e-869b-4609-9550-87d4a9dfc666 -->
 
@@ -7930,12 +7934,12 @@ The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: bc677cbb-3f76-480e-8027-a101141ec8c3 -->
 
-The Allocator role is held by the following entities at the corresponding addresses:
+The Allocator role is held at the following addresses:
 
 | Entity | Address |
 | --- | --- |
 | Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
-| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+| Spark | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
 
 ###### A.6.1.1.1.2.6.1.3.5.2.1.4.2 - Timelocks [Core]  <!-- UUID: b93cbb1b-486d-4129-8973-8af04ef00207 -->
 
@@ -13080,7 +13084,11 @@ The Enhanced Buyback Threshold defines the threshold over which the Enhanced Buy
 
 ###### A.6.1.1.1.3.4.2.3.1.5 - Buyback Executor [Core]  <!-- UUID: d6be588d-e76e-4413-8a3e-c1b59e5bd106 -->
 
-The Buyback Executor is the entity responsible for receiving excess SubProxy funds in USDS, purchasing SPK, and returning the SPK to the Spark SubProxy. Initially, this role will be performed by the Spark Operations Multisig.
+The Buyback Executor is the entity responsible for receiving excess SubProxy funds in USDS, purchasing SPK, and transferring the SPK to the Buyback Recipient. Initially, this role will be performed by the Spark Operations Multisig.
+
+###### A.6.1.1.1.3.4.2.3.1.6 - Buyback Recipient [Core]  <!-- UUID: 6d1a60ea-08ac-49eb-9468-cc8a0a688cfa -->
+
+The Buyback Recipient is the address that receives the SPK tokens purchased by the Buyback Executor, for disposition in accordance with [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa). Initially, this role will be performed by the Spark Operations Multisig ([A.6.1.1.1.2.1.1.3.1.1.7.2 - Spark Operations Multisig](bd810dc4-0881-4edb-aad6-8c7e98f5e6d8)) at 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC, the same address that performs the Buyback Executor role.
 
 ###### A.6.1.1.1.3.4.2.3.2 - Operational Process [Core]  <!-- UUID: dfa483c7-5adb-480e-9f82-c97cf4d0f74e -->
 
@@ -13092,7 +13100,9 @@ For the avoidance of doubt, if the Current SubProxy Value is less than or equal 
 
 Spark must include the relevant buyback transfer to the designated Buyback Executor in the next available Spark proxy Spell with a voting date scheduled on or after the twenty-second (22nd) day of the month to which the calculation relates, subject to the Prime Spell Process.
 
-In respect of each buyback transfer, the Buyback Executor must use an onchain time-weighted average price (TWAP) mechanism to purchase SPK tokens with the transferred USDS over a period of ninety (90) days beginning from the Buyback Executor’s receipt of the relevant buyback transfer. After using the transferred funds to purchase SPK, the Buyback Executor must transfer any and all SPK tokens purchased pursuant to the relevant buyback transfer to the Spark SubProxy as soon as is reasonably practicable. For the avoidance of doubt, buyback transfers executed onchain before this amendment comes into effect remain subject to the Operational Process that was in effect at the time of the buyback transfer.
+In respect of each buyback transfer, the Buyback Executor must use an onchain time-weighted average price (TWAP) mechanism to purchase SPK tokens with the transferred USDS over a period of ninety (90) days beginning from the Buyback Executor’s receipt of the relevant buyback transfer. The Buyback Executor may delegate execution of the TWAP mechanism to another address; SPK tokens purchased by that address are treated as purchased by the Buyback Executor, which remains responsible for their transfer to the Buyback Recipient. The Buyback Executor must transfer any and all SPK tokens purchased pursuant to the relevant buyback transfer to the Buyback Recipient as soon as is reasonably practicable after each purchase is executed, without waiting for the end of the TWAP period (no transfer is required where the Buyback Executor and the Buyback Recipient are the same address). The Buyback Recipient must dispose of the SPK tokens it receives in accordance with [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa).
+
+For the avoidance of doubt, buyback transfers executed onchain before September 17, 2026 remain subject to the Operational Process that was in effect at the time of the buyback transfer, except as provided in this paragraph. SPK tokens purchased on or after the first (1st) day of the calendar month preceding the month in which [A.6.1.1.1.3.4.2.5 - SPK Disposition Policy](0cf0012a-61b4-498f-83dd-da97f139f2fa) is added to the Spark Artifact, and not transferred to the Spark SubProxy before it is added, are transferred to the Buyback Recipient, regardless of when the buyback transfer that funded them was made. SPK tokens purchased via buybacks and transferred to the Spark SubProxy before the SPK Disposition Policy is added to the Spark Artifact are not Acquired SPK as defined in [A.6.1.1.1.3.4.2.5.1.1 - Acquired SPK](cc1ff531-9d6b-4421-b7f2-55c262bcbba5). Spark must burn those SPK tokens from the Spark SubProxy by calling the `burn` function of the SPK token contract in the next available Spark proxy Spell after the SPK Disposition Policy is added to the Spark Artifact, subject to the Prime Spell Process. The amount burned equals the total SPK transferred from the Buyback Executor to the Spark SubProxy under this Operational Process before the SPK Disposition Policy is added to the Spark Artifact, as shown by the Transfer events of the SPK token contract. This burn is a strategic disposition of SubProxy assets for the purposes of [A.6.1.1.1.3.4.2.2.1.1 - Target SubProxy Value Definition](3baabdcc-d715-419d-97b7-28936d4b0f95).
 
 Spark remains subject at all times to the Target SubProxy Value restriction in section [A.6.1.1.1.3.4.2.2.1.1 - Target SubProxy Value Definition](3baabdcc-d715-419d-97b7-28936d4b0f95) and the capital management obligations in section [A.6.1.1.1.3.4.2.1.2 - Operational Process](7bc96051-ce11-4e29-aa30-b535183aeaa7), including during the time between the monthly valuation of the Spark SubProxy and execution of the buyback transfer.
 
@@ -13104,7 +13114,7 @@ The current buyback policy parameters are:
 - Enhanced Buyback rate: 100%
 - Enhanced Buyback threshold: 200%
 - Buyback executor: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
-- Buyback recipient: 0x3300f198988e4C9C63F75dF86De36421f06af8c4
+- Buyback recipient: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
 
 ##### A.6.1.1.1.3.4.2.4 - SPK Contributor Vesting [Core]  <!-- UUID: 3b2d9368-7dd5-424a-b9da-b6218ffb5c55 -->
 
@@ -13129,6 +13139,72 @@ The current SPK contributor vesting parameters are:
     - Approve SPK
         - Address: `0x6Bad07722818Ceff1deAcc33280DbbFdA4939A09`
         - Amount: 1.2 billion SPK (12% of total supply)
+
+##### A.6.1.1.1.3.4.2.5 - SPK Disposition Policy [Core]  <!-- UUID: 0cf0012a-61b4-498f-83dd-da97f139f2fa -->
+
+The documents herein define Spark's policy for disposition of SPK tokens purchased in accordance with [A.6.1.1.1.3.4.2.3 - Excess SubProxy Funds Disposition Policy](6a4870fa-73f1-4d49-b7ee-d531fb59a971), including the distribution of staking rewards to holders of stSPK, the staked SPK token on Ethereum at 0xc6132FAF04627c8d05d6E759FAbB331Ef2D8F8fD.
+
+###### A.6.1.1.1.3.4.2.5.1 - Definitions [Core]  <!-- UUID: 0719f963-6f30-4567-b07d-e8d694d521e5 -->
+
+The subdocuments herein provide definitions for relevant parameters and values.
+
+###### A.6.1.1.1.3.4.2.5.1.1 - Acquired SPK [Core]  <!-- UUID: cc1ff531-9d6b-4421-b7f2-55c262bcbba5 -->
+
+Acquired SPK is the amount of SPK tokens purchased via buybacks in accordance with [A.6.1.1.1.3.4.2.3.2 - Operational Process](dfa483c7-5adb-480e-9f82-c97cf4d0f74e) during a given period.
+
+###### A.6.1.1.1.3.4.2.5.1.2 - Burn Ratio [Core]  <!-- UUID: c34721a2-d457-464b-8842-46cb0e5f68ae -->
+
+The Burn Ratio is the percentage of Acquired SPK burned by calling the `burn` function of the SPK token contract, which reduces the SPK total supply.
+
+###### A.6.1.1.1.3.4.2.5.1.3 - Staking Rewards Ratio [Core]  <!-- UUID: a5645125-2321-4748-8695-36836da83f61 -->
+
+The Staking Rewards Ratio is the percentage of Acquired SPK used for stSPK staking rewards.
+
+###### A.6.1.1.1.3.4.2.5.1.4 - Staking Rewards Infrastructure [Core]  <!-- UUID: 30ab166e-7689-45a2-9883-d53a3c520bfa -->
+
+The Staking Rewards Infrastructure is the infrastructure used for distributing stSPK staking rewards.
+
+###### A.6.1.1.1.3.4.2.5.1.5 - Rewards Manager [Core]  <!-- UUID: 471ebc6b-f44d-4014-9c4e-e93dc3a7f488 -->
+
+The Rewards Manager is the address that manages rewards distribution actions via the Staking Rewards Infrastructure.
+
+###### A.6.1.1.1.3.4.2.5.1.6 - Claim Period [Core]  <!-- UUID: 9dfaa20b-d490-4f44-b0f9-336d5b61832a -->
+
+The Claim Period is the amount of time stSPK holders have to claim staking rewards after the relevant rewards distribution period ends, after which the unclaimed rewards are forfeited and can be reclaimed by the Rewards Manager.
+
+###### A.6.1.1.1.3.4.2.5.2 - Operational Process [Core]  <!-- UUID: fa831de8-5120-41ba-ac6d-fa2ffc97f6d1 -->
+
+On the first (1st) day of each month, Spark must calculate the Acquired SPK as the sum of all SPK tokens purchased via buybacks during the preceding calendar month. A purchase counts toward the calendar month (in UTC) in which the block that includes it was produced.
+
+The amounts of Acquired SPK to be burned and distributed as staking rewards are calculated by applying the Burn Ratio and the Staking Rewards Ratio then in effect to the Acquired SPK.
+
+The Buyback Recipient must, as soon as is reasonably practicable, burn the calculated burn amount of SPK and, where the Rewards Manager is a different address, transfer the calculated staking rewards amount to the Rewards Manager.
+
+On the first (1st) day of each month, the Rewards Manager must calculate the staking rewards reclaimable in respect of the immediately preceding month. As soon as is reasonably practicable after the end of each rewards distribution period, the Rewards Manager must reclaim from the Staking Rewards Infrastructure any allocated staking rewards in respect of which the Claim Period has elapsed during that rewards distribution period.
+
+The Staking Rewards Budget for any month is the sum of the staking rewards reclaimed by the Rewards Manager under this section in respect of the immediately preceding month, any amount rolled forward to that month under this section, and the amount calculated by applying the Staking Rewards Ratio to the Acquired SPK for the immediately preceding month. Any staking rewards reclaimable in respect of the immediately preceding month that have not been reclaimed by the Rewards Manager by 12:00 UTC on the seventh (7th) calendar day of the month are excluded from the Staking Rewards Budget for that month and roll forward to the next rewards distribution period.
+
+The Rewards Manager must then initiate a rewards distribution campaign for the Staking Rewards Budget using the Staking Rewards Infrastructure. The rewards distribution period runs from 00:00 UTC on the first (1st) calendar day of the current month to 23:59:59 UTC on the last calendar day of the current month. The campaign may be initiated after the start of the rewards distribution period, in which case staking rewards still accrue from the start of that period.
+
+If the Staking Rewards Budget is below the minimum campaign size accepted by the Staking Rewards Infrastructure, the Rewards Manager must not initiate a campaign for that month, and the full budget rolls forward to the next rewards distribution period. Fees charged by the Staking Rewards Infrastructure are paid from the Staking Rewards Budget.
+
+Where a campaign is initiated, staking rewards are paid in SPK and accrue to each stSPK holder, other than an address excluded by sanctions screening applied through the Staking Rewards Infrastructure, block by block during the rewards distribution period, pro rata to the holder's balance of stSPK at each block. Accrued staking rewards become claimable once the Staking Rewards Infrastructure publishes an allocation update that includes them, and are paid when the holder claims them. The Claim Period for staking rewards accrued in a rewards distribution period starts at the end of that rewards distribution period. The Rewards Manager may correct an error in the calculation or allocation of staking rewards by adjusting a later rewards distribution campaign.
+
+For the first cycle after the SPK Disposition Policy is added to the Spark Artifact, Spark must calculate the Acquired SPK for the preceding calendar month as soon as is reasonably practicable after that date, and the first rewards distribution period runs from the time the policy is added to the Spark Artifact to 23:59:59 UTC on the last calendar day of the same month. In the first rewards distribution period, staking rewards accrue block by block pro rata to each holder's balance of stSPK, as for any other rewards distribution period.
+
+Any SPK tokens received by the Buyback Recipient or the Rewards Manager under [A.6.1.1.1.3.4.2.3.2 - Operational Process](dfa483c7-5adb-480e-9f82-c97cf4d0f74e) or this section that this section does not require to be burned, distributed as staking rewards, or rolled forward to a later rewards distribution period must be transferred to the Spark SubProxy as soon as is reasonably practicable. If the SPK Disposition Policy is removed from the Spark Artifact, the Buyback Recipient and the Rewards Manager must transfer to the Spark SubProxy, as soon as is reasonably practicable, all Acquired SPK and Staking Rewards Budget they hold that has not been burned or committed to a rewards distribution campaign. The Rewards Manager must also transfer to the Spark SubProxy any staking rewards it reclaims after that removal.
+
+For the avoidance of doubt, the requirements of this section are obligations of Spark under the Spark Artifact, owed to Spark governance. They do not create any contractual or other entitlement of any stSPK holder or any other person to staking rewards. A holder's eligibility for or receipt of staking rewards in any rewards distribution period does not create an entitlement to staking rewards in any later rewards distribution period, and staking rewards made available to one holder do not create an entitlement for any other holder. Staking rewards not claimed within the Claim Period are irrevocably forfeited.
+
+###### A.6.1.1.1.3.4.2.5.3 - Parameters [Core]  <!-- UUID: 89435975-132c-468f-8072-64f5ad8d5059 -->
+
+The current SPK disposition policy parameters are:
+
+- Burn ratio: 30%
+- Staking rewards ratio: 70%
+- Staking rewards infrastructure: Merkl
+- Rewards manager: 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC
+- Claim period: 300 days
 
 ### A.6.1.1.1.3.5 - Spark Savings Configuration [Core]  <!-- UUID: 9b4ce799-3baa-42e8-a742-7e8deb377dfc -->
 
