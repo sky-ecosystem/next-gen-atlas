@@ -14214,8 +14214,8 @@ The aggregate CCTP rate limit parameter is:
 
 The CCTP To X Layer rate limit parameters are:
 
-- `maxAmount`: 10,000,000 USDC
-- `slope`: 250,000,000 USDC per day
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 500,000,000 USDC per day
 
 ###### A.6.1.1.1.3.5.4.1.2.5.3 - sUSDC Deposit Rate Limit [Core]  <!-- UUID: 0994224d-171f-463d-99f7-7db0abded6bc -->
 
