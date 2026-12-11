@@ -1470,6 +1470,10 @@ The X Layer Instances Directory of the Morpho Protocol with `Active` Status are 
 
 This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.1 - X Layer - Spark-curated Morpho USDC Vault Instance Configuration Document](589bf64d-ace2-4b42-b399-75d52dd31099).
 
+###### A.6.1.1.1.2.6.1.1.2.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document Location [Core]  <!-- UUID: 3eba3346-97a7-4ffc-b035-2f9d9ad00058 -->
+
+This Instance's associated Instance Configuration Document is located at [A.6.1.1.1.2.6.1.3.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document](48dffa63-641d-4da0-b186-62515cb56d79).
+
 ###### A.6.1.1.1.2.6.1.1.3 - Completed Instances Directory [Core]  <!-- UUID: 1df4d054-4443-4c64-b34b-c9fce456276b -->
 
 This document contains a Directory of all Instances of the Allocation System Primitive with Instance status of `Completed`.
@@ -7998,6 +8002,175 @@ The following functions have a timelock delay of 0 hours (no delay):
 Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDC:
 
 - `setMaxExchangeRate(MORPHO_VAULT_USDC, 1e18, 3e6)`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2 - X Layer - Spark-curated Morpho USDT0 Vault Instance Configuration Document [Core]  <!-- UUID: 48dffa63-641d-4da0-b186-62515cb56d79 -->
+
+The documents herein contain the Instance Configuration Document for the Spark-curated Morpho USDT0 Vault Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.1 - RRC Framework Full Implementation [Core]  <!-- UUID: e4b56c56-63f2-4930-bfc4-61136fd767f1 -->
+
+**`Pending`**
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2 - Parameters [Core]  <!-- UUID: ba2c37b9-997c-4f65-93f2-d209bb816804 -->
+
+The documents herein define the parameters of the Spark-curated Morpho USDT0 Vault Instance of the Allocation System Primitive.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1 - Instance Identifiers [Core]  <!-- UUID: b27242c1-b2a4-4c0a-b00e-ff35ab1b336f -->
+
+The documents herein define the Instance identifiers.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.1 - Network [Core]  <!-- UUID: e679a266-6219-40cc-9d52-ef07753f272e -->
+
+X Layer
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.2 - Target Protocol [Core]  <!-- UUID: 2f5420e0-0b1f-4159-ad7d-d2e37ffe8760 -->
+
+Morpho Vaults V2
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.3 - Asset Supplied By Spark Savings USDT ALM Proxy [Core]  <!-- UUID: cda977ee-f008-4ecf-b4b4-ac463c5dc043 -->
+
+USDT0
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.1.4 - Token [Core]  <!-- UUID: a35ae104-ea04-4891-931e-69cdb969786c -->
+
+sparkUSDT0bc
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2 - Contract Addresses [Core]  <!-- UUID: fb5afe8b-18e4-4706-b6d7-0c2f25f0bec8 -->
+
+The documents herein define the Instance contract addresses.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2.1 - Token Address [Core]  <!-- UUID: 43dffe2f-d262-47a3-8732-e6b26c2e0d28 -->
+
+`0x30382798803c8911828c6c08d62b03267ED5Cfce`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: 297a1343-66fc-4cab-bf89-296b474b35b5 -->
+
+`0x779Ded0c9e1022225f8E0630b35a9b54bE713736`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3 - Rate Limit IDs [Core]  <!-- UUID: 71ae2254-3273-48c7-bebe-50ed91964901 -->
+
+The specific `RateLimitID`(s) for this conduit’s inflow and outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3.1 - Inflow Rate Limit ID [Core]  <!-- UUID: c0fee28e-487f-4aaf-b645-8bd0f0f1b0ac -->
+
+The inflow RateLimitID is: `0xb81408acfc6c12e3e71e520ce9b3e8f0426346f49c82defcc24c8410afc8d9f1`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.3.2 - Outflow Rate Limit ID [Core]  <!-- UUID: 7a7f9c52-d9d1-4b9d-bfff-4fd5e16678ca -->
+
+The outflow RateLimitID is: `0x7bf7f68a8ac2f54dfce5f927ccb37fb51fa0d5be0004ce2fbb33e9246f59ff32`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4 - Rate Limits [Core]  <!-- UUID: 6d90ab70-7170-4c52-aab2-f5aff5b27428 -->
+
+The current `maxAmount` and `slope` for this conduit's inflow/outflow are defined in the subdocuments herein.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4.1 - Inflow Rate Limit [Core]  <!-- UUID: 21aa4ca1-70fe-412e-903f-e42a04137931 -->
+
+The inflow rate limit parameters are:
+
+- `maxAmount`: 10,000,000 USDT0
+- `slope`: 100,000,000 USDT0 per day
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.4.2 - Outflow Rate Limit [Core]  <!-- UUID: 4559b9c4-68cd-42b7-8662-d2f57b750c1d -->
+
+The outflow rate limit parameter is:
+
+- `maxAmount`: Unlimited
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.2.5 - Off-chain Operational Parameters [Core]  <!-- UUID: d77f594b-1d25-44aa-a5aa-2fcc3cf94436 -->
+
+The documents herein contain specific off-chain parameters for this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.3 - Instance-specific Operational Processes [Core]  <!-- UUID: 7461f1ed-4a17-4632-9cba-5a9469c002c0 -->
+
+The documents herein contain operational procedures or monitoring requirements unique to this Instance that deviate from or otherwise supplement the general Spark Liquidity Layer processes.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4 - Instance-specific Operational Parameters [Core]  <!-- UUID: 2a750837-5cfe-4675-b4f7-ee0ebd68455a -->
+
+The documents herein contain operational parameters or configuration details unique to this Instance.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1 - Contract Addresses [Core]  <!-- UUID: 81cc8774-98cf-4c7c-87c6-4f1c1a3624c0 -->
+
+The documents herein define the Instance role holders.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.1 - Curator Role Address [Core]  <!-- UUID: e51338c8-e8d2-4459-ac92-cd3d456c8024 -->
+
+The Curator role is held jointly by Soter Labs and Spark through the Curator Multisig at `0x0f963A8A8c01042B69054e787E5763ABbB0646A3`.
+
+The co-curator Safe addresses are:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xAB5710211458FC8d7E0Be628202F47DdbD3F38Eb` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.2 - Sentinel Role Addresses [Core]  <!-- UUID: e68d08e3-bd4e-41a3-b02d-0b0c0a539097 -->
+
+The Sentinel roles are held at the following addresses:
+
+| Entity | Address |
+| --- | --- |
+| Operational GovOps Soter Labs | `0xf5748bBeFa17505b2F7222B23ae11584932C908B` |
+| Spark | `0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.3 - Owner Role Address [Core]  <!-- UUID: 9e3259cb-c6d3-4ad5-b990-4af3dda9c54d -->
+
+The Owner role is held by the X Layer Spark Executor at `0xCF5af6F53ceC74B791cb4182aC778ca9CD323510`.
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.1.4 - Allocator Role Addresses [Core]  <!-- UUID: de8dd6e1-2064-4e4b-b94e-013a7884a47e -->
+
+The Allocator role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Spark | `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` |
+| X Layer ALM Proxy Freezable | `0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94` |
+| spUSDC PAU Administered Agent | `0x79b4055Eda153f739B5EA63C9B647c1a095059f5` |
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2 - Timelocks [Core]  <!-- UUID: 45ff943d-fd52-4f13-a3ef-357a6e771b3d -->
+
+The vault timelocks for this Instance are defined in the subdocuments herein, following [A.2.2.10.1.1.1.3.3.1 - Vault Timelock Requirements](14aba6cb-eb34-4780-84c1-908666835569).
+
+The following vault functions are intended to be permanently abdicated:
+
+- `setAdapterRegistry`
+- `setReceiveSharesGate`
+- `setSendSharesGate`
+- `setReceiveAssetsGate`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.1 - Seven-Day Timelocks [Core]  <!-- UUID: 80b9e991-1c02-4d9c-ae62-8fc27b4524cb -->
+
+The following functions have a timelock delay of 168 hours (7 days):
+
+- `addAdapter`
+- `removeAdapter`
+- `increaseAbsoluteCap`
+- `increaseRelativeCap`
+- `setSendAssetsGate`
+- `increaseTimelock`
+- `abdicate`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.2 - Three-Day Timelocks [Core]  <!-- UUID: e901d081-42ed-4558-b262-01185c15d52c -->
+
+The following functions have a timelock delay of 72 hours (3 days):
+
+- `setPerformanceFee`
+- `setManagementFee`
+- `setPerformanceFeeRecipient`
+- `setManagementFeeRecipient`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.2.3 - Functions Without A Timelock [Core]  <!-- UUID: 0e6cb99a-6ab9-41d7-b098-d9db640e244f -->
+
+The following functions have a timelock delay of 0 hours (no delay):
+
+- `setIsAllocator`
+- `setForceDeallocatePenalty`
+- `decreaseTimelock`
+
+###### A.6.1.1.1.2.6.1.3.5.2.2.4.3 - Max Exchange Rate [Core]  <!-- UUID: 2b1f00f3-58bb-4771-97a5-d84c5a439c43 -->
+
+Controllers now have protections that require a `maxExchangeRate` to be set for deposits. The following ensures 1 share can represent at most 3 USDT0:
+
+- `setMaxExchangeRate(MORPHO_VAULT_USDT0, 1e18, 3e6)`
 
 ##### A.6.1.1.1.2.6.1.4 - Completed Instances [Core]  <!-- UUID: ed8c3394-ee05-496c-8dd6-4d5275d2ed1f -->
 
