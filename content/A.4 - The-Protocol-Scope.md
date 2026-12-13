@@ -794,7 +794,7 @@ In deciding whether and when to make manual changes, the signers of the Operator
 
 - the recommended values displayed in the stUSDS Dashboard;
 - the materiality of the change;
-- the occurrence of weekends and holidays, including Calendar Exceptions to the Monthly Governance Cycle (see [A.1.12.1 - Calendar Exceptions](6c0810e2-390d-4efb-8b31-f36a7f6e1a05)); and
+- the occurrence of weekends and holidays, including Calendar Exceptions to the Monthly Governance Cycle (see [A.1.11.1 - Calendar Exceptions](6c0810e2-390d-4efb-8b31-f36a7f6e1a05)); and
 - such other factors as the signers of the Operator Multisig and the Core Council Risk Advisor deem relevant.
 
 ###### A.4.4.1.3.8.5.2.3 - Review By Core Facilitator And Core Council Risk Advisor [Core]  <!-- UUID: 7318d160-e182-4276-bdf9-7dfc86ca77a5 -->
@@ -977,7 +977,7 @@ The SubProxyMethods contract does not itself restrict which destination is speci
 
 ##### A.4.6.2.1.3 - Execution [Core]  <!-- UUID: 60000393-7e7c-4aa4-928c-30a1a562fa77 -->
 
-A call to the SubProxyMethods contract is included in the Sky Core Spell and executed as specified in [A.1.10.2.4.13 - Spell Execution Process And Retro (Step 13)](761cd866-17a9-47f5-8ae6-ab1788371be1).
+A call to the SubProxyMethods contract is included in the Sky Core Spell and executed as specified in [A.1.9.2.4.13 - Spell Execution Process And Retro (Step 13)](761cd866-17a9-47f5-8ae6-ab1788371be1).
 
 Unlike a standard Agent Spell, it is not executed or whitelisted through the Agent's StarGuard contract.
 

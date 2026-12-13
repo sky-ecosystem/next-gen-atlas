@@ -88,7 +88,7 @@ _"_Founder Access" gives the Founder of an Agent the ability to freely edit the 
 
 ###### A.2.2.1.1.3.2.1 - Short Term Suspension of “Founder Access” [Core]  <!-- UUID: 5dd07957-8e5b-4694-a0ba-a8aa88863552 -->
 
-In the short term, "Founder Access" will not be operational. Instead, if a Prime Founder wishes to edit their Scaffold Artifact, they must use the customary Atlas Edit Proposal processes specified in the Sky Core Atlas at [A.1.11.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32) or [A.1.12.2 - Atlas Edit Monthly Cycle](d2cbddd2-58ef-4311-a71d-d2c340364cb5).
+In the short term, "Founder Access" will not be operational. Instead, if a Prime Founder wishes to edit their Scaffold Artifact, they must use the customary Atlas Edit Proposal processes specified in the Sky Core Atlas at [A.1.10.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32) or [A.1.11.2 - Atlas Edit Monthly Cycle](d2cbddd2-58ef-4311-a71d-d2c340364cb5).
 
 ###### A.2.2.1.1.3.3 - Founder Invokes Agent Creation Primitive [Core]  <!-- UUID: d0b283e9-dac1-49c6-8dd7-b061c7a87335 -->
 
@@ -132,7 +132,7 @@ The Agent must reach an understanding with an Operational Executor Agent that wi
 
 ##### A.2.2.1.1.13 - Core GovOps Validates Executor Accord Primitive Inputs [Core]  <!-- UUID: c1ff42c9-1ffc-46f0-9dac-da54eb4eb042 -->
 
-CoreGovOps reviews the inputs to the Executor Accord Primitive to ensure that there is a valid Executor Accord with an Executor Agent and that the terms of the Executor Accord are reasonably specific. Upon successful validation, the Executor Accord Primitive is considered successfully Invoked and the Artifact is upgraded to include the Executor Accord. Now that the Agent has a documented relationship with an Executor Agent, Core GovOps will no longer perform validation of the Agent’s Primitive inputs. Instead, Operational GovOps associated with the Executor Agent specified in the Executor Accord will carry out certain operational tasks on behalf of the Prime Agent see [A.1.14.3.4 - Agent Role Delineation](fdf32ca5-5e2e-481e-9047-4d1599547216).
+CoreGovOps reviews the inputs to the Executor Accord Primitive to ensure that there is a valid Executor Accord with an Executor Agent and that the terms of the Executor Accord are reasonably specific. Upon successful validation, the Executor Accord Primitive is considered successfully Invoked and the Artifact is upgraded to include the Executor Accord. Now that the Agent has a documented relationship with an Executor Agent, Core GovOps will no longer perform validation of the Agent’s Primitive inputs. Instead, Operational GovOps associated with the Executor Agent specified in the Executor Accord will carry out certain operational tasks on behalf of the Prime Agent see [A.1.13.3.4 - Agent Role Delineation](fdf32ca5-5e2e-481e-9047-4d1599547216).
 
 ##### A.2.2.1.1.14 - Agent Invokes Root Edit Primitive [Core]  <!-- UUID: 63f85a1a-da2d-4828-ae32-da56f46d500d -->
 
@@ -196,7 +196,7 @@ Once Activated, the Agent Creation, Prime / Executor Transformation, and Agent T
 
 ###### A.2.2.1.2.4.2.1.2 - Prohibition On Deactivating Executor Accord And Root Edit Primitives [Core]  <!-- UUID: a4797404-1015-4cd5-a2ea-bc1a2699b575 -->
 
-To maintain recognized operational status within the ecosystem, Agents must have active Executor Accord and Root Edit Primitives at all times. Once Globally Activated, these Primitives cannot be deactivated, as doing so renders the Agent unable to operate or make further changes to its Artifact. Should an Agent seek to wind down, rather than deactivating these Primitives, it must follow the approved termination process defined in [A.1.14.5 - Agent Termination Protocol](fe833d0e-8451-45e0-84a5-229d6ec964a8).
+To maintain recognized operational status within the ecosystem, Agents must have active Executor Accord and Root Edit Primitives at all times. Once Globally Activated, these Primitives cannot be deactivated, as doing so renders the Agent unable to operate or make further changes to its Artifact. Should an Agent seek to wind down, rather than deactivating these Primitives, it must follow the approved termination process defined in [A.1.13.5 - Agent Termination Protocol](fe833d0e-8451-45e0-84a5-229d6ec964a8).
 
 ###### A.2.2.1.2.4.2.1.3 - Prohibition On Deactivating Upkeep Rebate Primitive [Core]  <!-- UUID: 85121142-aa54-4957-b0e1-8f4294512c7e -->
 
@@ -236,7 +236,7 @@ The instance Status of `Completed` indicates that an Instance of a Primitive has
 
 ##### A.2.2.1.3.3 - Changing Primitive Instance Status [Core]  <!-- UUID: 263f3b28-9cd4-4ba2-b8e5-152c2ce0c050 -->
 
-A Prime Agent that has a Globally Active Primitive may freely create (assuming the Primitive was properly Invoked), suspend, archive, or update individual instances of that Primitive, subject to the rules defined in the Agent Artifact and the Sky Core Atlas. For example, the Agent may run multiple Integration Boost instances in parallel (each with its own markets and configurations), toggling them on or off as needed, without affecting the underlying Integration Boost Primitive’s Global Activation Status. Changing a Primitive’s Instance-Level Status can be effected through the governance process defined in the Root Edit Primitive, or through an appropriately configured Omni Document. See [A.1.14.2.7.2 - Omni Document Process](26ec6b08-8187-44b4-abb3-aee3868161a4).
+A Prime Agent that has a Globally Active Primitive may freely create (assuming the Primitive was properly Invoked), suspend, archive, or update individual instances of that Primitive, subject to the rules defined in the Agent Artifact and the Sky Core Atlas. For example, the Agent may run multiple Integration Boost instances in parallel (each with its own markets and configurations), toggling them on or off as needed, without affecting the underlying Integration Boost Primitive’s Global Activation Status. Changing a Primitive’s Instance-Level Status can be effected through the governance process defined in the Root Edit Primitive, or through an appropriately configured Omni Document. See [A.1.13.2.7.2 - Omni Document Process](26ec6b08-8187-44b4-abb3-aee3868161a4).
 
 #### A.2.2.1.4 - Invocation of Primitive Instance [Core]  <!-- UUID: da763556-c316-431d-b57e-cc4df5a52fb8 -->
 
@@ -780,7 +780,7 @@ The documents herein define the process for setting up an Instance of the Root E
 
 ###### A.2.2.6.2.1.1.1 - Agent Inputs [Core]  <!-- UUID: 131380cc-df22-4862-a275-49e6a7302cf8 -->
 
-The Agent must specify the process by which Root Edits occur. See [A.1.14.2.7 - Artifact Edit Processes](2be8d2f0-bf02-4aa1-ad37-afb7a811a3b8).
+The Agent must specify the process by which Root Edits occur. See [A.1.13.2.7 - Artifact Edit Processes](2be8d2f0-bf02-4aa1-ad37-afb7a811a3b8).
 
 ###### A.2.2.6.2.1.1.2 - Validation [Core]  <!-- UUID: 2a466974-af55-4d3f-84a5-7ac840ffb620 -->
 
@@ -856,7 +856,7 @@ The Root Edit Primitive must specify any exceptions to the general process, such
 
 ###### A.2.2.6.2.2.2.8.1 - Agent Termination Process [Core]  <!-- UUID: 82f9f4b9-76db-4ad7-94af-200ffe7c3b75 -->
 
-The Agent Termination Process, as specified in [A.1.14.5 - Agent Termination Protocol](fe833d0e-8451-45e0-84a5-229d6ec964a8), deviates from the general Artifact Edit Process and follows the special voting process specified in the documents herein.
+The Agent Termination Process, as specified in [A.1.13.5 - Agent Termination Protocol](fe833d0e-8451-45e0-84a5-229d6ec964a8), deviates from the general Artifact Edit Process and follows the special voting process specified in the documents herein.
 
 ###### A.2.2.6.2.2.2.8.1.1 - Voting Period [Core]  <!-- UUID: 02fb768f-d21e-4c00-baf4-3bc9ac999269 -->
 
@@ -884,11 +884,11 @@ In the short term, usage of the Root Edit Primitive by Prime Agents will be limi
 
 ###### A.2.2.6.2.3.1 - Limitations On Usage Of Root Edit Primitive Prior To Independent Governance [Core]  <!-- UUID: 8c15762a-ea7e-4c6d-9089-60d30c219c0f -->
 
-Until a Prime Agent has [A.0.1.1.57 - Independent Governance](6e1c1d71-7f57-4842-9767-7de8f27a532a), the Root Edit Primitive will not be operational. Instead, if a Prime Agent wishes to edit its Agent Artifact, it must use the customary Atlas Edit Proposal processes specified in the Sky Core Atlas at [A.1.11.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32) or [A.1.12.2 - Atlas Edit Monthly Cycle](d2cbddd2-58ef-4311-a71d-d2c340364cb5). The process for Prime Agents to use the Atlas Edit Proposal process is further specified in [A.2.2.6.2.3.2 - Atlas Edit Proposal Process For Prime Agents](364e52eb-4529-46a9-9852-edaaab88baeb).
+Until a Prime Agent has [A.0.1.1.56 - Independent Governance](6e1c1d71-7f57-4842-9767-7de8f27a532a), the Root Edit Primitive will not be operational. Instead, if a Prime Agent wishes to edit its Agent Artifact, it must use the customary Atlas Edit Proposal processes specified in the Sky Core Atlas at [A.1.10.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32) or [A.1.11.2 - Atlas Edit Monthly Cycle](d2cbddd2-58ef-4311-a71d-d2c340364cb5). The process for Prime Agents to use the Atlas Edit Proposal process is further specified in [A.2.2.6.2.3.2 - Atlas Edit Proposal Process For Prime Agents](364e52eb-4529-46a9-9852-edaaab88baeb).
 
 ###### A.2.2.6.2.3.2 - Atlas Edit Proposal Process For Prime Agents [Core]  <!-- UUID: 364e52eb-4529-46a9-9852-edaaab88baeb -->
 
-Prime Agents that do not have an operational Root Edit Primitive must work with Core GovOps to use the Atlas Edit Weekly Cycle (see [A.1.11.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32)) process to update their Agent Artifacts, as specified in the documents herein.
+Prime Agents that do not have an operational Root Edit Primitive must work with Core GovOps to use the Atlas Edit Weekly Cycle (see [A.1.10.2 - Atlas Edit Weekly Cycle](14e99d92-71fc-44d9-9dbf-933bce2e1b32)) process to update their Agent Artifacts, as specified in the documents herein.
 
 ###### A.2.2.6.2.3.2.1 - Prime Agent Submits Draft Proposal To Core GovOps [Core]  <!-- UUID: 461272f0-e9ae-43df-9571-4be49a2286c7 -->
 
@@ -1123,6 +1123,10 @@ The following Prime Agents are allocated reserved ranges of Reward Codes for use
 ###### A.2.2.9.1.2.1.2 - Distribution Reward Rate [Core]  <!-- UUID: 57384c49-e499-4c69-b22c-8e1f1dd34759 -->
 
 The Distribution Reward rate is set at 0.2%. The Distribution Reward rate is annualized on all USDS and sUSDS balances associated with the relevant Reward Code.
+
+###### A.2.2.9.1.2.1.2.1 - Boosted Distribution Reward Rate [Core]  <!-- UUID: 1d9219cb-9359-40de-96a0-ac60a8174c63 -->
+
+From January 1, 2026 through July 8, 2026, the Distribution Reward rate was 0.5%: the 0.2% Distribution Reward rate plus an additional 0.3% Boosted Distribution Reward rate, annualized on USDS and sUSDS balances associated with the relevant Reward Code. The additional 0.3% did not apply to USDS and sUSDS balances held by Prime Agents themselves.
 
 ###### A.2.2.9.1.2.1.3 - Rewards Distribution [Core]  <!-- UUID: 8dfabd92-aabc-4605-9ca5-d10f413203dc -->
 
@@ -3321,7 +3325,7 @@ The Beacon (`Beacon`) is the registry that whitelists the Facets approved for us
 
 ###### A.2.2.10.1.1.1.2.3.1.2 - Facets [Core]  <!-- UUID: b7c73a0c-456d-4e75-93ac-8eec185ece31 -->
 
-The documents herein define the Facets approved, or to be approved, on the Beacon for use by Diamond PAUs on Ethereum Mainnet. Each Facet is shared across all such Diamond PAUs. The set of approved Facets is maintained by Sky Governance.
+The documents herein define the Facets approved on the Beacon for use by Diamond PAUs on Ethereum Mainnet. Each Facet is shared across all such Diamond PAUs. The set of approved Facets is maintained by Sky Governance.
 
 Each Facet's subdocuments include its highest production rate limit: the highest `maxAmount` and `slope` that any rate limit for that Facet has had in production. This is a historical limit, not any Instance's currently configured rate limit. It documents a Facet's operational track record, as precedent when evaluating a new Instance's proposed rate limits for that Facet.
 
@@ -3582,7 +3586,7 @@ Further details will be specified in a future iteration of the Atlas.
 
 ###### A.2.2.10.1.1.1.2.3.1.2.28 - Swap Asset Facet [Core]  <!-- UUID: 768c5e08-f749-41ac-b96a-a67bb87cd90d -->
 
-The Swap Asset Facet (`SwapAssetFacet`) swaps one asset for another between the ALM Proxies of two Diamond PAUs, at a one for one rate adjusted for token decimals, with a Rate Limit on each side of the swap. Its address on Ethereum Mainnet is `0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79`. The Swap Asset Facet will be approved on the Beacon in a future Executive Vote.
+The Swap Asset Facet (`SwapAssetFacet`) swaps one asset for another between the ALM Proxies of two Diamond PAUs, at a one for one rate adjusted for token decimals, with a Rate Limit on each side of the swap. Its address on Ethereum Mainnet is `0x68A6f3b1d189d00A226A8C710B45a4bb93A74B79`.
 
 ###### A.2.2.10.1.1.1.2.3.1.2.28.1 - Highest Production Rate Limit For Swap Asset Facet [Core]  <!-- UUID: 5555f221-a8c2-426e-89bc-454f5fcd0765 -->
 
@@ -3610,7 +3614,7 @@ The Timelock (`PAS_TIMELOCK`) is the contract that delays certain changes to Bea
 
 ###### A.2.2.10.1.1.1.2.3.1.8 - PASMom [Core]  <!-- UUID: 781172a1-e2b2-4c7b-852a-3f8e89fec8ca -->
 
-The PASMom (`PAS_MOM`) is the contract that lets Sky Governance bypass the GSM Pause Delay to halt Configurator operations or pause the Timelock in an emergency, as specified in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71) and [A.2.2.10.1.1.1.2.4.1.3.6 - PASMom](88e11076-5fe1-42a5-b2ba-bdb1bc929ec8). Its address on Ethereum Mainnet is `0xD44B8d01D5207aA792C666d0A712A1A161CD6171`.
+The PASMom (`PAS_MOM`) is the contract that lets Sky Governance bypass the GSM Pause Delay to halt Configurator operations or pause the Timelock in an emergency, as specified in [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71) and [A.2.2.10.1.1.1.2.4.1.3.6 - PASMom](88e11076-5fe1-42a5-b2ba-bdb1bc929ec8). Its address on Ethereum Mainnet is `0xD44B8d01D5207aA792C666d0A712A1A161CD6171`.
 
 ###### A.2.2.10.1.1.1.2.3.1.9 - Earlier Factory Deployments [Core]  <!-- UUID: 486b6175-b99b-4de2-b629-9b0787ab16c3 -->
 
@@ -3727,7 +3731,7 @@ The PAS consists of the following contracts:
 - Timelock: delays certain Core Council Multisig changes to BeamState's registries and bounds before they take effect.
 - PASMom: the PAS's emergency stop-and-pause switch, deployed on Ethereum Mainnet only.
 
-BeamState, the Configurator, and the Timelock are each deployed independently per chain. A Diamond PAU on a given chain is governed by that chain's own PAS deployment, with its own Timelock and registries, overseen by that chain's deployment of the Core Council Multisig. Each chain's PAS deployment is defined in the subdocuments herein. For the emergency path itself, see [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
+BeamState, the Configurator, and the Timelock are each deployed independently per chain. A Diamond PAU on a given chain is governed by that chain's own PAS deployment, with its own Timelock and registries, overseen by that chain's deployment of the Core Council Multisig. Each chain's PAS deployment is defined in the subdocuments herein. For the emergency path itself, see [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
 
 ###### A.2.2.10.1.1.1.2.4.1 - Ethereum Mainnet [Core]  <!-- UUID: 9138461b-bff3-4c2e-8051-6e2f0401dc8a -->
 
@@ -3796,14 +3800,14 @@ The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Osero Diamond PAU `Acces
 
 ###### A.2.2.10.1.1.1.2.4.1.2.3 - Test NFAT Facility Diamond PAU [Core]  <!-- UUID: f61cfbba-2d0a-4c61-ae25-0bfc8ccd38da -->
 
-The Configurator will be granted `DEFAULT_ADMIN_ROLE` on the Test NFAT Facility Diamond PAU `AccessControls` and `RateLimits` contracts in the December 3, 2026 Executive Vote. The Test NFAT Facility Diamond PAU `RateLimits` contract and Controller will be paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU](86f5b102-1029-4980-91f2-dbfc5bf8d2ae) in the December 3, 2026 Executive Vote. The bounds within which cBEAMs may adjust rate limits on the Test NFAT Facility Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Test NFAT Facility Diamond PAU `AccessControls` and `RateLimits` contracts. The Test NFAT Facility Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU](86f5b102-1029-4980-91f2-dbfc5bf8d2ae). The bounds within which cBEAMs may adjust rate limits on the Test NFAT Facility Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
 
 ###### A.2.2.10.1.1.1.2.4.1.2.4 - Spark Diamond PAU [Core]  <!-- UUID: d4f794f0-667c-4d44-ae21-9e28854877ad -->
 
-The Configurator will be granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts in the December 3, 2026 Executive Vote. The Spark Diamond PAU `RateLimits` contract and Controller will be paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU](1e9b4e92-8097-4383-ae54-a7f22f4a114b) in the December 3, 2026 Executive Vote. The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
+The Configurator is granted `DEFAULT_ADMIN_ROLE` on the Spark Diamond PAU `AccessControls` and `RateLimits` contracts. The Spark Diamond PAU `RateLimits` contract and Controller are paired to the Operator specified in [A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU](1e9b4e92-8097-4383-ae54-a7f22f4a114b). The bounds within which cBEAMs may adjust rate limits on the Spark Diamond PAU `RateLimits` are:
 
 - `hop`: as specified in [A.2.2.10.1.1.1.2.4.1.1.1.2 - Hop Default Value](f86fe54a-9770-41ad-8ad2-7c58090224ce)
 - `maxChange`: as specified in [A.2.2.10.1.1.1.2.4.1.1.2.2 - Max Change Default Value](0414677e-d79e-4d84-b0aa-209f0fa3ffe3)
@@ -3814,7 +3818,7 @@ BeamState holds the registries and bounds that govern the PAS: which `RateLimits
 
 ###### A.2.2.10.1.1.1.2.4.1.3.1 - Core Council Multisig [Core]  <!-- UUID: 666cf6b3-6d7a-40f7-99fb-b6e2e4375754 -->
 
-The Core Council Multisig (`coreCouncil`) can call any of BeamState's immediate functions directly, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.3.4 - Immediate Function Calls](2c82cfd0-7a9a-464f-844d-ebc43b31c2a6), including halting Configurator operations as an emergency action. Sky Governance can independently halt Configurator operations or pause the Timelock through the PASMom contract, as specified in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71) and [A.2.2.10.1.1.1.2.4.1.3.6 - PASMom](88e11076-5fe1-42a5-b2ba-bdb1bc929ec8).
+The Core Council Multisig (`coreCouncil`) can call any of BeamState's immediate functions directly, without a Spell, as specified in [A.2.2.10.1.1.1.2.4.1.3.4 - Immediate Function Calls](2c82cfd0-7a9a-464f-844d-ebc43b31c2a6), including halting Configurator operations as an emergency action. Sky Governance can independently halt Configurator operations or pause the Timelock through the PASMom contract, as specified in [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71) and [A.2.2.10.1.1.1.2.4.1.3.6 - PASMom](88e11076-5fe1-42a5-b2ba-bdb1bc929ec8).
 
 The Core Council Multisig proposes and can cancel changes to BeamState's delayed registries and bounds on the Timelock, as specified in [A.2.2.10.1.1.1.2.4.1.3.3 - Delayed Function Calls](4a388764-7469-4efb-84f0-6b91278428fb). The Core Council Multisig also proposes restarting Configurator operations, as specified in [A.2.2.10.1.1.1.2.4.1.3.5 - Restart After Halt](e049feea-5af3-4a8d-8766-36e348fd5d7b). Once the minimum delay has passed, any address may execute the proposed change, as specified in [A.2.2.10.1.1.1.2.4.1.3.2 - Timelock](a824d088-be58-4163-b382-54a95a728103); proposing, canceling, and executing are all blocked while the Timelock is paused.
 
@@ -3889,7 +3893,7 @@ The `start()` function sets BeamState's `stopped` flag to false, restoring Confi
 
 ###### A.2.2.10.1.1.1.2.4.1.3.4 - Immediate Function Calls [Core]  <!-- UUID: 2c82cfd0-7a9a-464f-844d-ebc43b31c2a6 -->
 
-The documents herein define the changes to the PAS registries and bounds called directly by the Core Council Multisig, taking effect immediately, with no delay. `stop()` can also be triggered independently by PASMom, as specified in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
+The documents herein define the changes to the PAS registries and bounds called directly by the Core Council Multisig, taking effect immediately, with no delay. `stop()` can also be triggered independently by PASMom, as specified in [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
 
 ###### A.2.2.10.1.1.1.2.4.1.3.4.1 - Del Rate Limits Function Call [Core]  <!-- UUID: b6693635-4fc9-4a91-9c39-1cc075da506c -->
 
@@ -3935,11 +3939,11 @@ The `stop()` function sets BeamState's `stopped` flag to true, halting Configura
 
 Restarting Configurator operations after a halt is done via BeamState's `start()` function, as specified in [A.2.2.10.1.1.1.2.4.1.3.3.8 - Start Function Call](032164e4-cf66-4e79-bb8c-18f095a1cdef). `start()` is proposed by the Core Council Multisig, as specified in [A.2.2.10.1.1.1.2.4.1.3.1 - Core Council Multisig](666cf6b3-6d7a-40f7-99fb-b6e2e4375754), and takes effect only after a minimum delay has passed since being proposed. While the Timelock is paused, `start()` cannot take effect this way; restarting instead requires an Executive Vote, without requiring a prior Governance Poll, as specified in [A.2.2.10.1.1.1.2.4.1.5 - Transitional Measures](d5240aa5-72c1-4f92-b22c-7a80a35d733c).
 
-Unpausing the Timelock does not route through this minimum delay, since it is gated by the Timelock's own access control rather than BeamState's role system. This holds regardless of how the Timelock came to be paused, and requires an Executive Vote, without requiring a prior Governance Poll — the same process specified for reversing PASMom's `pause()` in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
+Unpausing the Timelock does not route through this minimum delay, since it is gated by the Timelock's own access control rather than BeamState's role system. This holds regardless of how the Timelock came to be paused, and requires an Executive Vote, without requiring a prior Governance Poll — the same process specified for reversing PASMom's `pause()` in [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71).
 
 ###### A.2.2.10.1.1.1.2.4.1.3.6 - PASMom [Core]  <!-- UUID: 88e11076-5fe1-42a5-b2ba-bdb1bc929ec8 -->
 
-PASMom is a ward on BeamState and holds the Timelock's `PAUSER_ROLE`, as specified in [A.2.2.10.1.1.1.2.4.1.3.2 - Timelock](a824d088-be58-4163-b382-54a95a728103). Through these, Sky Governance can independently halt Configurator operations or pause the Timelock, bypassing the GSM Pause Delay, as specified in [A.1.10.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71). Its address is specified in [A.2.2.10.1.1.1.2.3.1.8 - PASMom](781172a1-e2b2-4c7b-852a-3f8e89fec8ca).
+PASMom is a ward on BeamState and holds the Timelock's `PAUSER_ROLE`, as specified in [A.2.2.10.1.1.1.2.4.1.3.2 - Timelock](a824d088-be58-4163-b382-54a95a728103). Through these, Sky Governance can independently halt Configurator operations or pause the Timelock, bypassing the GSM Pause Delay, as specified in [A.1.9.3.2.13 - PASMom Exception](2171fb2b-de83-44f2-92bf-26b59a1e8c71). Its address is specified in [A.2.2.10.1.1.1.2.3.1.8 - PASMom](781172a1-e2b2-4c7b-852a-3f8e89fec8ca).
 
 ###### A.2.2.10.1.1.1.2.4.1.4 - Configurator [Core]  <!-- UUID: 45840a10-6c7c-453a-8218-4ab4d705012d -->
 
@@ -4015,7 +4019,7 @@ Operational GovOps Soter Labs can change the signers of the Osero Operator Multi
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.3 - Operator For The Test NFAT Facility Diamond PAU [Core]  <!-- UUID: 86f5b102-1029-4980-91f2-dbfc5bf8d2ae -->
 
-The Test NFAT Facility Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, will be the Test NFAT Facility Operator Multisig, as specified in the documents herein. The Test NFAT Facility Operator Multisig will be registered as an Operator with the Configurator in the December 3, 2026 Executive Vote.
+The Test NFAT Facility Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits through the Configurator, is the Test NFAT Facility Operator Multisig, as specified in the documents herein.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.3.1 - Test NFAT Facility Operator Multisig Address [Core]  <!-- UUID: 6ec36c2a-ac2e-40f8-8731-1c1d46bfbc87 -->
 
@@ -4039,7 +4043,7 @@ Operational GovOps Soter Labs can change the signers of the Test NFAT Facility O
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.4 - Operator For The Spark Diamond PAU [Core]  <!-- UUID: 1e9b4e92-8097-4383-ae54-a7f22f4a114b -->
 
-The Spark Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits and execute its enabled controller actions through the Configurator, will be the Spark Operator Multisig, as specified in the documents herein. The Spark Operator Multisig will be registered as an Operator with the Configurator in the December 3, 2026 Executive Vote.
+The Spark Diamond PAU's Operator, the cBEAM authorized to adjust the Diamond PAU's rate limits and execute its enabled controller actions through the Configurator, is the Spark Operator Multisig, as specified in the documents herein.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.3.4.1 - Spark Operator Multisig Address [Core]  <!-- UUID: d957d6d2-71d3-4b10-a702-78ed11bff739 -->
 
@@ -4075,15 +4079,15 @@ The Controller for the Osero Diamond PAU, as specified in [A.6.1.1.7.2.6.1.2.1.1
 
 ###### A.2.2.10.1.1.1.2.4.1.4.4.3 - Controller For The Test NFAT Facility Diamond PAU [Core]  <!-- UUID: 2bc1359e-07bd-4b6c-ab53-3f2ffeb6626b -->
 
-The Controller for the Test NFAT Facility Diamond PAU, as specified in [A.1.14.6.3.1.3.1.1.1.2.2 - NFAT Facility Diamond PAU](b2326892-7cd6-4752-ac35-d47e80c26992), will be registered with the Configurator in the December 3, 2026 Executive Vote. No controller actions will be enabled for it.
+The Controller for the Test NFAT Facility Diamond PAU, as specified in [A.1.13.6.3.1.3.1.1.1.2.2 - NFAT Facility Diamond PAU](b2326892-7cd6-4752-ac35-d47e80c26992), is registered with the Configurator. No controller actions have been enabled for it.
 
 ###### A.2.2.10.1.1.1.2.4.1.4.4.4 - Controller For The Spark Diamond PAU [Core]  <!-- UUID: a5fc25de-7dca-4296-8afe-0db97d829ce0 -->
 
-The Controller for the Spark Diamond PAU will be registered with the Configurator in the December 3, 2026 Executive Vote. Its address on Ethereum Mainnet is `0x27d6e586b81ec506B620D80Dfd59eB810dC1e988`. The following controller actions will be enabled:
+The Controller for the Spark Diamond PAU is registered with the Configurator. Its address on Ethereum Mainnet is `0x27d6e586b81ec506B620D80Dfd59eB810dC1e988`. The following controller action is enabled:
 
 - `removeIntegrations`
 
-This action will be enabled specifically for the integration registered to the Swap Asset Facet, as specified in [A.2.2.10.1.1.1.2.3.1.2.28 - Swap Asset Facet](768c5e08-f749-41ac-b96a-a67bb87cd90d).
+This action is enabled specifically for the integration registered to the Swap Asset Facet, as specified in [A.2.2.10.1.1.1.2.3.1.2.28 - Swap Asset Facet](768c5e08-f749-41ac-b96a-a67bb87cd90d).
 
 ###### A.2.2.10.1.1.1.2.4.1.5 - Transitional Measures [Core]  <!-- UUID: d5240aa5-72c1-4f92-b22c-7a80a35d733c -->
 
@@ -4957,7 +4961,7 @@ In the event that liquidity must be recovered from a Uniswap v3 pool and central
 
 ###### A.2.2.10.1.1.1.3 - Morpho Vault Curation Framework [Core]  <!-- UUID: 915a36c0-754c-41f9-ada1-2fec0816f7b8 -->
 
-The documents herein define the requirements for Morpho vaults used by Prime Agents to deploy capital through the Allocation System Primitive.
+The documents herein define the requirements for Morpho vaults used by Prime Agents to deploy capital through the Allocation System Primitive. Morpho vaults that hold no Sky capital are exempt, as specified in [A.2.2.10.1.1.1.3.7 - Morpho Vaults Not Funded By Sky Capital](8ff70386-1eae-4fcf-a9ba-51b00e578a76).
 
 ###### A.2.2.10.1.1.1.3.1 - Role Configuration [Core]  <!-- UUID: 686b81a9-450d-4340-a25a-5a069cbe8788 -->
 
@@ -5181,7 +5185,7 @@ The changes listed in this document are authorized by [A.2.2.10.1.1.1.3.6 - Morp
 
 ###### A.2.2.10.1.1.1.3.6.1.3 - Morpho Vault Urgent And Emergency Actions [Core]  <!-- UUID: 61280f9b-b183-4a9f-bb19-0a44b747c90e -->
 
-In an Urgent or Emergency Situation, as defined in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), a change to a Morpho vault may be executed without the prior governance approval or announcement that [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646) or [A.2.2.10.1.1.1.3.6.1.2 - Morpho Vault Changes Requiring Disclosure Only](cd925225-9ff5-4efc-9e72-45d5bee862aa) would otherwise require. For the purposes of this document, the situation is declared by the Prime Agent's Operational Facilitator. The declaration and its reasoning must be published in a Forum post under the Prime Agent's Forum category before the change is executed where feasible, and otherwise immediately after, unless doing so would endanger the Prime Agent, the Sky Ecosystem, or their users. Every change executed under this document must be reported as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2). Any governance approval or Artifact update that the change would otherwise require must be sought in the next available cycle of the applicable governance process. If governance approval is not granted, the Prime Agent must restore the previous configuration, subject to the applicable timelocks, and report the restoration as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2).
+In an Urgent or Emergency Situation, as defined in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), a change to a Morpho vault may be executed without the prior governance approval or announcement that [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646) or [A.2.2.10.1.1.1.3.6.1.2 - Morpho Vault Changes Requiring Disclosure Only](cd925225-9ff5-4efc-9e72-45d5bee862aa) would otherwise require. For the purposes of this document, the situation is declared by the Prime Agent's Operational Facilitator. The declaration and its reasoning must be published in a Forum post under the Prime Agent's Forum category before the change is executed where feasible, and otherwise immediately after, unless doing so would endanger the Prime Agent, the Sky Ecosystem, or their users. Every change executed under this document must be reported as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2). Any governance approval or Artifact update that the change would otherwise require must be sought in the next available cycle of the applicable governance process. If governance approval is not granted, the Prime Agent must restore the previous configuration, subject to the applicable timelocks, and report the restoration as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2).
 
 ###### A.2.2.10.1.1.1.3.6.2 - Morpho Vault Disclosure And Reporting Requirements [Core]  <!-- UUID: d2876b82-becc-4222-bfbe-33cfebd365aa -->
 
@@ -5189,7 +5193,7 @@ The documents herein define how changes to Morpho vaults are announced before th
 
 ###### A.2.2.10.1.1.1.3.6.2.1 - Morpho Vault Change Announcement [Core]  <!-- UUID: bf77c136-f7bb-45d6-b624-a3220d92ec23 -->
 
-Before a change specified in [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646) or [A.2.2.10.1.1.1.3.6.1.2 - Morpho Vault Changes Requiring Disclosure Only](cd925225-9ff5-4efc-9e72-45d5bee862aa) is queued or, where no timelock applies, executed, the change must be announced in a Forum post under the Prime Agent's Forum category. For a change specified in [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646), the announcement must be published before the vote on the change begins. The announcement is made by the holder of the role that will queue or execute the change. Where that role is held jointly by more than one entity, the Operational Executor Agent makes the announcement if it is one of them. Where that role is held by a contract, or where no joint holder is the Operational Executor Agent, the announcement is made by the entity designated for that role in the Prime Agent Artifact. Where the Artifact designates none, the Prime Agent's Operational Facilitator designates the announcing entity in a Forum post under the Prime Agent's Forum category. The announcement must use the [A.1.10.2.5.2.1 - Technical Scope Template](b9ba6658-87a9-4421-9d20-386df8cea450) or, where permitted, the [A.1.10.2.5.2.4 - Morpho Vault Change Note Template](f82537ec-50d1-44a0-ae01-0270cc091793). A change executed through an Executive Vote is announced through the Forum post required by [A.1.10.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa) and requires no separate announcement. Revoking a queued change, removing an Allocator, decreasing a cap, and setting or changing the force deallocate penalty may be executed before they are announced by any role holder authorized to perform them, and must then be reported as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2).
+Before a change specified in [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646) or [A.2.2.10.1.1.1.3.6.1.2 - Morpho Vault Changes Requiring Disclosure Only](cd925225-9ff5-4efc-9e72-45d5bee862aa) is queued or, where no timelock applies, executed, the change must be announced in a Forum post under the Prime Agent's Forum category. For a change specified in [A.2.2.10.1.1.1.3.6.1.1 - Morpho Vault Changes Requiring Governance Approval](f68aa50e-0eb4-4fb4-b145-616a06d8b646), the announcement must be published before the vote on the change begins. The announcement is made by the holder of the role that will queue or execute the change. Where that role is held jointly by more than one entity, the Operational Executor Agent makes the announcement if it is one of them. Where that role is held by a contract, or where no joint holder is the Operational Executor Agent, the announcement is made by the entity designated for that role in the Prime Agent Artifact. Where the Artifact designates none, the Prime Agent's Operational Facilitator designates the announcing entity in a Forum post under the Prime Agent's Forum category. The announcement must use the [A.1.9.2.5.2.1 - Technical Scope Template](b9ba6658-87a9-4421-9d20-386df8cea450) or, where permitted, the [A.1.9.2.5.2.4 - Morpho Vault Change Note Template](f82537ec-50d1-44a0-ae01-0270cc091793). A change executed through an Executive Vote is announced through the Forum post required by [A.1.9.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa) and requires no separate announcement. Revoking a queued change, removing an Allocator, decreasing a cap, and setting or changing the force deallocate penalty may be executed before they are announced by any role holder authorized to perform them, and must then be reported as specified in [A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report](9fd23d82-efac-447b-a8bb-59cdcc974aa2).
 
 ###### A.2.2.10.1.1.1.3.6.2.2 - Morpho Vault Execution Report [Core]  <!-- UUID: 9fd23d82-efac-447b-a8bb-59cdcc974aa2 -->
 
@@ -5206,6 +5210,14 @@ The requirements specified in [A.2.2.10.1.1.1.3.6 - Morpho Vault Curation Govern
 - designate the entities responsible for announcements and reports.
 
 A Prime Agent Artifact must not exempt a change from the requirements specified in [A.2.2.10.1.1.1.3.6 - Morpho Vault Curation Governance Process](4f81276e-01d0-4403-a91b-4604a00045ac).
+
+###### A.2.2.10.1.1.1.3.7 - Morpho Vaults Not Funded By Sky Capital [Core]  <!-- UUID: 8ff70386-1eae-4fcf-a9ba-51b00e578a76 -->
+
+For this document, Sky capital is funds that come, directly or indirectly, from Sky Core or a Prime Agent's Allocator Vault.
+
+The requirements of [A.2.2.10.1.1.1.3 - Morpho Vault Curation Framework](915a36c0-754c-41f9-ada1-2fec0816f7b8) do not apply to a Morpho vault that holds no Sky capital. Such a Morpho vault is not subject to [A.3.2.2.1.1.1.1.3.5.2 - Noncompliant Morpho Vault Allocations](20aa9663-214b-46f5-8b37-53be387b996b). Where it is unclear whether a Morpho vault holds Sky capital, the Prime Agent's Operational Facilitator determines it.
+
+Before a Prime Agent first deposits into such a Morpho vault, the Prime Agent must give the Core Council Risk Advisor a description of the vault and its configuration. For such a Morpho vault that already holds deposits when this document takes effect, the Prime Agent must give this description within thirty (30) days. The Prime Agent must also tell the Core Council Risk Advisor about each change to the vault's markets, caps, roles, timelocks, or oracles before the change is executed. This notice is for information and is not an approval.
 
 ###### A.2.2.10.1.1.1.4 - NFAT Facilities [Core]  <!-- UUID: c13b04c4-1087-4240-a1a9-18912a656944 -->
 
@@ -5254,7 +5266,7 @@ The Active Data is updated as follows:
 
 | NFAT Facility | Halo Agent | Specification |
 |---|---|---|
-| Test NFAT Facility | Test Halo | [A.1.14.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f) |
+| Test NFAT Facility | Test Halo | [A.1.13.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f) |
 
 ###### A.2.2.10.1.1.1.4.8 - NFAT Pilot [Core]  <!-- UUID: 31a31991-9ece-4b75-80f1-60e8c0b9b258 -->
 
@@ -5265,7 +5277,7 @@ The NFAT Pilot is a time-limited test of the NFAT Facility architecture in produ
 The Agents participating in the NFAT Pilot are:
 
 - Prime Agent: [A.6.1.1.7 - Osero](eba0dcc7-e135-496f-b866-342deeb91dc4)
-- Halo Agent: [A.1.14.6.3.1 - Test Halo](59d23e0e-dcf8-4fdb-937a-678023849cf6), which initializes and operates the [A.1.14.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f)
+- Halo Agent: [A.1.13.6.3.1 - Test Halo](59d23e0e-dcf8-4fdb-937a-678023849cf6), which initializes and operates the [A.1.13.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f)
 
 ###### A.2.2.10.1.1.1.4.8.2 - Asset And Strategy [Core]  <!-- UUID: 28548f36-a44a-4124-a02a-05b627b4e2fd -->
 
@@ -5299,7 +5311,7 @@ The operations within the NFAT Pilot have no net effect on the Monthly Settlemen
 
 The documents herein specify the target balances of each phase of the NFAT Pilot, when the rate limits may be raised to the values of the next phase, and how long each phase must be held.
 
-The values for each phase are specified for each rate limit in [A.6.1.1.7.2.6.1.3.1.2.1.2.4.1 - Subscribe Rate Limit](768c48fe-7f35-443e-8ab4-0e5644555069) and [A.1.14.6.3.1.3.1.1.1.2.2.3.1 - Issue Rate Limit](ddbdc989-353a-4596-9ab2-2dd87daa7fdb). The other rate limits of the NFAT Pilot do not change between phases.
+The values for each phase are specified for each rate limit in [A.6.1.1.7.2.6.1.3.1.2.1.2.4.1 - Subscribe Rate Limit](768c48fe-7f35-443e-8ab4-0e5644555069) and [A.1.13.6.3.1.3.1.1.1.2.2.3.1 - Issue Rate Limit](ddbdc989-353a-4596-9ab2-2dd87daa7fdb). The other rate limits of the NFAT Pilot do not change between phases.
 
 ###### A.2.2.10.1.1.1.4.8.7.1 - Target Balances [Core]  <!-- UUID: 224380d8-85e3-4f8c-8b37-2ea5b9541a94 -->
 
@@ -5322,6 +5334,38 @@ The Phase 1 values are set at the start of the NFAT Pilot. When both target bala
 ###### A.2.2.10.1.1.1.4.8.7.3 - Holding Period [Core]  <!-- UUID: f3b0915b-302a-45cf-aa64-2f5056e9c52a -->
 
 Osero may subscribe for the next phase only after both target balances of the current phase have been held for the full holding period. If either balance falls below its target, the holding period restarts when both balances are restored, unless the Core Council Risk Advisor approves an exception.
+
+###### A.2.2.10.1.1.1.5 - Total Yield And Incentives [Core]  <!-- UUID: d4818f61-da5c-4224-b491-0a19fea0a543 -->
+
+The documents herein define the Total Yield on investments made through a Prime Agent's Allocation System, and specify how Total Yield is treated and how Incentives are paid.
+
+###### A.2.2.10.1.1.1.5.1 - Definitions [Core]  <!-- UUID: 26c01921-1ff2-4592-9c17-828f11b2b4e6 -->
+
+The documents herein define the terms used in the documents on Total Yield and Incentives.
+
+###### A.2.2.10.1.1.1.5.1.1 - Total Yield [Core]  <!-- UUID: bef81b51-fda2-49f8-8b38-9d4c04d0f294 -->
+
+The Total Yield on an investment made through a Prime Agent's Allocation System is all consideration received or accrued with respect to it, in any form, whether received by the Prime Agent or by any of its operating entities, foundations, or affiliated entities. Total Yield consists of Direct Yield and Incentives. Total Yield does not include revenue of a protocol that the Prime Agent operates.
+
+###### A.2.2.10.1.1.1.5.1.2 - Direct Yield [Core]  <!-- UUID: 00637265-de05-4f1b-aead-ca4b9b8a8dcf -->
+
+Direct Yield is the part of Total Yield that accrues to or is received by the Allocation Instance through which the investment is made, such as interest, fees, or appreciation.
+
+###### A.2.2.10.1.1.1.5.1.3 - Incentives [Core]  <!-- UUID: bc2f42af-4430-4850-b98d-a950559ca745 -->
+
+Incentives are the part of Total Yield that is not Direct Yield. Incentives include, without limitation, liquidity mining rewards, protocol incentives, airdrops based on a position, fee rebates, and payments by a counterparty or any other party for deploying funds.
+
+###### A.2.2.10.1.1.1.5.2 - Treatment Of Total Yield [Core]  <!-- UUID: 369f7115-1a7b-4605-8204-9e0deded0920 -->
+
+Wherever the Atlas refers to the yield on an investment made through a Prime Agent's Allocation System, it refers to Total Yield, and Incentives are included in it. Total Yield on a Sky Direct Exposure, including Incentives, is due to Sky, as specified in [A.2.2.10.1.1.1.1.5 - Revenue Sharing For Sky Direct Exposures](07e0f716-ce23-4394-a5f4-bee537713f48). Except as otherwise specified in the Atlas, Total Yield on all other investments made through the Prime Agent's Allocation System is revenue of the Prime Agent. Total Yield received in a form other than USD or a USD-denominated stablecoin is settled as specified in [A.2.4.2.5 - In-Kind Yield](c3244deb-5a34-4d5f-807d-2c740ee6b1be).
+
+###### A.2.2.10.1.1.1.5.3 - Payment Of Incentives To The ALM Proxy [Core]  <!-- UUID: 5501fcfb-2445-4450-a83a-f30b1094991b -->
+
+All Incentives must be paid to an ALM Proxy of the Prime Agent. Any Incentives paid elsewhere, including to an operating entity, foundation, or affiliated entity of the Prime Agent, must be immediately disclosed by the Prime Agent to Core GovOps and transferred to an ALM Proxy of the Prime Agent as soon as practicable. Incentives that an ALM Proxy cannot hold, such as fiat currency, must be converted to USDS and transferred to an ALM Proxy of the Prime Agent. Where Incentives can neither be held by an ALM Proxy nor practicably converted, such as warrants, the entity that received them must hold them for the Prime Agent's Allocation System and transfer any proceeds from them to an ALM Proxy of the Prime Agent as soon as practicable after receiving them.
+
+###### A.2.2.10.1.1.1.5.4 - Retroactive Application [Core]  <!-- UUID: 10551e32-e30e-4163-973d-68592b1ca5f3 -->
+
+The documents in [A.2.2.10.1.1.1.5 - Total Yield And Incentives](d4818f61-da5c-4224-b491-0a19fea0a543) apply to all Incentives, whenever received. Incentives received before these documents take effect and paid elsewhere than an ALM Proxy must be reported in the Initial Calculation for the Monthly Settlement Cycle covering December 2026. Those that are still held, and any proceeds from their sale that are still held, must be transferred to an ALM Proxy of the Prime Agent before the Final Calculation for that Monthly Settlement Cycle is posted. Those that were spent or given away before these documents take effect need only be reported.
 
 ###### A.2.2.10.1.1.1.6 - Security Specifications [Core]  <!-- UUID: 905a0c30-5758-48e8-9006-b52ced11fa42 -->
 
@@ -5452,7 +5496,7 @@ Once a new Instance is deployed, its data is integrated into risk-capital monito
 
 ###### A.2.2.10.1.1.2.3 - Instance Setup Deployments [Core]  <!-- UUID: 3766cb8c-ab6c-41af-9465-b8dea76d0532 -->
 
-The documents herein define how the deployment of an Allocation Instance is executed on-chain. In the short-term, an Allocation Instance may also be deployed using the process for Interim Deployments specified in [A.1.10.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f).
+The documents herein define how the deployment of an Allocation Instance is executed on-chain. In the short-term, an Allocation Instance may also be deployed using the process for Interim Deployments specified in [A.1.9.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f).
 
 The Prime Agent must subsequently prepare a pro-forma Required Risk Capital estimate, which must be approved by the Core Council Risk Advisor, before the parameters of the Instance can be updated for normal operation.
 
@@ -5470,7 +5514,7 @@ The documents herein define the process for managing an Allocation Instance as p
 
 ###### A.2.2.10.1.1.3.1 - Operationalization Of Allocation Instances [Core]  <!-- UUID: 989512c2-4fa1-46b8-947c-00e3c0b56024 -->
 
-Prime Agent teams may choose to directly operationalize their Allocation System Primitive Instances ("Instances") using internal, proprietary strategies that are not defined in their Artifacts. Alternatively, Prime Agents may elect to have the Instances operationalized by their Operational Executor Agent. This constitutes an exception to the general rule that Operational Executor Agents operationalize all Sky Primitives on behalf of Prime Agents. See [A.1.14.3.4 - Agent Role Delineation](fdf32ca5-5e2e-481e-9047-4d1599547216).
+Prime Agent teams may choose to directly operationalize their Allocation System Primitive Instances ("Instances") using internal, proprietary strategies that are not defined in their Artifacts. Alternatively, Prime Agents may elect to have the Instances operationalized by their Operational Executor Agent. This constitutes an exception to the general rule that Operational Executor Agents operationalize all Sky Primitives on behalf of Prime Agents. See [A.1.13.3.4 - Agent Role Delineation](fdf32ca5-5e2e-481e-9047-4d1599547216).
 
 For Prime Agent teams that operationalize their Instances, they will be required to formulate KPIs for their proprietary strategies; should an Instance under-perform these KPIs, Operational GovOps is authorized to step in and operationalize the Instance(s) via a back-up strategy that is defined in the Agent Artifact. Additional logic on this point will be defined in a future iteration of the Atlas.
 
@@ -5637,7 +5681,7 @@ Requirements and infrastructure related to Asset Liability Management shall be d
 
 ###### A.2.2.10.1.1.3.3 - Allocation Instance Adjustments, Scaling, And Settlement [Core]  <!-- UUID: 93bfb0f9-d662-467d-b8bc-ef585e5b081e -->
 
-On an ongoing basis, the Prime Agent team or Operational GovOps operates the Allocation Instance, scaling exposure up and down. Any change to the Allocation Instance outside of the limits specified in the Prime Agent Artifact or requiring judgment on the part of Operational GovOps (where the Allocation System Instance is operationalized by the Operational Executor Agent) requires a new vote of Prime Agent token holders. See [A.2.2.10.1.1.3.3.1 - Modification Of Existing Instances](c1b5708c-e88f-45e0-92e1-b76e68b34f13). As part of monthly and quarterly settlement cycles, Core GovOps reviews yields and obligations, applying penalties retroactively for any previously undisclosed violations. In the event of any such violations, Operational GovOps may be required to take escalatory steps based on the fallback strategy in the Prime Agent Artifact.
+On an ongoing basis, the Prime Agent team or Operational GovOps operates the Allocation Instance, scaling exposure up and down. Any change to the Allocation Instance outside of the limits specified in the Prime Agent Artifact or requiring judgment on the part of Operational GovOps (where the Allocation System Instance is operationalized by the Operational Executor Agent) requires a new vote of Prime Agent token holders. See [A.2.2.10.1.1.3.3.1 - Modification Of Existing Instances](c1b5708c-e88f-45e0-92e1-b76e68b34f13). As part of monthly and quarterly settlement cycles, Core GovOps reviews yields and obligations, applying penalties retroactively for any violations, whether or not they were previously disclosed. Penalties for unauthorized allocations are specified in [A.2.2.10.1.1.3.3.2 - Unauthorized Allocations](8351686a-5145-446b-ac39-3f2a3ea650df). In the event of any such violations, Operational GovOps may be required to take escalatory steps based on the fallback strategy in the Prime Agent Artifact.
 
 ###### A.2.2.10.1.1.3.3.1 - Modification Of Existing Instances [Core]  <!-- UUID: c1b5708c-e88f-45e0-92e1-b76e68b34f13 -->
 
@@ -5669,6 +5713,61 @@ The Prime Agent's revised Capital and Operational Plan forms the core of the Art
 If the Artifact Edit Proposal for the Instance modification is approved through the Prime Agent’s governance process, the relevant content from the revised Capital and Operational Plan is formally integrated into the respective Instance Configuration Document within the Prime Agent's Artifact.
 
 Once the modified Instance is operational under its new, approved parameters and its data is integrated into the ecosystem’s monitoring systems, its adjusted Required Risk Capital (RRC) will be officially determined and tracked via the Sky Core RRC Dashboard. This official RRC figure then supersedes the Prime-prepared pro-forma RRC that was part of the modification proposal.
+
+###### A.2.2.10.1.1.3.3.2 - Unauthorized Allocations [Core]  <!-- UUID: 8351686a-5145-446b-ac39-3f2a3ea650df -->
+
+The documents herein specify how unauthorized allocations by Prime Agents are determined, penalized and recorded.
+
+###### A.2.2.10.1.1.3.3.2.1 - Definition Of Unauthorized Allocation [Core]  <!-- UUID: 95dc4d24-2d8f-4ae7-8ffd-efc785f384e4 -->
+
+An unauthorized allocation is (1) a transfer by or on behalf of a Prime Agent of funds from its Allocation System to an address other than an Allocation Instance, an address specified for an Allocation Instance, or an address that the Prime Agent Artifact designates as part of its Allocation System, or (2) any use of funds that does not comply with [A.2.2.10.1.2.6.1.1 - Use Of Allocation Instance Funds And Addresses](d4e77225-2dd1-49f8-aa19-0ae01dc03145). Transfers required or expressly permitted by the Atlas, including repayment to the Allocation Vault, settlement under the Monthly Settlement Cycle, and emergency measures taken by Operational GovOps or a Freezer Multisig, are not unauthorized allocations. An unauthorized allocation is subject to this document whether or not the Prime Agent disclosed it in advance. This document applies to unauthorized allocations whenever they occurred, including those that occurred before this document took effect.
+
+###### A.2.2.10.1.1.3.3.2.2 - Determination And Penalties [Core]  <!-- UUID: d97e59b8-8752-4f53-ac56-d705cd032d85 -->
+
+Core GovOps, in consultation with the Core Council Risk Advisor, recommends to the Core Facilitator whether an unauthorized allocation has occurred and what penalties to impose. The Core Facilitator determines whether an unauthorized allocation has occurred and decides the penalties. The penalties may include, without limitation:
+
+- financial penalties;
+- a requirement to restore the funds to the Allocation System within a specified period;
+- reduction of rate limits, or restriction or suspension of the Prime Agent's use of specified Allocation Instances;
+- deprioritization of the Prime Agent's spell items in the Executive Spell queue, or their exclusion from an upcoming Executive Vote cycle; and
+- suspension or reduction of non-essential support from the Core Council or the Prime Agent's Operational Executor Agent.
+
+###### A.2.2.10.1.1.3.3.2.3 - Factors In Determining Penalties [Core]  <!-- UUID: 16662461-5728-4e8d-82d8-144bb2b127cc -->
+
+In recommending and deciding penalties, Core GovOps and the Core Facilitator consider, without limitation, the amount of the unauthorized allocation and the period for which it was outstanding, whether the Prime Agent disclosed it in advance, the harm or risk to the Sky Ecosystem, the Prime Agent's cooperation in remedying it, and any prior unauthorized allocations by the Prime Agent recorded in [A.2.2.10.1.1.3.3.2.6 - Unauthorized Allocation Registry](30a6296b-0890-454a-8b26-e4d7e4162586).
+
+As a guideline, a financial penalty should be at least equal to simple interest on the amount of the unauthorized allocation at an annual rate of twenty percent (20%), for the period the unauthorized allocation was outstanding, and not less than 10,000 USDS. This penalty is in addition to any amount the Prime Agent owes at the Agent Credit Line Borrow Rate on the same funds. A financial penalty for a Prime Agent that has a prior unauthorized allocation recorded in [A.2.2.10.1.1.3.3.2.6 - Unauthorized Allocation Registry](30a6296b-0890-454a-8b26-e4d7e4162586) should be at least double this guideline.
+
+###### A.2.2.10.1.1.3.3.2.4 - Process And Collection [Core]  <!-- UUID: 8fe6a9ab-7375-4421-bf82-51eadbb0e83d -->
+
+Core GovOps posts its recommendation on the Sky Forum. The recommendation sets out the facts of the unauthorized allocation, including its amount and the period it was outstanding, the input of the Core Council Risk Advisor, and the penalties Core GovOps recommends, with its reasoning.
+
+The Prime Agent may respond in the same thread within seven (7) days of the recommendation being posted.
+
+After the response period, the Core Facilitator posts its determination in the same thread, with any penalties. Where the determination departs from the recommendation, the Core Facilitator states its reasons. Where funds remain outside the Allocation System, the Core Facilitator may require their restoration before the response period ends.
+
+Financial penalties are collected as part of the Monthly Settlement Cycle. Core GovOps includes each financial penalty in the next Final Calculation after the determination is posted, as an amount due from the Prime Agent, and nets it against any amounts due from Sky to the Prime Agent in that Final Calculation. See [A.2.4.1.2.1.2 - Final Calculation By Core GovOps](9de89bf3-9051-44f1-9ec0-d362ee4d4b38).
+
+If the amounts due from Sky to the Prime Agent are less than the financial penalty, Core GovOps may carry the remainder forward and net it against amounts due from Sky to the Prime Agent in subsequent Monthly Settlement Cycles until it is paid in full, or the remainder may be transferred from the Prime Agent's SubProxy Account to Sky by Sky Governance, as specified in [A.3.2.2.7.2.1.1.6 - Collection Of Penalties](92bc8eae-deaa-45f2-85f4-1c010d2b5daa).
+
+###### A.2.2.10.1.1.3.3.2.5 - Escalation [Core]  <!-- UUID: 29e03725-7b57-4482-952e-caa5f55a48a1 -->
+
+A Prime Agent that disagrees with a determination or penalty may escalate the matter to Sky Governance. An escalation does not suspend the determination or the collection of any financial penalty. If Sky Governance reduces or overturns a financial penalty that has been collected, the difference is returned to the Prime Agent as specified in [A.2.4.1.2.1.4 - True Up In Subsequent Monthly Settlement Cycle](de1592f5-dbce-46de-913f-6ec9589d36e8).
+
+###### A.2.2.10.1.1.3.3.2.6 - Unauthorized Allocation Registry [Active Data Controller]  <!-- UUID: 30a6296b-0890-454a-8b26-e4d7e4162586 -->
+
+Unauthorized allocations that the Core Facilitator has determined to have occurred are recorded as Active Data in [A.2.2.10.1.1.3.3.2.6.0.6.1 - Unauthorized Allocations](f647dd6c-c501-424b-af02-169eca4bd0f5). Each entry records the Prime Agent, the amount of the unauthorized allocation and the period it was outstanding, the date of the determination, any penalties imposed, and a link to the Core Facilitator's determination post.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is the Core Facilitator.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.2.2.10.1.1.3.3.2.6.0.6.1 - Unauthorized Allocations [Active Data]  <!-- UUID: f647dd6c-c501-424b-af02-169eca4bd0f5 -->
+
+The unauthorized allocations determined to date are:
+
+- None
 
 ##### A.2.2.10.1.2 - Allocation System Input Requirements [Core]  <!-- UUID: b6ccdee2-a5e4-4d63-9af5-60b8163673af -->
 
@@ -6330,7 +6429,7 @@ Interest is calculated on utilized USDS. Utilized USDS is the liquidity a Prime 
 
 ###### A.2.4.2.1.2.1 - Test NFAT Facility NFATs Held By Osero [Core]  <!-- UUID: 5874483e-4036-4a74-960f-86ff9aae815f -->
 
-USDS that Osero borrows from Sky under the scope of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258) and that Test Halo claims from the [A.1.14.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f), issuing NFATs to Osero, is excluded from utilized USDS. Osero owes no interest to Sky on that USDS. Interest that Osero collects on those NFATs is not revenue of Osero. The Test NFAT Facility therefore has no net effect on the amounts settled between Sky and Osero in the Monthly Settlement Cycle. This exception applies for the duration of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.4 - Duration](e6fbb35f-cc70-49ba-ab34-80a58895f144).
+USDS that Osero borrows from Sky under the scope of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258) and that Test Halo claims from the [A.1.13.6.3.1.3.1.1.1 - Test NFAT Facility](8c029467-3c5b-46ae-8a0a-39663427cf9f), issuing NFATs to Osero, is excluded from utilized USDS. Osero owes no interest to Sky on that USDS. Interest that Osero collects on those NFATs is not revenue of Osero. The Test NFAT Facility therefore has no net effect on the amounts settled between Sky and Osero in the Monthly Settlement Cycle. This exception applies for the duration of the NFAT Pilot, as specified in [A.2.2.10.1.1.1.4.8.4 - Duration](e6fbb35f-cc70-49ba-ab34-80a58895f144).
 
 ###### A.2.4.2.1.2.1.1 - Unissued Subscriptions And Interest Funding [Core]  <!-- UUID: 12ba7d60-983b-4141-85a5-dc56c96af83a -->
 
@@ -6355,6 +6454,16 @@ The value of a redeemed position remains attributed to the Allocation System Ins
 #### A.2.4.2.4 - Assets In Transit Between Blockchains [Core]  <!-- UUID: 12778509-d4b4-4e45-b80f-11a3b7ecbad9 -->
 
 An asset in transit between blockchains remains attributed to the source blockchain, at the value it held before transit, from the time it is locked or burned on the source blockchain until the corresponding tokens are minted or released on the destination blockchain. On the date the asset is minted or released, it ceases to be attributed to the source blockchain and is attributed to the destination blockchain. The asset is attributed to exactly one (1) blockchain at all times.
+
+#### A.2.4.2.5 - In-Kind Yield [Core]  <!-- UUID: c3244deb-5a34-4d5f-807d-2c740ee6b1be -->
+
+In-Kind Yield is Total Yield, as defined in [A.2.2.10.1.1.1.5.1.1 - Total Yield](bef81b51-fda2-49f8-8b38-9d4c04d0f294), received in a form other than USD or a USD-denominated stablecoin. In-Kind Yield may be Direct Yield or Incentives.
+
+The Initial Calculation for a month must report each receipt of In-Kind Yield by the Prime Agent in that month, stating the asset, the quantity, the date of receipt, the investment that produced it, and its value in USD on the date of receipt together with the price source used. Core GovOps verifies the report in the Final Calculation. In-Kind Yield received before this document takes effect must be reported in the Initial Calculation for the Monthly Settlement Cycle covering December 2026, valued as of its date of receipt.
+
+In-Kind Yield on a Sky Direct Exposure is due to Sky and is settled as specified in [A.2.2.10.1.1.1.1.5 - Revenue Sharing For Sky Direct Exposures](07e0f716-ce23-4394-a5f4-bee537713f48).
+
+In-Kind Yield on any other investment is revenue of the Prime Agent and is settled in kind. It is not included in any amount due to or from the Prime Agent in the Final Calculation. Instead, at the Prime Agent's election, the Initial Calculation may specify a quantity of reported In-Kind Yield, not previously transferred, to be transferred from an ALM Proxy to the Prime Agent's SubProxy Account. The Final Calculation confirms the transfer, and it is executed through a Prime Spell included in the Executive Vote that settles that Monthly Settlement Cycle. In-Kind Yield that has not been transferred remains in an ALM Proxy and may be specified for transfer in a later Monthly Settlement Cycle.
 
 ## A.2.5 - Agent Incubation [Article]  <!-- UUID: bb0c23c6-5123-4c35-ac84-fcb018a72cda -->
 
@@ -7086,7 +7195,7 @@ The documents herein give Grove permission to use part of its Genesis Capital to
 
 ###### A.2.8.2.2.2.4.7.1 - Transfer Authorization [Core]  <!-- UUID: 529ad9e9-5ab0-44a2-8026-8cb0fa17a179 -->
 
-Sky Governance hereby consents to the transfer of 5,000,000 USDS from the Grove SubProxy. The transfer is made to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in the Sky Core Spell included in the December 3, 2026 Executive Vote.
+Sky Governance hereby consents to the transfer of 5,000,000 USDS from the Grove SubProxy. The transfer was made to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in the Sky Core Spell included in the December 3, 2026 Executive Vote.
 
 ###### A.2.8.2.2.2.4.7.2 - Genesis Capital In Use [Core]  <!-- UUID: 6b8e84f9-29fa-4deb-976d-00d62f931215 -->
 
@@ -7321,6 +7430,14 @@ The tokenomics for Keel will be specified in a future iteration of the Atlas.
 
 The Genesis Capital Allocation for Keel is 10,000,000 USDS. The transfer of the Genesis Capital Allocation to Keel was included in the March 26, 2026 Executive Vote. This action was authorized to proceed directly to an Executive Vote without a prior Governance Poll. The address of Keel's SubProxy account is specified in [A.6.1.1.3.2.1.1.3.1.1.2 - SubProxy Account](2d5f052a-e32a-472c-884f-4fd8746e0459).
 
+###### A.2.8.2.3.2.4 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 4a015b97-f241-41b1-8ee1-059d9da6064f -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Keel's SubProxy Account (see [A.6.1.1.3.2.1.1.3.1.1.2 - SubProxy Account](2d5f052a-e32a-472c-884f-4fd8746e0459)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes. It includes Keel's Genesis Capital Allocation (see [A.2.8.2.3.2.3 - Genesis Capital Allocation](7df88d38-679b-42a2-a8a8-f798ac6a736b)) and any other funds received in Keel's SubProxy Account.
+
+Amounts due to Keel under [A.2.4.1.2.1.3.1 - Payment Of Amounts Due To Prime Agents](1816e5eb-3cf1-427f-b831-8eeb9408887c) from the November 2026 Monthly Settlement Cycle onward are not transferred to Keel's SubProxy Account and remain in the Surplus Buffer.
+
+The amount of capital contributed by Sky to Keel (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
+
 #### A.2.8.2.4 - Ecosystem Accord 4: Sky And Obex [Core]  <!-- UUID: 6bddc5aa-ac80-43d8-b8c8-8cde14e896df -->
 
 The subdocuments herein record the terms of agreement between Sky and Obex as agreed in Ecosystem Accord 4.
@@ -7428,6 +7545,12 @@ Expenses paid through the Core Council Buffer shall be recorded as operational e
 ###### A.2.8.2.5.2.4 - Transfers To The Sky Frontier Foundation [Core]  <!-- UUID: e93eb85c-a3dc-459b-8774-85c8b16dde8f -->
 
 Core Council Executor Agent 1 is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
+
+###### A.2.8.2.5.2.5 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 1022551e-0c58-4b2b-8316-9e85d4e0fccf -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of the Core Council Executor Agent 1 SubProxy (see [A.2.8.2.5.2.2.1 - Core Council Executor Agent 1 SubProxy Address](89c19c75-cd5d-4c21-887d-0f4bfe3e42a7)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Core Council Executor Agent 1 (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
 
 #### A.2.8.2.6 - Ecosystem Accord 6: Sky And Osero [Core]  <!-- UUID: 45125ff8-5435-4cbf-9b20-9f55a1dbc883 -->
 
@@ -7645,6 +7768,12 @@ The Genesis Capital Allocation will be used to support Amatsu's work in deliveri
 
 Amatsu is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
 
+###### A.2.8.2.8.2.3 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: db5f90a7-efac-47ba-b52b-14099997cbb6 -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Amatsu's SubProxy Account (see [A.2.8.2.8.2.1.1 - Amatsu SubProxy Address](fa9d102c-39ad-49ea-a30e-5101c3400313)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Amatsu (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
+
 #### A.2.8.2.9 - Ecosystem Accord 9: Sky And Ozone [Core]  <!-- UUID: cb3c159b-46fd-4e85-a6d5-e2ab17977ac8 -->
 
 The subdocuments herein record the terms of agreement between Sky and Ozone as agreed in Ecosystem Accord 9.
@@ -7688,6 +7817,12 @@ The Genesis Capital Allocation will be used to fund Ozone's work in supporting t
 ###### A.2.8.2.9.2.2 - Transfers To The Sky Frontier Foundation [Core]  <!-- UUID: 9bb85c21-96a3-4f0a-baab-1c3fe340871d -->
 
 Ozone is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
+
+###### A.2.8.2.9.2.3 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 02fb7b08-a4b6-4561-a7aa-94e070cc725a -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Ozone's SubProxy Account (see [A.2.8.2.9.2.1.1 - Ozone SubProxy Address](6337ca25-2d6f-4483-9b89-c087138ebabf)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Ozone (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
 
 #### A.2.8.2.10 - Ecosystem Accord 10: Sky And Grove [Core]  <!-- UUID: 0cb00b28-12a8-4790-974a-a3d98fd4dc97 -->
 
@@ -8454,7 +8589,7 @@ The Core Facilitator must formally approve the inclusion of funding in a Governa
 
 ###### A.2.10.1.5.3.0.3.1 - Included In An Executive Vote [Annotation]  <!-- UUID: e7f4ca65-be7d-4c05-b657-5c6243308e71 -->
 
-The element "Included In An Executive Vote" refers to the Core Facilitator’s act of adding a Resilience Research and Preparedness grant payment to an Executive Vote. The Core Facilitator is also responsible for providing provenance for such requests by confirming payment requests on the Executive Sheet. See [A.1.11.1.3.0.3.1 - Executive Sheet - Element Annotation](52aef6ac-9eda-4795-9dab-73ea85b8ca31).
+The element "Included In An Executive Vote" refers to the Core Facilitator’s act of adding a Resilience Research and Preparedness grant payment to an Executive Vote. The Core Facilitator is also responsible for providing provenance for such requests by confirming payment requests on the Executive Sheet. See [A.1.10.1.3.0.3.1 - Executive Sheet - Element Annotation](52aef6ac-9eda-4795-9dab-73ea85b8ca31).
 
 ##### A.2.10.1.5.4 - Active Projects [Core]  <!-- UUID: dd379ac9-5e10-48ac-9b64-a1cb63d6ff51 -->
 
@@ -8543,7 +8678,7 @@ Payments are denominated in USD. However, payouts are done in USDS assuming a fu
 
 Sky Core bug bounty payouts are paid from the [A.2.3.1.2.2.2.1 - Core Council Buffer](8b6781d7-f35c-4ffe-b8ed-299fa98e3da7). Upon confirmation, the payout is sent in USDS directly from the Core Council Buffer to the whitehat hacker. If the payout exceeds 500,000 USDS or 50% of the USDS balance of the Core Council Buffer, the Core Facilitator may instead choose to include a payout in the next possible Executive Vote, sending USDS directly from the Surplus Buffer to the whitehat hacker.
 
-The [A.1.8.1.2 - Protocol Security Workstream Lead](93651fb8-13c5-46dd-93cb-33fa89671b4f) publicly requests each payout in a post on the Sky Forum, including a specification of the respective vulnerability report, the requested amount, and the Ethereum mainnet addresses of the beneficiaries. The request should also include the payment details of the Immunefi fee, if it applies. Any applicable Immunefi fee is paid in USDS from the same source as the payout. The Protocol Security Workstream Lead and the [A.2.3.1.2.2.2.1.3 - Core Council Buffer Multisig Signers](5aeba17d-3869-447d-adcd-8c55f41afc01), or the Core Facilitator for a payout included in an Executive Vote, should make sure the payout is made within one full calendar month after the report was approved.
+The [A.1.7.1.2 - Protocol Security Workstream Lead](93651fb8-13c5-46dd-93cb-33fa89671b4f) publicly requests each payout in a post on the Sky Forum, including a specification of the respective vulnerability report, the requested amount, and the Ethereum mainnet addresses of the beneficiaries. The request should also include the payment details of the Immunefi fee, if it applies. Any applicable Immunefi fee is paid in USDS from the same source as the payout. The Protocol Security Workstream Lead and the [A.2.3.1.2.2.2.1.3 - Core Council Buffer Multisig Signers](5aeba17d-3869-447d-adcd-8c55f41afc01), or the Core Facilitator for a payout included in an Executive Vote, should make sure the payout is made within one full calendar month after the report was approved.
 
 For Bug Bounty rewards over USD 1,000,000: after the first million is paid out, the remaining amount is paid out over time with up to USD 1,000,000 per consecutive month until the determined amount for payout is reached.
 
@@ -8829,7 +8964,7 @@ A backup communication channel, established on a different platform from the pri
 
 ###### A.2.11.1.3.2.1.1.6.3 - Emergency Communication Readiness Requirement [Core]  <!-- UUID: 8976fa02-7f24-4d42-8f13-8acfb8757d1b -->
 
-Multisig Administrators are responsible for ensuring that Multisigs classified with an Emergency or Time-Sensitive Operational Classification level, as defined in [A.2.11.1.3.2.1.1.1.2 - Operational Assessment](35224359-76a6-41fe-adc2-6f70a29f3f4a), maintain communication and alerting mechanisms capable of reliably and rapidly reaching signers, enabling timely execution of required actions in accordance with the operational response expectations of the Multisig. Multisig Administrators must also include Signers in the approved Emergency Response contact mechanisms as specified in [A.1.9.1.3.2.2 - Approved Emergency Contact Mechanisms](57006d4e-cd91-4565-97b5-5fab73fa94d5).
+Multisig Administrators are responsible for ensuring that Multisigs classified with an Emergency or Time-Sensitive Operational Classification level, as defined in [A.2.11.1.3.2.1.1.1.2 - Operational Assessment](35224359-76a6-41fe-adc2-6f70a29f3f4a), maintain communication and alerting mechanisms capable of reliably and rapidly reaching signers, enabling timely execution of required actions in accordance with the operational response expectations of the Multisig. Multisig Administrators must also include Signers in the approved Emergency Response contact mechanisms as specified in [A.1.8.1.3.2.2 - Approved Emergency Contact Mechanisms](57006d4e-cd91-4565-97b5-5fab73fa94d5).
 
 ###### A.2.11.1.3.2.1.1.6.4 - Communication Access Removal Requirement [Core]  <!-- UUID: 317732f8-d609-42a5-9367-c892451cac81 -->
 
@@ -9250,7 +9385,7 @@ Except as specified in [A.2.13.2.2.1 - Emergency Voting](88cac778-b92b-44d6-8999
 
 An Ecosystem Entity may vote with, or delegate the voting power of, SKY that it holds or controls in a Governance Poll or Executive Vote that has been designated as a response to a governance attack as follows:
 
-1. The Core Facilitator posts on the Sky Forum, in connection with an emergency situation declared under [A.1.9.1.5.5 - Emergency Declaration Procedure](8ce1adeb-ec38-40ba-9a0d-bc0e0db4fece), designating the Governance Poll or Executive Vote as a response to a governance attack and explaining why.
+1. The Core Facilitator posts on the Sky Forum, in connection with an emergency situation declared under [A.1.8.1.5.5 - Emergency Declaration Procedure](8ce1adeb-ec38-40ba-9a0d-bc0e0db4fece), designating the Governance Poll or Executive Vote as a response to a governance attack and explaining why.
 2. Core GovOps then posts on the Sky Forum its agreement with the designation.
 
 The Ecosystem Entity may vote or delegate under this document only after both posts have been made. This document does not apply to a Governance Poll or Executive Vote that would transfer funds to an Ecosystem Entity or change the rules that apply to it. When that Governance Poll ends, or the Spell of that Executive Vote is executed or expires, the Ecosystem Entity must withdraw any delegation it made under this document.
