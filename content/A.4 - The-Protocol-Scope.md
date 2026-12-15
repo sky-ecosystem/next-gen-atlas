@@ -699,7 +699,7 @@ A stUSDS BEAM operation may adjust one or more parameters. Once a stUSDS BEAM op
 
 ###### A.4.4.1.3.8.1.6.1 - Tau Current Value [Core]  <!-- UUID: 9e7e18f3-36b2-497a-817a-2fe9054b8745 -->
 
-The `tau` is currently set to 57,600 seconds (16 hours).
+The `tau` is currently set to 14,400 seconds (4 hours).
 
 ###### A.4.4.1.3.8.2 - stUSDS Parameters [Core]  <!-- UUID: 74b7d8e7-5f55-4760-8f4d-1e5e9bda4279 -->
 
@@ -711,7 +711,7 @@ The stUSDS BEAM parameters for the `str` stUSDS parameter are as follows:
 
 - `max` - 5,000 basis points,
 - `min` - 200 basis points,
-- `step` - 500 basis points.
+- `step` - 2,500 basis points.
 
 ###### A.4.4.1.3.8.2.2 - Duty BEAM Parameters [Core]  <!-- UUID: 94da2be4-e21c-4de7-8c0c-21e17718d32b -->
 
@@ -719,7 +719,7 @@ The stUSDS BEAM parameters for the `duty` stUSDS parameter are as follows:
 
 - `max` - 5,000 basis points,
 - `min` - 210 basis points,
-- `step` - 500 basis points.
+- `step` - 2,500 basis points.
 
 ###### A.4.4.1.3.8.3 - Parameter Adjustments [Core]  <!-- UUID: 91152a4b-6f97-4b8a-831a-0f85c16a78ab -->
 
