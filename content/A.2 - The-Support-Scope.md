@@ -7279,6 +7279,14 @@ Sky has transferred 2.4 million USDS from the Sky Ecosystem Liquidity Bootstrapp
 
 "Income" means all revenues or fees received or accrued by the applicable Prime after July 1, 2025, including: (i) Distribution Rewards (see [A.2.8.2.2.2.3.1 - Distribution Reward Rate](8e3cde6b-3b8b-4e9a-b9a0-8c24d84881f6)), (ii) Distribution Reward Bonus for 2025 (see [A.2.8.2.2.2.3.2 - 2025 Bonus](7ca440d3-03fb-4fba-81a8-d2118dc47aa6)), (iii) any Platform Fees charged to users, and (iv) Real World Asset fees charged to users, including any origination, servicing, or related charges, and (v) the blended cost of allocation spread between Junior and Senior Risk Capital.
 
+###### A.2.8.2.2.2.9 - Incentive Transfers [Core]  <!-- UUID: 8c58ea23-2b39-449a-b05b-1096d8a6be5c -->
+
+The documents herein specify transfers, consented to by Sky Governance, of incentives earned on investments made through a Prime's Allocation System from its ALM Proxy to its SubProxy Account.
+
+###### A.2.8.2.2.2.9.1 - Transfer Of AVAX From Grove ALM Proxy On Avalanche To Grove SubProxy [Core]  <!-- UUID: 44ed63dc-54ce-43fb-81eb-a8a4cb5d487c -->
+
+Sky Governance hereby consents to the transfer of the entire AVAX balance of the Grove ALM Proxy on Avalanche (see [A.6.1.1.2.2.6.1.2.1.1.1.2.2.5 - ALM Proxy (Avalanche) Contract](0704f4b5-ee5c-455c-932f-94591b8a6594)), or the proceeds of its sale, to Grove's SubProxy Account (see [A.6.1.1.2.2.1.1.3.1.1.2 - SubProxy Account](d143241d-5819-432d-a6ba-892961502838)). The AVAX may first be transferred, in the Grove Spell included in the January 14, 2027 Executive Vote, to a multisig on Avalanche controlled by Grove, which sells the AVAX and transfers the proceeds of the sale to Grove's SubProxy Account. The transfer must be completed within seven (7) days after the AVAX is transferred out of the Grove ALM Proxy on Avalanche.
+
 #### A.2.8.2.3 - Ecosystem Accord 3: Sky And Keel [Core]  <!-- UUID: 63a88b08-e6cd-48bf-9cec-64ce7e42ae0e -->
 
 The subdocuments herein record the terms of agreement between Sky and Keel as agreed in Ecosystem Accord 3.
