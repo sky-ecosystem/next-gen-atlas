@@ -794,7 +794,7 @@ In deciding whether and when to make manual changes, the signers of the Operator
 
 - the recommended values displayed in the stUSDS Dashboard;
 - the materiality of the change;
-- the occurrence of weekends and holidays, including Calendar Exceptions to the Monthly Governance Cycle (see [A.1.12.1 - Calendar Exceptions](6c0810e2-390d-4efb-8b31-f36a7f6e1a05)); and
+- the occurrence of weekends and holidays, including Calendar Exceptions to the Monthly Governance Cycle (see [A.1.11.1 - Calendar Exceptions](6c0810e2-390d-4efb-8b31-f36a7f6e1a05)); and
 - such other factors as the signers of the Operator Multisig and the Core Council Risk Advisor deem relevant.
 
 ###### A.4.4.1.3.8.5.2.3 - Review By Core Facilitator And Core Council Risk Advisor [Core]  <!-- UUID: 7318d160-e182-4276-bdf9-7dfc86ca77a5 -->
@@ -977,10 +977,10 @@ The SubProxyMethods contract does not itself restrict which destination is speci
 
 ##### A.4.6.2.1.3 - Execution [Core]  <!-- UUID: 60000393-7e7c-4aa4-928c-30a1a562fa77 -->
 
-A call to the SubProxyMethods contract is included in the Sky Core Spell and executed as specified in [A.1.10.2.4.13 - Spell Execution Process And Retro (Step 13)](761cd866-17a9-47f5-8ae6-ab1788371be1).
+A call to the SubProxyMethods contract is included in the Sky Core Spell and executed as specified in [A.1.9.2.4.13 - Spell Execution Process And Retro (Step 13)](761cd866-17a9-47f5-8ae6-ab1788371be1).
 
 Unlike a standard Agent Spell, it is not executed or whitelisted through the Agent's StarGuard contract.
 
 ##### A.4.6.2.1.4 - Governance Process [Core]  <!-- UUID: 813a123a-d6e1-4ef2-bc55-716b50732721 -->
 
-The Agent whose SubProxy is acted on via the SubProxyMethods contract must post a request on the Sky Forum authorizing the action. This request must include a reference to the Atlas document authorizing the action for that Agent.
+An action via the SubProxyMethods contract must be authorized by a Sky Core Atlas document that names the Executive Vote that includes the action and the destination address.

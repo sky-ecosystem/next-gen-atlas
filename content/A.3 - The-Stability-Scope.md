@@ -154,7 +154,7 @@ The Agent Credit Line Borrow Rate is the annual percentage rate that Agents must
 
 ##### A.3.1.2.5.1 - Relationship To Base Rate [Core]  <!-- UUID: 4659cbf0-78c2-469b-8432-883e5c931dd1 -->
 
-The Agent Credit Line Borrow Rate is equal to the Base Rate unless variable pricing has been activated pursuant to [A.1.10.2.3.2.2.1.4.2.1 - Use Of Prime Spell Security Registry In Prime Agent Credit Rating System](4c165fcc-59e5-45c8-866d-c5c68192e591). Upon activation, the Agent Credit Line Borrow Rate will vary by Prime Agent according to its Credit Rating.
+The Agent Credit Line Borrow Rate is equal to the Base Rate unless variable pricing has been activated pursuant to [A.1.9.2.3.2.2.1.4.2.1 - Use Of Prime Spell Security Registry In Prime Agent Credit Rating System](4c165fcc-59e5-45c8-866d-c5c68192e591). Upon activation, the Agent Credit Line Borrow Rate will vary by Prime Agent according to its Credit Rating.
 
 ##### A.3.1.2.5.2 - Subsidized Rate [Core]  <!-- UUID: ceceb90b-57d1-43db-9e52-133532c373fd -->
 
@@ -1283,7 +1283,7 @@ The Total Lines Of Code $\text{TotalLinesOfCode}$ is the total number of lines o
 
 ###### A.3.2.2.1.2.2.5.1.2 - Effectiveness Coefficient [Core]  <!-- UUID: d281c572-ff98-43ba-a01d-e54657b50ab9 -->
 
-The Effectiveness Coefficient $\text{effectivenessCoefficient}$ is the weight applied to an audit in the Effective Audit Value. It is set by the category of the audit firm that performed the audit, as specified in [A.1.10.1.3.3 - Recognized Audit Firms](4a6e09e6-9e9d-45f0-923a-9c842faa7708). Audits from other firms are excluded from the calculation of the Audit Factor.
+The Effectiveness Coefficient $\text{effectivenessCoefficient}$ is the weight applied to an audit in the Effective Audit Value. It is set by the category of the audit firm that performed the audit, as specified in [A.1.9.1.3.3 - Recognized Audit Firms](4a6e09e6-9e9d-45f0-923a-9c842faa7708). Audits from other firms are excluded from the calculation of the Audit Factor.
 
 ###### A.3.2.2.1.2.2.5.1.2.1 - Category 1 Effectiveness Coefficient [Core]  <!-- UUID: b4a13cfc-1fef-47da-a350-6e81346203f4 -->
 
@@ -2271,7 +2271,7 @@ Core GovOps may impose whatever restrictions it deems necessary on the usage of 
 
 ###### A.3.2.2.7.2.1.4 - Conservatorship For Breach Of Capital Requirements [Core]  <!-- UUID: 5c3dd35a-0c67-44c2-b51b-d40bc865af85 -->
 
-In the event that less extreme measures are not adequate to address the capital shortfall, Core GovOps may seek to put the Prime Agent into conservatorship, in which case the Sky Core Facilitator takes direct control of the Prime Agent to maximize value for Sky and other Prime Agent stakeholders. Seeking to put a Prime Agent into conservatorship requires immediate escalation to Sky Core Governance and requires an expedited Executive Vote as specified in [A.1.9.1.5.4.1 - Known And Uncontentious Remedies](3f5f79fa-698c-42db-a941-ead5a5d0aa48).
+In the event that less extreme measures are not adequate to address the capital shortfall, Core GovOps may seek to put the Prime Agent into conservatorship, in which case the Sky Core Facilitator takes direct control of the Prime Agent to maximize value for Sky and other Prime Agent stakeholders. Seeking to put a Prime Agent into conservatorship requires immediate escalation to Sky Core Governance and requires an expedited Executive Vote as specified in [A.1.8.1.5.4.1 - Known And Uncontentious Remedies](3f5f79fa-698c-42db-a941-ead5a5d0aa48).
 
 ###### A.3.2.2.7.2.2 - Penalty Mechanisms For Operational Executor Agents [Core]  <!-- UUID: a56f0e2a-2e3e-45a5-8aac-c7708ff4e20d -->
 
@@ -2283,7 +2283,7 @@ In the near term there are no penalties for Operational Executor Agents for fail
 
 ###### A.3.2.2.7.2.2.2 - Termination Of Executor Accord [Core]  <!-- UUID: 782d49c6-e4db-4d4a-be29-3f005cd654c1 -->
 
-In the event that Core GovOps determines that the Operational Executor Agent is not appropriately supervising the activities of the Prime Agent, Core GovOps may terminate the respective Executor Accord. This requires an immediate escalation to Sky Governance and requires an expedited Executive Vote as specified in [A.1.9.1.5.4.1 - Known And Uncontentious Remedies](3f5f79fa-698c-42db-a941-ead5a5d0aa48). Core GovOps must arrange for another Operational Executor Agent to stand in until the Prime Agent can Invoke the Executor Accord Primitive to enter into a new Executor Accord. The Prime Agent must suspend all operations until a new Executor Accord is voted on and formally integrated into the Agent’s Artifact.
+In the event that Core GovOps determines that the Operational Executor Agent is not appropriately supervising the activities of the Prime Agent, Core GovOps may terminate the respective Executor Accord. This requires an immediate escalation to Sky Governance and requires an expedited Executive Vote as specified in [A.1.8.1.5.4.1 - Known And Uncontentious Remedies](3f5f79fa-698c-42db-a941-ead5a5d0aa48). Core GovOps must arrange for another Operational Executor Agent to stand in until the Prime Agent can Invoke the Executor Accord Primitive to enter into a new Executor Accord. The Prime Agent must suspend all operations until a new Executor Accord is voted on and formally integrated into the Agent’s Artifact.
 
 ###### A.3.2.2.7.2.3 - Escalation To Sky Governance [Core]  <!-- UUID: 7ff23236-91c4-4c5c-b462-d4427b03bfd4 -->
 
@@ -3742,7 +3742,7 @@ When a collateral type threatens the security or solvency of the Sky Protocol, a
 
 Expedited offboardings must proceed pursuant to the following requirements:
 
-- The Offboarding Proposal must state that the offboarding should be expedited due to an emergency or urgent concern, as defined in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225)**.**
+- The Offboarding Proposal must state that the offboarding should be expedited due to an emergency or urgent concern, as defined in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225)**.**
 - The Offboarding Proposal must explicitly reference this Atlas document.
 
 ###### A.3.7.1.5.4.2 - Announcements [Core]  <!-- UUID: b83a3a8b-a5ab-4eed-abf0-31842ebbfa29 -->
@@ -3755,9 +3755,9 @@ If losses exceed a Prime Agent’s capital and cannot be absorbed by the Sky Sur
 
 ##### A.3.7.1.6.1 - Implementation [Core]  <!-- UUID: 4381df75-0d4f-4f17-a263-f796cc33be27 -->
 
-In the near term, transfers are made through Executive Votes and may be made through Emergency Spells (see [A.1.10.5 - Emergency Spells](b8266c11-3a84-4bbe-abe2-de9474f74ffd)) as part of the Emergency Response System (see [A.1.9.1 - Emergency Response](20dcf582-8862-48b3-9ca9-c3703871bd14)).
+In the near term, transfers are made through Executive Votes and may be made through Emergency Spells (see [A.1.9.5 - Emergency Spells](b8266c11-3a84-4bbe-abe2-de9474f74ffd)) as part of the Emergency Response System (see [A.1.8.1 - Emergency Response](20dcf582-8862-48b3-9ca9-c3703871bd14)).
 
-A solution must be developed to allow these transfers to be accomplished on an automated basis without waiting for the GSM Pause Delay (see [A.1.10.3 - Governance Security Delay Requirements](c5f0e955-0441-42e0-a6fc-eab875bba568)).
+A solution must be developed to allow these transfers to be accomplished on an automated basis without waiting for the GSM Pause Delay (see [A.1.9.3 - Governance Security Delay Requirements](c5f0e955-0441-42e0-a6fc-eab875bba568)).
 
 ##### A.3.7.1.6.2 - Post Backstop Settlement [Core]  <!-- UUID: 1edfed11-0234-4d15-b52b-37d7493565cd -->
 

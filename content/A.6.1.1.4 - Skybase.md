@@ -538,7 +538,7 @@ The documents herein define the process for using the Root Edit Primitive to upd
 
 ###### A.6.1.1.4.2.2.2.2.1.2.3.1 - Root Edit Voting Process in Urgent and Emergency Situations [Core]  <!-- UUID: 5edc65d7-8023-4c03-b399-958c5f8869ff -->
 
-In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Skybase Prime" category), unless doing so would endanger Skybase or its users.
+In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Skybase Prime" category), unless doing so would endanger Skybase or its users.
 
 ###### A.6.1.1.4.2.2.2.2.1.3 - Data Repository [Core]  <!-- UUID: 6f533a79-4263-4b1b-9d47-9ab9e670f0f0 -->
 
@@ -915,6 +915,18 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 ###### A.6.1.1.4.2.5.1.1.2.10 - Kyber Instance Configuration Document Location [Core]  <!-- UUID: 221cb53c-d13f-4271-bc1f-5db385c163ec -->
 
 This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.1.2.10 - Kyber Instance Configuration Document](0a105e94-04ac-4c44-8d84-f8c89cc0935b).
+
+###### A.6.1.1.4.2.5.1.1.2.11 - Pendle SY-sUSDS Instance Configuration Document Location [Core]  <!-- UUID: f7b863aa-0988-41c8-8bdf-671214a46d89 -->
+
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.1.2.11 - Pendle SY-sUSDS Instance Configuration Document](e848a68c-85db-4105-8e27-2e0185dd29fb).
+
+###### A.6.1.1.4.2.5.1.1.2.12 - Sky.money USDS Flagship Vault Instance Configuration Document Location [Core]  <!-- UUID: 1606aebb-2596-488f-b2a8-eea3ec4e67fb -->
+
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.1.2.12 - Sky.money USDS Flagship Vault Instance Configuration Document](fe5339fb-3e96-47e9-b4bd-799ac0b4116c).
+
+###### A.6.1.1.4.2.5.1.1.2.13 - Sky.money USDS Risk Capital Vault Instance Configuration Document Location [Core]  <!-- UUID: a20a7970-35e3-4680-b057-f4ff6b667c3b -->
+
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.1.2.13 - Sky.money USDS Risk Capital Vault Instance Configuration Document](ec50e670-6354-4262-81d4-59b47caf962f).
 
 ###### A.6.1.1.4.2.5.1.1.3 - Completed Instances Directory [Core]  <!-- UUID: 3c43db85-3995-4c95-a85c-e72786a28501 -->
 
@@ -2090,6 +2102,214 @@ The payment details consist of a table where each entry represents a single paym
 
 The payment address of this Third Party Partner will be defined in a future iteration of the Skybase Artifact.
 
+###### A.6.1.1.4.2.5.1.2.11 - Pendle SY-sUSDS Instance Configuration Document [Core]  <!-- UUID: e848a68c-85db-4105-8e27-2e0185dd29fb -->
+
+The documents herein contain the Instance Configuration Document for the Pendle SY-sUSDS Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.2.11.1 - Parameters [Core]  <!-- UUID: 1f55f535-a641-40e4-8e04-5dfb1fb2bb00 -->
+
+The documents herein define the parameters of the Pendle SY-sUSDS Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.11.1.1 - Reward Code [Core]  <!-- UUID: f2c72344-748d-40ea-a82a-af3fe509e11b -->
+
+`1997`.
+
+###### A.6.1.1.4.2.5.1.2.11.1.2 - Tracking Methodology [Core]  <!-- UUID: 2ce12024-4582-4632-ae9d-7cd3e3cdf8f8 -->
+
+This Instance uses an Alternative Tracking Methodology, as permitted by [A.2.2.9.1.2.1.1.2.6 - Alternative Tracking Methodologies](5eba1c21-4e93-4a0a-aa10-e99bcfa65f16).
+
+The sUSDS held in the following Pendle SY-sUSDS contracts on Ethereum Mainnet is attributed to this Instance, reconstructed from sUSDS Transfer events into and out of each contract:
+
+- `0xbe3d4ec488a0a042bb86f9176c24f8cd54018ba7`
+- `0x5e4cecc6676ef448f20822d2449bc1bde1432eb4`
+
+Principal Token, Yield Token and liquidity provider balances are not included. Each contract is counted once, however many markets or expiries share it. Balances are time-weighted over each reward period.
+
+Balances that are attributed to another Reward Code under another Tracking Methodology are excluded from this Instance, so that the same balance is not counted for two Reward Code holders.
+
+###### A.6.1.1.4.2.5.1.2.11.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 1302ed28-c09f-42fc-80c4-7831b1ce7de4 -->
+
+The documents herein define the custom parameters of the Pendle SY-sUSDS Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.2.11.2 - Operational Process Definition [Core]  <!-- UUID: b3265468-cfd0-471f-ade9-d1b84ce41cdc -->
+
+The documents herein define the process for the ongoing management of the Pendle SY-sUSDS Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.11.2.1 - Routine Protocol [Core]  <!-- UUID: d7836235-fcc9-40fd-b05c-2265f519fbde -->
+
+This document defines the protocol for routine ongoing management of the Pendle SY-sUSDS Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.2.11.2.1.1 - Agent Customizations [Core]  <!-- UUID: 55d99d18-54a0-4034-b750-8e6167a06326 -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.2.11.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 7b5a000e-f1a6-4796-bb8a-15f4dab9a280 -->
+
+The documents herein define the protocol for non-routine ongoing management of the Pendle SY-sUSDS Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.11.2.3 - Emergency Protocol [Core]  <!-- UUID: 3ff74737-42b5-4b3c-b9de-193e77e5f97f -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Pendle SY-sUSDS Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.11.3 - Data Repository [Core]  <!-- UUID: ab3b9580-ed68-4bdf-b8b6-2cc777ace833 -->
+
+The documents herein contain data relevant to the Pendle SY-sUSDS Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.11.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 2fc0109a-a9f7-41f7-bdd0-8445c1e0f8f3 -->
+
+The Distribution Reward payments for the Pendle SY-sUSDS Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.2.11.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: a854df20-1137-4399-af11-5dac1c6a750f -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.2.12 - Sky.money USDS Flagship Vault Instance Configuration Document [Core]  <!-- UUID: fe5339fb-3e96-47e9-b4bd-799ac0b4116c -->
+
+The documents herein contain the Instance Configuration Document for the Sky.money USDS Flagship Vault Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.2.12.1 - Parameters [Core]  <!-- UUID: 8a6041b3-242b-4fd8-892e-3aaf14c893df -->
+
+The documents herein define the parameters of the Sky.money USDS Flagship Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.12.1.1 - Reward Code [Core]  <!-- UUID: e0ba6360-0b77-45df-9882-ba92e815f076 -->
+
+`1998`.
+
+###### A.6.1.1.4.2.5.1.2.12.1.2 - Tracking Methodology [Core]  <!-- UUID: 393c0563-42a6-4223-9186-d95b51cff035 -->
+
+This Instance uses an Alternative Tracking Methodology, as permitted by [A.2.2.9.1.2.1.1.2.6 - Alternative Tracking Methodologies](5eba1c21-4e93-4a0a-aa10-e99bcfa65f16).
+
+The balances attributed to this Instance are the USDS held directly by the Sky.money USDS Flagship vault (`0xe15fcc81118895b67b6647bbd393182df44e11e0`) on Ethereum Mainnet, together with the vault's share of the unborrowed USDS in each Morpho Blue market it supplies through its adapter (`0xf94be39e8863183ff41194b5923627c90a34039d`).
+
+A market's unborrowed USDS is its total supplied assets less its total borrowed assets. The vault's share of that USDS is the number of supply shares its adapter holds in the market, divided by the market's total supply shares. The total includes the supply shares of every lender in the market and any supply shares issued to the protocol as fees. Only markets whose loan token is USDS are included. Borrowed balances and collateral are not included, and balances are time-weighted over each reward period.
+
+The USDS held directly by the vault is reconstructed from USDS Transfer events independently of the vault's market positions, so that transfers between the vault and its adapter are not counted twice. Balances held in the adapter's own account are not included.
+
+Balances that are attributed to another Reward Code under another Tracking Methodology are excluded from this Instance, so that the same balance is not counted for two Reward Code holders.
+
+###### A.6.1.1.4.2.5.1.2.12.1.3 - Custom Instance Parameters [Core]  <!-- UUID: 6e1c91f2-1d81-4f49-b39f-8b459bfbbb3a -->
+
+The documents herein define the custom parameters of the Sky.money USDS Flagship Vault Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.2.12.2 - Operational Process Definition [Core]  <!-- UUID: bb32ae5d-e7aa-488a-afe0-ebc4e8159494 -->
+
+The documents herein define the process for the ongoing management of the Sky.money USDS Flagship Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.12.2.1 - Routine Protocol [Core]  <!-- UUID: bd3cde5c-ffd2-49dd-b39b-7e69d4f3000c -->
+
+This document defines the protocol for routine ongoing management of the Sky.money USDS Flagship Vault Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.2.12.2.1.1 - Agent Customizations [Core]  <!-- UUID: d6e34ebf-8fd1-47bb-994e-19eee6244b3f -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.2.12.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 0a7deeb9-8983-4d88-86d5-9da5aa16fe12 -->
+
+The documents herein define the protocol for non-routine ongoing management of the Sky.money USDS Flagship Vault Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.12.2.3 - Emergency Protocol [Core]  <!-- UUID: 84c8355f-5613-4ddf-bfbe-0dc16e64c37f -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Sky.money USDS Flagship Vault Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.12.3 - Data Repository [Core]  <!-- UUID: cd10b24c-c16f-4375-956d-36111e74ed97 -->
+
+The documents herein contain data relevant to the Sky.money USDS Flagship Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.12.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 0133761d-d128-4d5a-afd2-55108fe956e5 -->
+
+The Distribution Reward payments for the Sky.money USDS Flagship Vault Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.2.12.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: d8a19efe-5331-448a-9aca-9829ea097a46 -->
+
+The Distribution Reward Payments are:
+
+###### A.6.1.1.4.2.5.1.2.13 - Sky.money USDS Risk Capital Vault Instance Configuration Document [Core]  <!-- UUID: ec50e670-6354-4262-81d4-59b47caf962f -->
+
+The documents herein contain the Instance Configuration Document for the Sky.money USDS Risk Capital Vault Distribution Reward Primitive Instance.
+
+###### A.6.1.1.4.2.5.1.2.13.1 - Parameters [Core]  <!-- UUID: 666ab031-e3e2-49a3-b5b0-b5c2eaaac6a0 -->
+
+The documents herein define the parameters of the Sky.money USDS Risk Capital Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.13.1.1 - Reward Code [Core]  <!-- UUID: aa66d3c0-16b1-4760-9c44-f2454919abf5 -->
+
+`1999`.
+
+###### A.6.1.1.4.2.5.1.2.13.1.2 - Tracking Methodology [Core]  <!-- UUID: c639a52b-5bd3-4382-9b60-552c6ee89296 -->
+
+This Instance uses an Alternative Tracking Methodology, as permitted by [A.2.2.9.1.2.1.1.2.6 - Alternative Tracking Methodologies](5eba1c21-4e93-4a0a-aa10-e99bcfa65f16).
+
+The balances attributed to this Instance are the USDS held directly by the Sky.money USDS Risk Capital vault (`0xf42bca228d9bd3e2f8ee65fec3d21de1063882d4`) on Ethereum Mainnet, together with the vault's share of the unborrowed USDS in each Morpho Blue market it supplies through its adapter (`0xaaf8bf4b6e8ccb74b7f5e96d4a27ff967c1eef74`).
+
+A market's unborrowed USDS is its total supplied assets less its total borrowed assets. The vault's share of that USDS is the number of supply shares its adapter holds in the market, divided by the market's total supply shares. The total includes the supply shares of every lender in the market and any supply shares issued to the protocol as fees. Only markets whose loan token is USDS are included. Borrowed balances and collateral are not included, and balances are time-weighted over each reward period.
+
+The USDS held directly by the vault is reconstructed from USDS Transfer events independently of the vault's market positions, so that transfers between the vault and its adapter are not counted twice. Balances held in the adapter's own account are not included.
+
+Balances that are attributed to another Reward Code under another Tracking Methodology are excluded from this Instance, so that the same balance is not counted for two Reward Code holders.
+
+###### A.6.1.1.4.2.5.1.2.13.1.3 - Custom Instance Parameters [Core]  <!-- UUID: a4faa359-ac87-4f6b-9380-8fd559e8c513 -->
+
+The documents herein define the custom parameters of the Sky.money USDS Risk Capital Vault Instance of the Distribution Reward Primitive, if any.
+
+###### A.6.1.1.4.2.5.1.2.13.2 - Operational Process Definition [Core]  <!-- UUID: 540dc175-78c0-459f-b74e-a09799916b14 -->
+
+The documents herein define the process for the ongoing management of the Sky.money USDS Risk Capital Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.13.2.1 - Routine Protocol [Core]  <!-- UUID: 88de4b5f-5734-4c13-85b4-3aacc4aac60a -->
+
+This document defines the protocol for routine ongoing management of the Sky.money USDS Risk Capital Vault Instance. This Instance inherits the base class of operational logic defined in [A.2.2.9.1.2.4.1 - Routine Protocol](c2abdd22-fe0f-489e-b281-450e066db701), subject to the qualifications specified in [A.2.2.9.1.2.1.3.3.1 - Near-Term Process](05fb732b-de55-4886-81a7-7c5d4c13d2d2).
+
+Modifications to the base operational logic automatically propagate to this Instance. In future iterations of the Skybase Artifact, a version of the full process definition customized to Skybase will be included herein.
+
+###### A.6.1.1.4.2.5.1.2.13.2.1.1 - Agent Customizations [Core]  <!-- UUID: 80f500ac-937c-4bff-9684-1a1ae95d5e03 -->
+
+The Prime Agent may define instance-specific customization of the routine protocol to extend the baseline functionality defined in the Sky Core Atlas. This can include custom routines or processes layered on top of the inherited Sky Core logic. Any extensions must remain fully aligned with the requirements specified in the Sky Core Atlas. This document defines those customizations, if any.
+
+[No customization presently.]
+
+###### A.6.1.1.4.2.5.1.2.13.2.2 - Non-Routine Protocol [Core]  <!-- UUID: 3b5c160a-5262-4404-a9e2-04a34e3c754e -->
+
+The documents herein define the protocol for non-routine ongoing management of the Sky.money USDS Risk Capital Vault Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.13.2.3 - Emergency Protocol [Core]  <!-- UUID: 89558ea5-f7ee-43f3-b4ad-6acf66559661 -->
+
+The documents herein define the protocol for handling emergency situations in the ongoing management of the Sky.money USDS Risk Capital Vault Instance of this Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.13.3 - Data Repository [Core]  <!-- UUID: e0ae4247-3f6b-4392-af03-2634f4b8a74d -->
+
+The documents herein contain data relevant to the Sky.money USDS Risk Capital Vault Instance of the Distribution Reward Primitive.
+
+###### A.6.1.1.4.2.5.1.2.13.3.1 - Distribution Reward Payments [Active Data Controller]  <!-- UUID: 3dee1a55-06a6-4c5e-a6fc-8902babe264e -->
+
+The Distribution Reward payments for the Sky.money USDS Risk Capital Vault Instance of the Distribution Reward Primitive are defined as Active Data.
+
+The Active Data is updated as follows:
+
+- The Responsible Party is Operational GovOps.
+- The Update Process must follow the protocol for ‘Direct Edit’.
+
+###### A.6.1.1.4.2.5.1.2.13.3.1.0.6.1 - List Of Distribution Reward Payments [Active Data]  <!-- UUID: 1363b581-9b4b-4ded-80c4-83143f6b88d9 -->
+
+The Distribution Reward Payments are:
+
 ##### A.6.1.1.4.2.5.1.3 - Completed Instances [Core]  <!-- UUID: 44389e6f-b48e-4426-a6c8-110ec76ebea1 -->
 
 The Instances of the Distribution Reward Primitive with `Completed` Status are stored herein.
@@ -2209,7 +2429,7 @@ This Instance’s associated Instance Configuration Document is located at [A.6.
 
 ###### A.6.1.1.4.2.5.2.1.2.3 - Morpho Instance Configuration Document Location [Core]  <!-- UUID: a050d87d-8918-4bf7-a0ae-0314d7e85b42 -->
 
-This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.2.2.3 Morpho Instance Configuration Document](c18c7746-de43-492b-82f6-6735effa6508).
+This Instance’s associated Instance Configuration Document is located at [A.6.1.1.4.2.5.2.2.3 - Morpho Instance Configuration Document](c18c7746-de43-492b-82f6-6735effa6508).
 
 ###### A.6.1.1.4.2.5.2.1.3 - Completed Instances Directory [Core]  <!-- UUID: d9541cd3-07a3-41c7-99ee-c486d4271567 -->
 
