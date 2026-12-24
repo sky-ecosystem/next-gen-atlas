@@ -227,7 +227,7 @@ Prime Agents maintain and automate Sky features in new markets, and innovate cus
 
 Halo Agents are Agents that wrap assets, such as real-world assets and business infrastructure, and provide a standardized interface through which Prime Agents can invest in those assets. Halo Agents do not access the Sky Primitives directly. Halo Agents will be further specified in a future iteration of the Atlas.
 
-The Agent Artifact of a Halo Agent is located inside the Agent Artifact of a Prime Agent. Sky Core Halos have no Agent Artifact, as specified in [A.1.14.6.1 - Definition Of Sky Core Halos](097be889-3e2c-463a-ac49-8fc79059253c).
+The Agent Artifact of a Halo Agent is located inside the Agent Artifact of a Prime Agent. Sky Core Halos have no Agent Artifact, as specified in [A.1.13.6.1 - Definition Of Sky Core Halos](097be889-3e2c-463a-ac49-8fc79059253c).
 
 #### A.0.1.1.44 - Executor Agent [Core]  <!-- UUID: ac514975-66ad-4b43-8f76-42cac5ca599d -->
 
@@ -283,21 +283,17 @@ A Non-Fungible Allocation Token (NFAT) is an ERC-721 token that represents a cla
 
 An NFAT Facility administers a single credit deal between a Halo Agent and one or more Prime Agents. It consists of an NFAT Facility Contract and an NFAT Facility Diamond PAU. The Halo Agent initializes the NFAT Facility, operates the [A.2.2.10.1.1.1.2.3.1.2.27 - NFAT Halo Facet](cf231b22-ce7f-4719-b592-6c539c63cb22) on the Controller of the NFAT Facility Diamond PAU, and owns the ALM Proxy of the NFAT Facility Diamond PAU, which is the designated recipient of the NFAT Facility Contract. Prime Agents act as subscribers, committing USDS to the NFAT Facility through the [A.2.2.10.1.1.1.2.3.1.2.26 - NFAT Prime Facet](78e90576-2104-4331-ad42-f60a937a2a45).
 
-#### A.0.1.1.56 - Conformance [Core]  <!-- UUID: cb66c28b-c05f-4ccc-ad44-f05aacf78b9c -->
-
-Conformance characterizes the state in which a Synome Document accurately operationalizes the principles, rules, and processes specified by the Atlas Documents.
-
-#### A.0.1.1.57 - Independent Governance [Core]  <!-- UUID: 6e1c1d71-7f57-4842-9767-7de8f27a532a -->
+#### A.0.1.1.56 - Independent Governance [Core]  <!-- UUID: 6e1c1d71-7f57-4842-9767-7de8f27a532a -->
 
 Independent Governance is the state of a Prime Agent that has a token and an established governance process by which the token's holders can produce binding decisions directing the Agent.
 
-#### A.0.1.1.58 - Sky Frontier Foundation [Core]  <!-- UUID: 05d714e5-9428-4978-ac57-e3885b4e4c41 -->
+#### A.0.1.1.57 - Sky Frontier Foundation [Core]  <!-- UUID: 05d714e5-9428-4978-ac57-e3885b4e4c41 -->
 
 The Sky Frontier Foundation is a foundation that supports the innovation, development, and acceleration of the Sky Ecosystem. Its mandate is to fund public goods infrastructure and self-sustainable activities to support long-term ecosystem growth.
 
 The Sky Frontier Foundation's multisig address is `0xca5183FB9997046fbd9bA8113139bf5a5Af122A0`.
 
-#### A.0.1.1.59 - Fortification Foundation [Core]  <!-- UUID: f44e6bf3-acf2-483e-af99-7cbee48c0c56 -->
+#### A.0.1.1.58 - Fortification Foundation [Core]  <!-- UUID: f44e6bf3-acf2-483e-af99-7cbee48c0c56 -->
 
 The Fortification Foundation is a foundation that addresses existential, long-term legal and political issues of the Sky Ecosystem. Its responsibilities include legal defense, IP protection, regulatory engagement, resilience, and unquantifiable risk management.
 

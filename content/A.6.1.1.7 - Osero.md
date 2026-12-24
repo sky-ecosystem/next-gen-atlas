@@ -534,7 +534,7 @@ The documents herein define the process for using the Root Edit Primitive to upd
 
 ###### A.6.1.1.7.2.2.2.2.1.2.3.1 - Root Edit Voting Process In Emergency Situations [Core]  <!-- UUID: 8d2ba042-109c-4819-89c3-023e8f1c3de2 -->
 
-In an Emergency Situation, as defined by the Sky Core Atlas in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Osero Prime" category), unless doing so would endanger Osero or its users.
+In an Emergency Situation, as defined by the Sky Core Atlas in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Osero Prime" category), unless doing so would endanger Osero or its users.
 
 ###### A.6.1.1.7.2.2.2.2.1.3 - Data Repository [Core]  <!-- UUID: 08286cf1-8c6f-4cd2-9898-92e4147c60e8 -->
 
@@ -2118,7 +2118,7 @@ The Osero Liquidity Layer uses the CCTP Facet ([A.2.2.10.1.1.1.2.3.1.2.3 - CCTP 
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.6 - Transfer Asset Facet [Core]  <!-- UUID: ad7725f9-7b9b-40b9-a721-fd03bb3406e9 -->
 
-The Osero Liquidity Layer uses the Transfer Asset Facet ([A.2.2.10.1.1.1.2.3.1.2.19 - Transfer Asset Facet](e59b91c8-05c9-47b2-a115-8a41b12de659)) to transfer USDS from the ALM Proxy to the ALM Proxy of the Test NFAT Facility Diamond PAU ([A.1.14.6.3.1.3.1.1.1.2.2 - NFAT Facility Diamond PAU](b2326892-7cd6-4752-ac35-d47e80c26992)), to fund the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258), as specified in [A.2.2.10.1.1.1.4.8.6.1 - Yield Treatment Exception](d5ad0fc3-277c-4ee2-9128-3f22f320b7e0).
+The Osero Liquidity Layer uses the Transfer Asset Facet ([A.2.2.10.1.1.1.2.3.1.2.19 - Transfer Asset Facet](e59b91c8-05c9-47b2-a115-8a41b12de659)) to transfer USDS from the ALM Proxy to the ALM Proxy of the Test NFAT Facility Diamond PAU ([A.1.13.6.3.1.3.1.1.1.2.2 - NFAT Facility Diamond PAU](b2326892-7cd6-4752-ac35-d47e80c26992)), to fund the interest payments of the [A.2.2.10.1.1.1.4.8 - NFAT Pilot](31a31991-9ece-4b75-80f1-60e8c0b9b258), as specified in [A.2.2.10.1.1.1.4.8.6.1 - Yield Treatment Exception](d5ad0fc3-277c-4ee2-9128-3f22f320b7e0).
 
 ###### A.6.1.1.7.2.6.1.2.2.1.2.1.7 - NFAT Prime Facet [Core]  <!-- UUID: 57fe3002-80f4-4c6f-98ad-7b3937913c23 -->
 
@@ -2387,7 +2387,7 @@ USDS
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.1.4 - NFAT Identifiers [Core]  <!-- UUID: 8ca4f24f-61d1-4154-bda6-1165615b336d -->
 
-The NFAT identifiers of the Test NFAT Facility are specified in [A.1.14.6.3.1.3.1.1.1.2.1.2 - NFAT Identifiers](e4570241-cb6b-4224-acc0-5f65ab9c7386).
+The NFAT identifiers of the Test NFAT Facility are specified in [A.1.13.6.3.1.3.1.1.1.2.1.2 - NFAT Identifiers](e4570241-cb6b-4224-acc0-5f65ab9c7386).
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.2 - Contract Addresses [Core]  <!-- UUID: 650a751e-3eec-419f-b4a5-4cab4e9f0bf8 -->
 
@@ -2395,7 +2395,7 @@ The documents herein define the Instance contract addresses.
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.2.1 - NFAT Facility Address [Core]  <!-- UUID: fca58cec-d32e-4c9a-b71a-8af4f3e705a3 -->
 
-The address of the Test NFAT Facility is specified in [A.1.14.6.3.1.3.1.1.1.2.1.1 - NFAT Facility Contract Address](f34d512c-f157-487f-b6cc-7ee8a5f49764).
+The address of the Test NFAT Facility is specified in [A.1.13.6.3.1.3.1.1.1.2.1.1 - NFAT Facility Contract Address](f34d512c-f157-487f-b6cc-7ee8a5f49764).
 
 ###### A.6.1.1.7.2.6.1.3.1.2.1.2.2.2 - Underlying Asset Address [Core]  <!-- UUID: 069cc144-83cd-4c84-a1a8-92467ce56632 -->
 
