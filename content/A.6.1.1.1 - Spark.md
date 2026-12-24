@@ -114,6 +114,8 @@ The documents herein define the custom parameters of the Single Instance of the 
 
 Spark Assets Foundation is an entity, the purpose of which is to support the Spark Liquidity Layer through real world engagements and allocations. Spark Assets Foundation will deploy assets which are held in the ALM Contracts.
 
+The address of the Spark Assets Foundation multisig that receives grants from the Spark SubProxy on the Ethereum Mainnet is `0xEabCb8C0346Ac072437362f1692706BA5768A911`.
+
 ###### A.6.1.1.1.2.1.1.3.1.1.7.2 - Spark Operations Multisig [Core]  <!-- UUID: bd810dc4-0881-4edb-aad6-8c7e98f5e6d8 -->
 
 The Spark Operations Multisig is the multisig wallet at 0x2E1b01adABB8D4981863394bEa23a1263CBaeDfC, on each chain where it is deployed. It is controlled by the Spark Foundation, and persons who sign transactions from it act on behalf of the Spark Foundation.
@@ -586,7 +588,7 @@ The documents herein define the process for using the Root Edit Primitive to upd
 
 ###### A.6.1.1.1.2.2.2.2.1.2.3.1 - Root Edit Voting Process in Urgent and Emergency Situations [Core]  <!-- UUID: 0310ac15-5915-4174-8270-29b3119ce39b -->
 
-In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Spark Prime" category), unless doing so would endanger Spark or its users.
+In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Spark Prime" category), unless doing so would endanger Spark or its users.
 
 ###### A.6.1.1.1.2.2.2.2.1.2.4 - Short-Term Transitionary Measures [Core]  <!-- UUID: 6ecef2b2-42c7-4bea-80f0-1cb1cd4e735d -->
 
@@ -1796,7 +1798,7 @@ The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.1
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.1.4 - ALM Relayer Multisig (Mainnet) Address [Core]  <!-- UUID: f8958f39-6893-471a-bfd0-f72cb0aa0e4c -->
 
-The address of the Multisigs that has the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
+The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.1.5 - ALM Proxy (Mainnet) Contract [Core]  <!-- UUID: a29a6751-4809-446c-a659-0dd93ca40379 -->
 
@@ -1808,11 +1810,11 @@ The address of the ALM_RATE_LIMITS contract is: `0x7A5FD5cf045e010e62147F065cEAe
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.1.7 - ALM Proxy Freezable (Mainnet) Contract Address [Core]  <!-- UUID: a937f2e1-5f17-4c60-b007-fef5a7f00f5b -->
 
-The address of the ALM_PROXY_FREEZABLE contract is: `0x9Ad87668d49ab69EEa0AF091de970EF52b0D5178`
+The address of the ALM_PROXY_FREEZABLE contract is: `0xe5c6318456a7Cb6f74f93B4eee4616dB5fcef699`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.1.8 - ALM Proxy Freezable (Mainnet) Contract Version [Core]  <!-- UUID: 5879057d-df2d-4f23-8927-9c6e5160edd2 -->
 
-The version of the ALM_PROXY_FREEZABLE contract is: 1.1
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2 - Base [Core]  <!-- UUID: 339e27da-297e-458f-8420-546e085a51dd -->
 
@@ -1822,9 +1824,9 @@ The documents herein list the ALM Contract Addresses for the Spark Liquidity Lay
 
 The address of the ALM_CONTROLLER (ForeignController) contract is: `0x86036CE5d2f792367C0AA43164e688d13c5A60A8`
 
-###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.2 - ALM Controller (ForeignController Base) Contract Version Address [Core]  <!-- UUID: 2f264586-051d-4944-9c15-c271a2a8a0b5 -->
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.2 - ALM Controller (ForeignController Base) Contract Version [Core]  <!-- UUID: 2f264586-051d-4944-9c15-c271a2a8a0b5 -->
 
-The ALM_CONTROLLER (ForeignController) contract version is: 1.8
+The ALM_CONTROLLER (ForeignController) contract version is: 1.8.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.3 - ALM Freezer Multisig (Base) Address [Core]  <!-- UUID: 5147079e-3ff5-44c5-8039-5b1d3895ceec -->
 
@@ -1832,7 +1834,7 @@ The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.1
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.4 - ALM Relayer Multisig (Base) Address [Core]  <!-- UUID: 0d92d953-ce09-4f3a-a788-2f1dc7b190ed -->
 
-The address of the Multisigs that has the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
+The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.5 - ALM Proxy (Base) Contract [Core]  <!-- UUID: 425339ce-8e44-430b-ab8c-6c69f0b757e9 -->
 
@@ -1844,11 +1846,11 @@ The address of the ALM_RATE_LIMITS contract is: `0x983eC82E45C61a42FDDA7B3c43B8C
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.7 - ALM Proxy Freezable (Base) Contract Address [Core]  <!-- UUID: ab85b80b-096b-438d-ad9a-c4ece54274a8 -->
 
-The address of the ALM_PROXY_FREEZABLE contract is: `0xCBA0C0a2a0B6Bb11233ec4EA85C5bFfea33e724d`
+The address of the ALM_PROXY_FREEZABLE contract is: `0x92d7B06e5844e67174AE9E86bdCb06428482DDF9`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.2.8 - ALM Proxy Freezable (Base) Contract Version [Core]  <!-- UUID: 68dd49b4-4d08-4a4d-a0b2-a294526ca30c -->
 
-The version of the ALM_PROXY_FREEZABLE contract is: 1.1
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3 - Arbitrum [Core]  <!-- UUID: de02348b-d300-4b85-b7f9-5546106c5191 -->
 
@@ -1856,12 +1858,11 @@ This document contains the ALM Contract Addresses for the Spark Liquidity Layer 
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.1 - ALM Controller (ForeignController Arbitrum) Contract Address [Core]  <!-- UUID: 60979099-707d-497d-ad65-4fd6dd6c7cb0 -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract is:
-TBC
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0xC40611AC4Fff8572Dc5F02A238176edCF15Ea7ba`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.2 - ALM Controller (ForeignController Arbitrum) Contract Version [Core]  <!-- UUID: ea182fbb-586b-4df2-ac03-ea8291702649 -->
 
-The ALM_CONTROLLER (ForeignController) contract version is: 1.8
+The ALM_CONTROLLER (ForeignController) contract version is: 1.8.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.3 - ALM Freezer Multisig (Arbitrum) Address [Core]  <!-- UUID: 294230e0-d7f9-43c5-9f38-d19074b61d47 -->
 
@@ -1869,7 +1870,7 @@ The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.1
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.4 - ALM Relayer Multisig (Arbitrum) Address [Core]  <!-- UUID: d9bbc9dc-a8e9-413c-83ee-b6d1d3a2c2ec -->
 
-The address of the Multisigs that has the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
+The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.5 - ALM Proxy (Arbitrum) Contract [Core]  <!-- UUID: c671b407-fcb2-48eb-8217-2ec156b581ad -->
 
@@ -1879,17 +1880,25 @@ The address of the ALM_PROXY contract is: `0x92afd6F2385a90e44da3a8B60fe36f6cBe1
 
 The address of the ALM_RATE_LIMITS contract is: `0x19D08879851FB54C2dCc4bb32b5a1EA5E9Ad6838`
 
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.7 - ALM Proxy Freezable (Arbitrum) Contract Address [Core]  <!-- UUID: aa594f99-bc89-42c0-81c6-a8b770868209 -->
+
+The address of the ALM_PROXY_FREEZABLE contract is: `0x4eE67c8Db1BAa6ddE99d936C7D313B5d31e8fa38`
+
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.3.8 - ALM Proxy Freezable (Arbitrum) Contract Version [Core]  <!-- UUID: 616a9cc8-152c-45dc-ba21-ebc1b724b2f1 -->
+
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
+
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4 - Unichain [Core]  <!-- UUID: 6cd31b91-4309-49ae-8d23-2486129f3b20 -->
 
 This document contains the ALM Contract Addresses for the Spark Liquidity Layer on Unichain.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4.1 - ALM Controller (ForeignController Unichain) Contract Address [Core]  <!-- UUID: bcc685eb-d28c-4306-8b78-5639b1d31f6b -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract is: TBC
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0xF16DE710899C7bdd6D46873265392CCA68e5D5bA`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4.2 - ALM Controller (ForeignController Unichain) Contract Version [Core]  <!-- UUID: 17ff233f-2ada-4856-be5f-f3ba2616c1b7 -->
 
-The ALM_CONTROLLER (ForeignController) contract version is: 1.8
+The ALM_CONTROLLER (ForeignController) contract version is: 1.8.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4.3 - ALM Freezer Multisig (Unichain) Address [Core]  <!-- UUID: 23bb04f0-d312-4230-930d-27782b73b04f -->
 
@@ -1897,7 +1906,7 @@ The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.1
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4.4 - ALM Relayer Multisig (Unichain) Address [Core]  <!-- UUID: 351fc37c-0567-4fbc-bae0-975427192f29 -->
 
-The address of the Multisigs that has the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
+The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.4.5 - ALM Proxy (Unichain) Contract [Core]  <!-- UUID: 6affe08d-0c1c-4cbf-a100-4a04c58220bb -->
 
@@ -1913,11 +1922,11 @@ This document contains the ALM Contract Addresses for the Spark Liquidity Layer 
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.5.1 - ALM Controller (ForeignController Optimism) Contract Address [Core]  <!-- UUID: 1eaa9220-d5e2-44f2-83eb-232add8f04ff -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract is: TBC
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0x689502bc817E6374286af8f171Ed4715721406f7`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.5.2 - ALM Controller (ForeignController Optimism) Contract Version [Core]  <!-- UUID: 715c19b6-63bc-4eae-b8a4-0327e9a10c71 -->
 
-The ALM_CONTROLLER (ForeignController) contract version is: 1.8
+The ALM_CONTROLLER (ForeignController) contract version is: 1.8.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.5.3 - ALM Freezer Multisig (Optimism) Address [Core]  <!-- UUID: a4cb2345-64a9-4e1f-b084-c25f6df7082a -->
 
@@ -1925,7 +1934,7 @@ The address of the Multisig that has the Freezer Role is specified in [A.6.1.1.1
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.5.4 - ALM Relayer Multisig (Optimism) Address [Core]  <!-- UUID: 1ce78bd7-1a4f-4389-b4dc-f2f7ab9e2b33 -->
 
-The address of the Multisigs that has the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
+The addresses of the Multisigs that have the Relayer Role are specified in [A.6.1.1.1.2.6.1.2.1.2.2.1.1 - Address](67bf2799-8d57-44be-82e4-827912ff30df) and [A.6.1.1.1.2.6.1.2.1.2.2.2.1 - Address](567e4905-2b05-493e-95ac-8a4d20afed2b).
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.5.5 - ALM Proxy (Optimism) Contract [Core]  <!-- UUID: f1895dfc-a18c-4009-bfd3-1c16c9a62092 -->
 
@@ -1941,11 +1950,11 @@ This document contains the ALM Contract Addresses for the Spark Liquidity Layer 
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.1 - ALM Controller (ForeignController Avalanche) Contract Address [Core]  <!-- UUID: 2a9bf1bb-81f7-40d2-a26d-2cc7e729913f -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract address is: `0x4eE67c8Db1BAa6ddE99d936C7D313B5d31e8fa38`
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0x4eE67c8Db1BAa6ddE99d936C7D313B5d31e8fa38`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.2 - ALM Controller (ForeignController Avalanche) Contract Version [Core]  <!-- UUID: 0bf9305e-df4e-4f12-9051-a4974fd7272c -->
 
-The ALM_CONTROLLER (ForeignController) contract version is: 1.8
+The ALM_CONTROLLER (ForeignController) contract version is: 1.8.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.3 - ALM Freezer Multisig (Avalanche) Address [Core]  <!-- UUID: abe7f425-65fd-4a3a-b70c-55a8f30e708d -->
 
@@ -1957,19 +1966,19 @@ The addresses of the Multisigs that have the Relayer Role are: `0x8a25A24EDE9482
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.5 - ALM Proxy (Avalanche) Contract [Core]  <!-- UUID: 179f186a-079b-4663-b06c-b21f9dec85ca -->
 
-The address of the ALM_PROXY contract is: `TBD`
+The address of the ALM_PROXY contract is: `0xecE6B0E8a54c2f44e066fBb9234e7157B15b7FeC`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.6 - ALM Rate Limits (Avalanche) Contract [Core]  <!-- UUID: 43462d47-89bf-4166-88de-8601eb6ac7ad -->
 
-The address of the ALM_RATE_LIMITS contract is: `TBD`
+The address of the ALM_RATE_LIMITS contract is: `0xb79972e8B21f0dE911E65AC342ac85ad38C9A77a`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.7 - ALM Proxy Freezable (Avalanche) Contract Address [Core]  <!-- UUID: 4eb4959c-a91b-4a00-a605-138ac53b0786 -->
 
-The address of the ALM_PROXY_FREEZABLE contract is: `0x45d91340B3B7B96985A72b5c678F7D9e8D664b62`
+The address of the ALM_PROXY_FREEZABLE contract is: `0x93c81ADc7F98FdBC8C7a15eCBeD312c8F6adbcB3`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.8 - ALM Proxy Freezable (Avalanche) Contract Version [Core]  <!-- UUID: 7594b5c7-8ba4-4b81-a737-acb76858d762 -->
 
-The version of the ALM_PROXY_FREEZABLE contract is: 1.1
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.6.9 - Governance Bridge Protection [Core]  <!-- UUID: dfffb528-049b-4f11-98cd-25c908d3385a -->
 
@@ -2001,7 +2010,7 @@ This document contains the ALM Contract Addresses for the Spark Liquidity Layer 
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.1 - ALM Controller (ForeignController Robinhood Chain) Contract Address [Core]  <!-- UUID: 48b6b65d-6a28-4d33-a026-8dd6e646c610 -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract address is: `0xcf8d58A6eeF2a1cae2Ce69bC463b1178FB76bA1E`
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0xcf8d58A6eeF2a1cae2Ce69bC463b1178FB76bA1E`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.2 - ALM Controller (ForeignController Robinhood Chain) Contract Version [Core]  <!-- UUID: 13fcfb0e-3628-4dd1-9823-cdc99b478d97 -->
 
@@ -2013,7 +2022,7 @@ The address of the Multisig that has the Freezer Role is: `0x2d5Aa449FB8C5646C81
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.4 - ALM Relayer Multisig (Robinhood Chain) Address [Core]  <!-- UUID: 88d4702c-da76-4fe8-a748-65f558953276 -->
 
-The address of the Multisig that has the Relayer Role is: `0x0ca8f938Aba2214eA11eb451e795A8ef7B720C18`.
+The addresses of the Multisigs that have the Relayer Role are: `0x0ca8f938Aba2214eA11eb451e795A8ef7B720C18` and `0x52CC27896e641Cbe88F0aD36480839961A47CdF8`.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.5 - ALM Proxy (Robinhood Chain) Contract [Core]  <!-- UUID: d19eab7d-e0b8-4be2-b672-40d7773c6119 -->
 
@@ -2023,13 +2032,21 @@ The address of the ALM_PROXY contract is: `0xfD2fD4B046136B540A56C11c75ac679AE7d
 
 The address of the ALM_RATE_LIMITS contract is: `0x5c1fDE9d4C7f1BF4bc5dEAA2a7752e56232c68a0`
 
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.7 - ALM Proxy Freezable (Robinhood Chain) Contract Address [Core]  <!-- UUID: 4a914d93-1dd8-44d5-a355-b57a1aa7fbf3 -->
+
+The address of the ALM_PROXY_FREEZABLE contract is: `0xAEa9f5dE56e6C20383a1fcC2C3629Dca0A92cE41`
+
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.7.8 - ALM Proxy Freezable (Robinhood Chain) Contract Version [Core]  <!-- UUID: 5dfb8b20-58f0-4aef-9f27-ce064a94b3ca -->
+
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
+
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8 - X Layer [Core]  <!-- UUID: 9c35c0e5-d7b9-4538-a87b-3290897e35e4 -->
 
 This document contains the ALM Contract Addresses for the Spark Liquidity Layer on X Layer.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.1 - ALM Controller (ForeignController X Layer) Contract Address [Core]  <!-- UUID: 63430cf9-0f5d-4a22-9879-6b9ecb8b9ee9 -->
 
-The address of the ALM_CONTROLLER (ForeignController) contract address is: `0xf9187C99Ee842beABE8e2e346d958315BFc9331f`
+The address of the ALM_CONTROLLER (ForeignController) contract is: `0xf9187C99Ee842beABE8e2e346d958315BFc9331f`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.2 - ALM Controller (ForeignController X Layer) Contract Version [Core]  <!-- UUID: 65892a16-5e68-4a90-a2e5-89139aaa6823 -->
 
@@ -2041,7 +2058,7 @@ The address of the Multisig that has the Freezer Role is: `0x90D8c80C028B4C09C0d
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.4 - ALM Relayer Multisig (X Layer) Address [Core]  <!-- UUID: 7248a5ae-a45e-46a1-9cee-a8cb0b391ff8 -->
 
-The address of the Multisig that has the Relayer Role is: `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB`.
+The addresses of the Multisigs that have the Relayer Role are: `0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB` and `0x9330edE0Fc6E3E0D47Ebf3C145efd569796aC7F5`.
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.5 - ALM Proxy (X Layer) Contract [Core]  <!-- UUID: eac738f2-1b92-4ea2-a3e7-79fd528ae587 -->
 
@@ -2050,6 +2067,14 @@ The address of the ALM_PROXY contract is: `0x83A914C361bB729EB6BEBC8C7bA993667A0
 ###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.6 - ALM Rate Limits (X Layer) Contract [Core]  <!-- UUID: bd7ba684-2c40-4290-b263-0de4fd1f9aad -->
 
 The address of the ALM_RATE_LIMITS contract is: `0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8`
+
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.7 - ALM Proxy Freezable (X Layer) Contract Address [Core]  <!-- UUID: a0d126c8-d7b7-4d24-ab9e-d35ef07a04e0 -->
+
+The address of the ALM_PROXY_FREEZABLE contract is: `0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94`
+
+###### A.6.1.1.1.2.6.1.2.1.1.1.2.8.8 - ALM Proxy Freezable (X Layer) Contract Version [Core]  <!-- UUID: 627f0563-97ab-4874-86e0-a6a1cdff511b -->
+
+The version of the ALM_PROXY_FREEZABLE contract is: 1.12.0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.1.3 - Diamond PAU Contracts [Core]  <!-- UUID: 75d44d51-0d4f-4fa1-8a4e-bee115250d97 -->
 
@@ -2326,28 +2351,24 @@ The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDR
 The maximum amount of USDS that can be deposited into the PSM (`LIMIT_PSM_DEPOSIT_USDS`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
-- `slope`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.4 - Base USDS Withdrawal Maximum [Core]  <!-- UUID: 2cac91fb-e1e2-443d-ad12-ee45211eba1d -->
 
 The maximum amount of USDS that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDS`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
-- `slope`: 0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.5 - Base sUSDS Deposit Maximum [Core]  <!-- UUID: f9e926e1-e127-42ec-883d-d11baecb0fd6 -->
 
 The maximum amount of sUSDS that can be deposited into the PSM (`LIMIT_PSM_DEPOSIT_SUSDS`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
-- `slope`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.6 - Base sUSDS Withdrawal Maximum [Core]  <!-- UUID: 521cc062-0b43-4d93-91c3-fdc29e4792f1 -->
 
 The maximum amount of sUSDS that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_SUSDS`) is specified in the document herein.
 
 - `maxAmount`: Unlimited
-- `slope`: 0
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.2.7 - USDC Base ALM Proxy Maximum [Core]  <!-- UUID: 59bc4c89-3edf-4a1b-a288-151cd5cfc624 -->
 
@@ -2371,8 +2392,8 @@ The documents herein list the current `RateLimits` for the Spark Liquidity Layer
 
 The maximum amount of USDC that can be deposited into the PSM (`LIMIT_PSM_DEPOSIT_USDC`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Spark Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Spark Artifact.
+- `maxAmount`: 50,000,000 USDC
+- `slope`: 50,000,000 USDC per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.2 - Arbitrum USDC Withdrawal Maximum [Core]  <!-- UUID: f7e5dc3b-b26c-4a44-9e0b-0b385ad22704 -->
 
@@ -2384,22 +2405,19 @@ The maximum amount of USDC that can be withdrawn from the PSM (`LIMIT_PSM_WITHDR
 
 The maximum amount of USDS that can be deposited into the PSM (`LIMIT_PSM_DEPOSIT_USDS`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Spark Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Spark Artifact.
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.4 - Arbitrum USDS Withdrawal Maximum [Core]  <!-- UUID: f5a14451-b476-46ea-91e8-009f6230ac3e -->
 
 The maximum amount of USDS that can be withdrawn from the PSM (`LIMIT_PSM_WITHDRAW_USDS`) is specified in the document herein.
 
-- `maxAmount`: This parameter will be specified in a future iteration of the Spark Artifact.
-- `slope`: This parameter will be specified in a future iteration of the Spark Artifact.
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.5 - Arbitrum sUSDS Deposit Maximum [Core]  <!-- UUID: 8be6ab2f-9b82-4727-be24-e2d6ac5c4c5f -->
 
 The maximum amount of sUSDS that can be deposited into the PSM (`LIMIT_PSM_DEPOSIT_SUSDS`) is specified in the document herein.
 
-- `maxAmount`: 10,000,000 USDS worth of sUSDS
-- `slope`: 5,000,000 USDS worth of sUSDS per day
+- `maxAmount`: Unlimited
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.6 - Arbitrum sUSDS Withdrawal Maximum [Core]  <!-- UUID: 127e7438-d797-4b3e-a464-230f8253f0d2 -->
 
@@ -2411,8 +2429,8 @@ The maximum amount of sUSDS that can be withdrawn from the PSM (`LIMIT_PSM_WITHD
 
 The maximum amount of USDT that can be sent to the Arbitrum ALM Proxy (`LIMIT_USDT_TO_DOMAIN`, hashed with Arbitrum domain) is specified in the document herein.
 
-- `maxAmount` (USDT): 5,000,000
-- `slope` (USDT/ day): 50,000,000
+- `maxAmount`: 5,000,000 USDT
+- `slope`: 50,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.3.8 - USDC Arbitrum ALM Proxy Maximum [Core]  <!-- UUID: f276868c-a73b-414f-8af2-908f222e7a51 -->
 
@@ -2609,16 +2627,16 @@ The documents herein list the current `RateLimits` for the Spark Liquidity Layer
 
 The maximum amount of USDG that can be transferred from the Robinhood Chain ALM Proxy is specified in the document herein.
 
-- `maxAmount` (USDG): 50,000,000
-- `slope` (USDG/ day): 250,000,000
+- `maxAmount`: 50,000,000 USDG
+- `slope`: 250,000,000 USDG per day
 - Recipient: `0x17C0F5345d1144fdF670D14719077be3842E5087`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.7.2 - USDG Robinhood Chain ALM Proxy Maximum [Core]  <!-- UUID: bb47f741-e64b-440c-822c-3937fe94e87e -->
 
 The maximum amount of USDG that can be sent to the Robinhood Chain ALM Proxy is specified in the document herein.
 
-- `maxAmount` (USDG): 50,000,000
-- `slope` (USDG/ day): 250,000,000
+- `maxAmount`: 50,000,000 USDG
+- `slope`: 250,000,000 USDG per day
 - Recipient: `0xf752cF318dfF2C01575c98741AA52e7a34d873Fd`
 
 ###### A.6.1.1.1.2.6.1.2.1.1.3.8 - X Layer [Core]  <!-- UUID: 76127cf5-4b2e-4c2f-8d8a-352759e5a149 -->
@@ -2629,8 +2647,8 @@ The documents herein list the current `RateLimits` for the Spark Liquidity Layer
 
 The maximum amount of USDT that can be sent to the X Layer ALM Proxy is specified in the document herein.
 
-- `maxAmount` (USDT): 5,000,000
-- `slope` (USDT/ day): 100,000,000
+- `maxAmount`: 5,000,000 USDT
+- `slope`: 100,000,000 USDT per day
 
 ###### A.6.1.1.1.2.6.1.2.1.1.4 - Diamond PAU Rate Limit IDs [Core]  <!-- UUID: cbb7bb48-b526-45f5-8725-0545e4168a8d -->
 
@@ -6547,7 +6565,7 @@ The documents herein contain specific off-chain parameters for this Instance.
 
 ###### A.6.1.1.1.2.6.1.3.1.6.5.2.5.1 - Interim Deployment [Core]  <!-- UUID: b1e85213-c320-4fab-86da-8b3395f8e7fc -->
 
-This Instance is currently defined as an Interim Deployment (see [A.1.10.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.1 - Ethereum Mainnet - USDC To OUSD Via Bridge Instance Configuration Document](ad4cd9c1-be82-4009-bbcd-7efd13086dd1) and [A.6.1.1.1.2.6.1.3.1.10.2 - Ethereum Mainnet - OUSD To USDC Via Bridge Instance Configuration Document](ab1fdc64-4e0a-449a-8f99-30d4672656c4), and not to each of them separately.
+This Instance is currently defined as an Interim Deployment (see [A.1.9.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.1 - Ethereum Mainnet - USDC To OUSD Via Bridge Instance Configuration Document](ad4cd9c1-be82-4009-bbcd-7efd13086dd1) and [A.6.1.1.1.2.6.1.3.1.10.2 - Ethereum Mainnet - OUSD To USDC Via Bridge Instance Configuration Document](ab1fdc64-4e0a-449a-8f99-30d4672656c4), and not to each of them separately.
 
 ###### A.6.1.1.1.2.6.1.3.1.6.5.2.5.1.1 - Maximum Allocation [Core]  <!-- UUID: 2428dc4b-b14b-4776-829a-905036e235e5 -->
 
@@ -7173,7 +7191,7 @@ The documents herein contain specific off-chain parameters for this Instance.
 
 ###### A.6.1.1.1.2.6.1.3.1.10.1.2.5.1 - Interim Deployment [Core]  <!-- UUID: 4e55f1e5-9abc-4ee5-a622-6ff2c21171f4 -->
 
-This Instance is currently defined as an Interim Deployment (see [A.1.10.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.2 - Ethereum Mainnet - OUSD To USDC Via Bridge Instance Configuration Document](ab1fdc64-4e0a-449a-8f99-30d4672656c4) and [A.6.1.1.1.2.6.1.3.1.6.5 - Ethereum Mainnet - Uniswap v4 OUSD/USDS Pool Instance Configuration Document](b80201fd-ef48-4d9e-b5b6-0b1d2a8b3769), and not to each of them separately.
+This Instance is currently defined as an Interim Deployment (see [A.1.9.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.2 - Ethereum Mainnet - OUSD To USDC Via Bridge Instance Configuration Document](ab1fdc64-4e0a-449a-8f99-30d4672656c4) and [A.6.1.1.1.2.6.1.3.1.6.5 - Ethereum Mainnet - Uniswap v4 OUSD/USDS Pool Instance Configuration Document](b80201fd-ef48-4d9e-b5b6-0b1d2a8b3769), and not to each of them separately.
 
 ###### A.6.1.1.1.2.6.1.3.1.10.1.2.5.1.1 - Maximum Allocation [Core]  <!-- UUID: 9b6859b3-120b-49b1-bbbe-1ff3f8628727 -->
 
@@ -7260,7 +7278,7 @@ The documents herein contain specific off-chain parameters for this Instance.
 
 ###### A.6.1.1.1.2.6.1.3.1.10.2.2.5.1 - Interim Deployment [Core]  <!-- UUID: 38093d6d-a522-4019-b2c2-0ff011d283a4 -->
 
-This Instance is currently defined as an Interim Deployment (see [A.1.10.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.1 - Ethereum Mainnet - USDC To OUSD Via Bridge Instance Configuration Document](ad4cd9c1-be82-4009-bbcd-7efd13086dd1) and [A.6.1.1.1.2.6.1.3.1.6.5 - Ethereum Mainnet - Uniswap v4 OUSD/USDS Pool Instance Configuration Document](b80201fd-ef48-4d9e-b5b6-0b1d2a8b3769), and not to each of them separately.
+This Instance is currently defined as an Interim Deployment (see [A.1.9.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein. These parameters, including the CRR of 100% and the maximum allocation of 20,000,000 USD, apply once across this Instance, [A.6.1.1.1.2.6.1.3.1.10.1 - Ethereum Mainnet - USDC To OUSD Via Bridge Instance Configuration Document](ad4cd9c1-be82-4009-bbcd-7efd13086dd1) and [A.6.1.1.1.2.6.1.3.1.6.5 - Ethereum Mainnet - Uniswap v4 OUSD/USDS Pool Instance Configuration Document](b80201fd-ef48-4d9e-b5b6-0b1d2a8b3769), and not to each of them separately.
 
 ###### A.6.1.1.1.2.6.1.3.1.10.2.2.5.1.1 - Maximum Allocation [Core]  <!-- UUID: 8cffc6d5-6617-4302-9e59-939159434e11 -->
 
@@ -13222,7 +13240,7 @@ The kill switch disables all borrowing across SparkLend markets in the event of 
 
 The kill switch is defined in terms of a threshold for specified pegged assets. If the ratio of the price of a specified asset to its peg is equal to or less than the threshold, then any user can trigger the kill switch to disable borrowing across all SparkLend markets.
 
-After the kill switch is triggered, markets can be reactivated by Sky Governance after resetting the kill switch. Resetting the kill switch is subject to the Governance Security Delay specified in [A.1.10.3 - Governance Security Delay Requirements](c5f0e955-0441-42e0-a6fc-eab875bba568).
+After the kill switch is triggered, markets can be reactivated by Sky Governance after resetting the kill switch. Resetting the kill switch is subject to the Governance Security Delay specified in [A.1.9.3 - Governance Security Delay Requirements](c5f0e955-0441-42e0-a6fc-eab875bba568).
 
 ###### A.6.1.1.1.3.2.1.1.4.1 - SparkLend Risk Parameters Kill Switch Current Configuration [Core]  <!-- UUID: d9e7ca3f-53f9-46aa-9e2c-c09f9d6392e1 -->
 
@@ -14644,7 +14662,7 @@ Before each settlement date, Galaxy stakes the SKY not yet delivered and earns t
 
 Spark governance decides, via the Root Edit Primitive, to which one or more delegates the voting power in connection with the SKY is delegated and, if to more than one, the amount or proportion delegated to each. Each staking position can delegate to only one delegate, so the SKY is held in as many staking positions as there are delegates. This section applies to the SKY once it is delivered to Spark Assets Foundation. Before delivery, while the SKY is held by Galaxy, Spark Assets Foundation does not control its voting power.
 
-Until Spark governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Aligned Delegates listed in [A.1.6.1.5 - List Of Recognized Aligned Delegates](79e4e209-2925-4074-95f5-28544117c680):
+Until Spark governance decides otherwise, the voting power in connection with one third (1/3) of the SKY is delegated to each of the following Aligned Delegates listed in [A.1.5.1.5 - List Of Recognized Aligned Delegates](79e4e209-2925-4074-95f5-28544117c680):
 
 - Cloaky
 - BLUE
@@ -15187,7 +15205,7 @@ Loans may be issued for the following durations:
 The minimum borrow rate for loans via Offchain Collateralized Lending arrangements must be the greater of the following at the time of issuance or renewal:
 
 - Sky Savings Rate + 0.3%
-- SOFR + 0%
+- SOFR
 
 ###### A.6.1.1.1.3.8.2.4.2.3 - Margin Call Cure Period [Core]  <!-- UUID: aedd10ee-5db1-4d38-b720-c451608c19e1 -->
 
@@ -15342,7 +15360,7 @@ Pending changes within the timelock must be able to be cancelled by any of the f
 
 ##### A.6.1.1.1.3.9.6.2 - Cancellation Reasons [Core]  <!-- UUID: 0e572cad-bdf2-437f-b272-0cd634424b19 -->
 
-Pending changes may be cancelled for the following reasons: misalignment or conflict with the Sky Atlas or Spark Artifact; excessive or unacceptable risk, as identified by the Sky Core Council; emergency situations, as defined in the Sky Atlas in [A.1.9 - Emergency Response System](1d940c6d-02ce-4c17-8057-cef13c1cc7ad); or cancellation requested by the Curator.
+Pending changes may be cancelled for the following reasons: misalignment or conflict with the Sky Atlas or Spark Artifact; excessive or unacceptable risk, as identified by the Sky Core Council; emergency situations, as defined in the Sky Atlas in [A.1.8 - Emergency Response System](1d940c6d-02ce-4c17-8057-cef13c1cc7ad); or cancellation requested by the Curator.
 
 For a change queued before governance approval, the Curator and the cancellation authority holders for the relevant smart contract instance are responsible for ensuring that the pending change is cancelled before it becomes executable if the related poll does not approve the exact pending change, including where the poll is not held, is withdrawn or cancelled, or closes without a valid approval result. The same responsibility applies on timing grounds only if the actual poll closing time, including any subsequent change to that time, leaves less than twenty (20) hours before the pending change becomes executable. A period of twenty (20) hours or more does not require cancellation on timing grounds; the other cancellation reasons and the duty to cancel unapproved changes remain applicable. Any actor authorized under [A.6.1.1.1.3.9.6.1 - Authorized Cancellers](f87333c8-ec5e-4483-83a9-791e1f9f9634) may fulfil this responsibility by cancelling the pending change; once it has been cancelled, no duplicate cancellation is required.
 

@@ -570,11 +570,11 @@ The documents herein define the process for using the Root Edit Primitive to upd
 
 ###### A.6.1.1.2.2.2.2.2.1.2.3.1 - Root Edit Voting Process in Urgent and Emergency Situations [Core]  <!-- UUID: 09e744a5-cf02-4a56-8acb-d30ee74f8a3f -->
 
-In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.9.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Grove Prime" category), unless doing so would endanger Grove or its users.
+In an Urgent or Emergency Situation, as defined by the Sky Core Atlas in [A.1.8.1.1 - Definition Of Emergency Situations](5eafb29e-84a0-4a53-a798-3f958c880225), the Operational Facilitator may allow a Root Edit to occur more quickly than the timeline specified above. Where feasible, the Operational Facilitator should announce the decision to deploy the emergency Root Edit protocol and provide their reasoning via a public Sky Forum post (under the "Grove Prime" category), unless doing so would endanger Grove or its users.
 
 ###### A.6.1.1.2.2.2.2.2.1.2.4 - Short-Term Transitionary Measures [Core]  <!-- UUID: a65302b4-5222-48a9-b37f-282498acb4d6 -->
 
-During the initial decentralization phase of GROVE token, all decisions on the parameters specified in [A.6.1.1.2.2.6.1 - Allocation System Primitive](fecdf649-666c-4196-a046-b2eaf76574d3) resulting in an increase in the on-chain risk to the protocol will be subject to approval by the [A.1.8.1.1 - Core Council Risk Advisor](d80c8f64-b3f6-430d-bf62-8e50a3783e73). The two items excluded from that requirement are:
+During the initial decentralization phase of GROVE token, all decisions on the parameters specified in [A.6.1.1.2.2.6.1 - Allocation System Primitive](fecdf649-666c-4196-a046-b2eaf76574d3) resulting in an increase in the on-chain risk to the protocol will be subject to approval by the [A.1.7.1.1 - Core Council Risk Advisor](d80c8f64-b3f6-430d-bf62-8e50a3783e73). The two items excluded from that requirement are:
 
 - The onboarding of Morpho vaults on Ethereum Mainnet that are controlled by Sky Governance and backed by cbBTC, ETH, or stETH
 - The onboarding of Laniakea Halo class assets, once that framework is live
@@ -2201,13 +2201,13 @@ Any changes to the Multisig signers that do not fall within the two exceptions l
 
 ###### A.6.1.1.2.2.6.1.2.1.2.3 - USD Stablecoin To USDS Swap Authorization [Core]  <!-- UUID: aa16daa3-ee62-49eb-851e-cb0708670144 -->
 
-Grove is authorized to swap USD stablecoins held in the Grove SubProxy Account, as specified in [A.6.1.1.2.2.1.1.3.1.1.2 - SubProxy Account](d143241d-5819-432d-a6ba-892961502838), to USDS. Such swaps must be executed at a rate of approximately 1:1 (divergence not to exceed 0.1%) and each swap must be documented in a Forum post under the "Grove Prime" category, containing the Technical Scope as specified in [A.1.10.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa). Swaps meeting these requirements may be included directly in a Grove Spell submitted to a Sky Executive Vote, with no prior token holder vote needed.
+Grove is authorized to swap USD stablecoins held in the Grove SubProxy Account, as specified in [A.6.1.1.2.2.1.1.3.1.1.2 - SubProxy Account](d143241d-5819-432d-a6ba-892961502838), to USDS. Such swaps must be executed at a rate of approximately 1:1 (divergence not to exceed 0.1%) and each swap must be documented in a Forum post under the "Grove Prime" category, containing the Technical Scope as specified in [A.1.9.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa). Swaps meeting these requirements may be included directly in a Grove Spell submitted to a Sky Executive Vote, with no prior token holder vote needed.
 
 ###### A.6.1.1.2.2.6.1.2.1.2.4 - Uniswap V3 Fee Collection Authorization [Core]  <!-- UUID: d5795f02-ce01-4479-a69e-259ce9bd63d2 -->
 
 Grove is authorized to collect fees accrued on Uniswap V3 positions held by the monolithic Grove ALM Proxy, as specified in [A.6.1.1.2.2.6.1.2.1.1.1.2.1.5 - ALM Proxy (Mainnet) Contract](fda13ac2-b3ed-4b2a-9be6-9247632dafe3) — distinct from the Diamond PAU's own ALM Proxy. Such collections must direct the collected fees to the Grove ALM Proxy.
 
-Collections authorized under this provision may be included directly in a Grove Spell submitted to a Sky Executive Vote and documented as part of the spell's published actions, as specified in [A.1.10.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa).
+Collections authorized under this provision may be included directly in a Grove Spell submitted to a Sky Executive Vote and documented as part of the spell's published actions, as specified in [A.1.9.2.3.2.2.3.2.2 - Prime Agent Publishes Spell Actions On Sky Forum](2c577553-830f-4b9f-ab5f-dddd0fd62cfa).
 
 ###### A.6.1.1.2.2.6.1.2.1.3 - Total Risk Capital (TRC) Management [Core]  <!-- UUID: 3567039f-c74a-4f4c-85c9-e68ac880009a -->
 
@@ -8612,7 +8612,7 @@ The documents herein contain specific off-chain parameters for this Instance.
 
 ###### A.6.1.1.2.2.6.1.3.1.14.2.2.5.1 - Interim Deployment [Core]  <!-- UUID: edcc2e69-0da1-4a74-82a0-52c6694e390f -->
 
-This Instance is currently defined as an Interim Deployment (see [A.1.10.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein.
+This Instance is currently defined as an Interim Deployment (see [A.1.9.2.3.2.2.2 - Interim Deployments](9b3edbbf-89d1-42da-a9c3-18f858f8471f)) and as such has CRR of 100%. The testing parameters of this Interim Deployment are specified in the documents herein.
 
 ###### A.6.1.1.2.2.6.1.3.1.14.2.2.5.1.1 - Maximum Allocation [Core]  <!-- UUID: 5997c784-200f-49ec-b7dd-173e5c3447e9 -->
 
@@ -9528,7 +9528,32 @@ The documents herein define the Instance contract addresses.
 
 `0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168`
 
-###### A.6.1.1.2.2.6.1.3.7.1.1.2.2.3 - Allocator Role Addresses [Core]  <!-- UUID: 4896e30a-42ce-4dc5-946c-e8527da531fa -->
+###### A.6.1.1.2.2.6.1.3.7.1.1.2.2.3 - Owner Role Address [Core]  <!-- UUID: 410bf005-136d-4db3-9f4f-25a10a5bf088 -->
+
+The Owner role is held by Grove through its Executor at `0x5ff98717a18833de1A49e11B498866d6Fa1c9296`.
+
+###### A.6.1.1.2.2.6.1.3.7.1.1.2.2.4 - Curator Role Address [Core]  <!-- UUID: f7f9d8ef-a359-46dd-9f48-54f9ca74a7bd -->
+
+The Curator role is held jointly by Soter Labs and Steakhouse Financial through the Curator Multisig at `0x622E19d6903BD4507cfc70b31d5B99535114C0FC`.
+
+The co-curator addresses are:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xbCc126c3b6E2EbF0C895bb38c96D8afbEC126Ab3` |
+| Steakhouse Financial | `0x827e86072B06674a077f592A531dcE4590aDeCdB` |
+
+###### A.6.1.1.2.2.6.1.3.7.1.1.2.2.5 - Sentinel Role Addresses [Core]  <!-- UUID: d15f3653-5a4f-426f-8ff0-5a1204aa1d06 -->
+
+The Sentinel role is held by the following entities at the corresponding addresses:
+
+| Entity | Address |
+| --- | --- |
+| Soter Labs | `0xB597026150552bB3F6092aC685A2241C5FA77Ed0` |
+| Steakhouse Financial | `0x827e86072B06674a077f592A531dcE4590aDeCdB` |
+| Phoenix Labs | `0x59C85fe4385403e93877e48e5521f2F02B150359` |
+
+###### A.6.1.1.2.2.6.1.3.7.1.1.2.2.6 - Allocator Role Addresses [Core]  <!-- UUID: 4896e30a-42ce-4dc5-946c-e8527da531fa -->
 
 The Allocator role is held by the following entities at the corresponding addresses:
 
