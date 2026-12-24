@@ -7117,6 +7117,12 @@ The founding team of Grove has proposed a cash grant of 800,000 USDS to the Grov
 
 Sky Governance hereby consents to this grant and authorizes the execution of the associated funding payload. The grant is paid to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in a Grove Spell included in the December 17, 2026 Executive Vote.
 
+###### A.2.8.2.2.2.4.5.2.8 - Grove Foundation Grant Authorization: January 2027 [Core]  <!-- UUID: 5a8ff46d-530c-40b9-9f6a-8416239cb8a6 -->
+
+The founding team of Grove has proposed a cash grant of 800,000 USDS to the Grove Foundation from Grove's Prime Treasury for January 2027. The purpose of this grant is to enable the Grove Foundation to fulfill its purpose of promoting the growth and development of Grove. This funding will support essential activities such as engineering and product development, community engagement and growth initiatives, research and governance contributions, infrastructure and operational maintenance, and administrative operations.
+
+Sky Governance hereby consents to this grant and authorizes the execution of the associated funding payload. The grant is paid to the Grove Foundation Multisig at `0xE3EC4CC359E68c9dCE15Bf667b1aD37Df54a5a42` in a Grove Spell included in the January 14, 2027 Executive Vote.
+
 ###### A.2.8.2.2.2.4.6 - Genesis Capital Backstop [Core]  <!-- UUID: 20e8467f-561c-4020-bd26-e6c1601fb64d -->
 
 Each genesis capital allocation is subject to the Genesis Capital Backstop (see [A.3.7.1.6 - Genesis Capital Backstop](a9965d58-8cda-49fc-8a7f-f8cc2e0d6b98)).
@@ -7319,6 +7325,14 @@ Sky has transferred 2.4 million USDS from the Sky Ecosystem Liquidity Bootstrapp
 ###### A.2.8.2.2.2.7.6 - Income Definition [Core]  <!-- UUID: fa48f7be-3c7d-4390-8b39-4fdfe9aa06ae -->
 
 "Income" means all revenues or fees received or accrued by the applicable Prime after July 1, 2025, including: (i) Distribution Rewards (see [A.2.8.2.2.2.3.1 - Distribution Reward Rate](8e3cde6b-3b8b-4e9a-b9a0-8c24d84881f6)), (ii) Distribution Reward Bonus for 2025 (see [A.2.8.2.2.2.3.2 - 2025 Bonus](7ca440d3-03fb-4fba-81a8-d2118dc47aa6)), (iii) any Platform Fees charged to users, and (iv) Real World Asset fees charged to users, including any origination, servicing, or related charges, and (v) the blended cost of allocation spread between Junior and Senior Risk Capital.
+
+###### A.2.8.2.2.2.8 - Settlement Adjustments [Core]  <!-- UUID: 1b3cd797-eef4-4a8d-9482-f7e4f9a2a145 -->
+
+The documents herein specify one-time settlement adjustments for amounts that were not settled through the Monthly Settlement Cycle (see [A.2.4 - Sky Core Monthly Settlement Cycle](6f8d5065-d6ff-4add-9a28-eadeffa7ed1a)).
+
+###### A.2.8.2.2.2.8.1 - Transfer From Spark SubProxy To Spark ALM Proxy [Core]  <!-- UUID: 3a49c0df-9a5a-4f61-95ab-2c81b58b4dd3 -->
+
+Sky Governance hereby consents to a transfer of USDS from Spark's SubProxy Account (see [A.6.1.1.1.2.1.1.3.1.1.2 - SubProxy Account](378950e0-85c9-4f12-94cd-fb36cde59ba9)) to the Spark ALM Proxy on Ethereum Mainnet (see [A.6.1.1.1.2.6.1.2.1.1.1.3.3.1 - ALM Proxy Contract](6e26fcb7-93f8-434d-b84c-876c2b158386)). The transfer must be made in the Spark Spell included in the January 14, 2027 Executive Vote. The amount is not less than 15,000,000 USDS. Spark posts the amount to the Sky Forum before the Executive Vote. The Core Council Risk Advisor and Core GovOps each confirm the amount in a reply to that post before the Executive Vote.
 
 ###### A.2.8.2.2.2.9 - Incentive Transfers [Core]  <!-- UUID: 8c58ea23-2b39-449a-b05b-1096d8a6be5c -->
 
@@ -7649,6 +7663,12 @@ Sky Governance hereby consents to this grant. The transfer must be made to the S
 ###### A.2.8.2.7.2.2.3.2.1 - Transfer Of USDS To Skybase Foundation Operational Multisig [Core]  <!-- UUID: 803a75d5-1f4f-42f4-b79b-7bfcc67ed174 -->
 
 The grant authorized in [A.2.8.2.7.2.2.3.2 - Skybase Foundation Grant Authorization: November 2026](6567f1e3-7c28-44ee-b46c-723f958b1817) was paid to the Skybase Foundation Operational Multisig from the Skybase SubProxy in one (1) transfer of 900,000 USDS, made in the Sky Core Spell of the November 5, 2026 Executive Vote.
+
+###### A.2.8.2.7.2.2.3.3 - Skybase Foundation Grant Authorization: January 2027 [Core]  <!-- UUID: 5c45514c-d333-464e-99f0-f32135400d52 -->
+
+The founding team of Skybase has proposed a cash grant of 1,080,000 USDS to the Skybase Foundation from Skybase's SubProxy to fund operational costs and partner payouts for Q1 2027.
+
+Sky Governance hereby consents to a grant of 360,000 USDS for January 2027. The grant is paid to the Skybase Foundation Operational Multisig at `0x58B945c8Ce34BD8cEA3Fc0437626F9F87d58A621` in the Sky Core Spell of the January 14, 2027 Executive Vote.
 
 #### A.2.8.2.8 - Ecosystem Accord 8: Sky And Amatsu [Core]  <!-- UUID: 9d187ae2-1106-4b43-a6a6-ff54c329d0da -->
 
