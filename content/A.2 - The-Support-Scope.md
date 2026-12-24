@@ -5352,6 +5352,38 @@ The Phase 1 values are set at the start of the NFAT Pilot. When both target bala
 
 Osero may subscribe for the next phase only after both target balances of the current phase have been held for the full holding period. If either balance falls below its target, the holding period restarts when both balances are restored, unless the Core Council Risk Advisor approves an exception.
 
+###### A.2.2.10.1.1.1.5 - Total Yield And Incentives [Core]  <!-- UUID: d4818f61-da5c-4224-b491-0a19fea0a543 -->
+
+The documents herein define the Total Yield on investments made through a Prime Agent's Allocation System, and specify how Total Yield is treated and how Incentives are paid.
+
+###### A.2.2.10.1.1.1.5.1 - Definitions [Core]  <!-- UUID: 26c01921-1ff2-4592-9c17-828f11b2b4e6 -->
+
+The documents herein define the terms used in the documents on Total Yield and Incentives.
+
+###### A.2.2.10.1.1.1.5.1.1 - Total Yield [Core]  <!-- UUID: bef81b51-fda2-49f8-8b38-9d4c04d0f294 -->
+
+The Total Yield on an investment made through a Prime Agent's Allocation System is all consideration received or accrued with respect to it, in any form, whether received by the Prime Agent or by any of its operating entities, foundations, or affiliated entities. Total Yield consists of Direct Yield and Incentives. Total Yield does not include revenue of a protocol that the Prime Agent operates.
+
+###### A.2.2.10.1.1.1.5.1.2 - Direct Yield [Core]  <!-- UUID: 00637265-de05-4f1b-aead-ca4b9b8a8dcf -->
+
+Direct Yield is the part of Total Yield that accrues to or is received by the Allocation Instance through which the investment is made, such as interest, fees, or appreciation.
+
+###### A.2.2.10.1.1.1.5.1.3 - Incentives [Core]  <!-- UUID: bc2f42af-4430-4850-b98d-a950559ca745 -->
+
+Incentives are the part of Total Yield that is not Direct Yield. Incentives include, without limitation, liquidity mining rewards, protocol incentives, airdrops based on a position, fee rebates, and payments by a counterparty or any other party for deploying funds.
+
+###### A.2.2.10.1.1.1.5.2 - Treatment Of Total Yield [Core]  <!-- UUID: 369f7115-1a7b-4605-8204-9e0deded0920 -->
+
+Wherever the Atlas refers to the yield on an investment made through a Prime Agent's Allocation System, it refers to Total Yield, and Incentives are included in it. Total Yield on a Sky Direct Exposure, including Incentives, is due to Sky, as specified in [A.2.2.10.1.1.1.1.5 - Revenue Sharing For Sky Direct Exposures](07e0f716-ce23-4394-a5f4-bee537713f48). Except as otherwise specified in the Atlas, Total Yield on all other investments made through the Prime Agent's Allocation System is revenue of the Prime Agent. Total Yield received in a form other than USD or a USD-denominated stablecoin is settled as specified in [A.2.4.2.5 - In-Kind Yield](c3244deb-5a34-4d5f-807d-2c740ee6b1be).
+
+###### A.2.2.10.1.1.1.5.3 - Payment Of Incentives To The ALM Proxy [Core]  <!-- UUID: 5501fcfb-2445-4450-a83a-f30b1094991b -->
+
+All Incentives must be paid to an ALM Proxy of the Prime Agent. Any Incentives paid elsewhere, including to an operating entity, foundation, or affiliated entity of the Prime Agent, must be immediately disclosed by the Prime Agent to Core GovOps and transferred to an ALM Proxy of the Prime Agent as soon as practicable. Incentives that an ALM Proxy cannot hold, such as fiat currency, must be converted to USDS and transferred to an ALM Proxy of the Prime Agent. Where Incentives can neither be held by an ALM Proxy nor practicably converted, such as warrants, the entity that received them must hold them for the Prime Agent's Allocation System and transfer any proceeds from them to an ALM Proxy of the Prime Agent as soon as practicable after receiving them.
+
+###### A.2.2.10.1.1.1.5.4 - Retroactive Application [Core]  <!-- UUID: 10551e32-e30e-4163-973d-68592b1ca5f3 -->
+
+The documents in [A.2.2.10.1.1.1.5 - Total Yield And Incentives](d4818f61-da5c-4224-b491-0a19fea0a543) apply to all Incentives, whenever received. Incentives received before these documents take effect and paid elsewhere than an ALM Proxy must be reported in the Initial Calculation for the Monthly Settlement Cycle covering December 2026. Those that are still held, and any proceeds from their sale that are still held, must be transferred to an ALM Proxy of the Prime Agent before the Final Calculation for that Monthly Settlement Cycle is posted. Those that were spent or given away before these documents take effect need only be reported.
+
 ###### A.2.2.10.1.1.1.6 - Security Specifications [Core]  <!-- UUID: 905a0c30-5758-48e8-9006-b52ced11fa42 -->
 
 The documents herein specify required security measures for the setup and ongoing management of the Allocation System Primitive.
@@ -6384,6 +6416,16 @@ The value of a redeemed position remains attributed to the Allocation System Ins
 #### A.2.4.2.4 - Assets In Transit Between Blockchains [Core]  <!-- UUID: 12778509-d4b4-4e45-b80f-11a3b7ecbad9 -->
 
 An asset in transit between blockchains remains attributed to the source blockchain, at the value it held before transit, from the time it is locked or burned on the source blockchain until the corresponding tokens are minted or released on the destination blockchain. On the date the asset is minted or released, it ceases to be attributed to the source blockchain and is attributed to the destination blockchain. The asset is attributed to exactly one (1) blockchain at all times.
+
+#### A.2.4.2.5 - In-Kind Yield [Core]  <!-- UUID: c3244deb-5a34-4d5f-807d-2c740ee6b1be -->
+
+In-Kind Yield is Total Yield, as defined in [A.2.2.10.1.1.1.5.1.1 - Total Yield](bef81b51-fda2-49f8-8b38-9d4c04d0f294), received in a form other than USD or a USD-denominated stablecoin. In-Kind Yield may be Direct Yield or Incentives.
+
+The Initial Calculation for a month must report each receipt of In-Kind Yield by the Prime Agent in that month, stating the asset, the quantity, the date of receipt, the investment that produced it, and its value in USD on the date of receipt together with the price source used. Core GovOps verifies the report in the Final Calculation. In-Kind Yield received before this document takes effect must be reported in the Initial Calculation for the Monthly Settlement Cycle covering December 2026, valued as of its date of receipt.
+
+In-Kind Yield on a Sky Direct Exposure is due to Sky and is settled as specified in [A.2.2.10.1.1.1.1.5 - Revenue Sharing For Sky Direct Exposures](07e0f716-ce23-4394-a5f4-bee537713f48).
+
+In-Kind Yield on any other investment is revenue of the Prime Agent and is settled in kind. It is not included in any amount due to or from the Prime Agent in the Final Calculation. Instead, at the Prime Agent's election, the Initial Calculation may specify a quantity of reported In-Kind Yield, not previously transferred, to be transferred from an ALM Proxy to the Prime Agent's SubProxy Account. The Final Calculation confirms the transfer, and it is executed through a Prime Spell included in the Executive Vote that settles that Monthly Settlement Cycle. In-Kind Yield that has not been transferred remains in an ALM Proxy and may be specified for transfer in a later Monthly Settlement Cycle.
 
 ## A.2.5 - Agent Incubation [Article]  <!-- UUID: bb0c23c6-5123-4c35-ac84-fcb018a72cda -->
 
