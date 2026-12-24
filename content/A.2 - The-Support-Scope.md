@@ -7384,6 +7384,14 @@ The tokenomics for Keel will be specified in a future iteration of the Atlas.
 
 The Genesis Capital Allocation for Keel is 10,000,000 USDS. The transfer of the Genesis Capital Allocation to Keel was included in the March 26, 2026 Executive Vote. This action was authorized to proceed directly to an Executive Vote without a prior Governance Poll. The address of Keel's SubProxy account is specified in [A.6.1.1.3.2.1.1.3.1.1.2 - SubProxy Account](2d5f052a-e32a-472c-884f-4fd8746e0459).
 
+###### A.2.8.2.3.2.4 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 4a015b97-f241-41b1-8ee1-059d9da6064f -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Keel's SubProxy Account (see [A.6.1.1.3.2.1.1.3.1.1.2 - SubProxy Account](2d5f052a-e32a-472c-884f-4fd8746e0459)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes. It includes Keel's Genesis Capital Allocation (see [A.2.8.2.3.2.3 - Genesis Capital Allocation](7df88d38-679b-42a2-a8a8-f798ac6a736b)) and any other funds received in Keel's SubProxy Account.
+
+Amounts due to Keel under [A.2.4.1.2.1.3.1 - Payment Of Amounts Due To Prime Agents](1816e5eb-3cf1-427f-b831-8eeb9408887c) from the November 2026 Monthly Settlement Cycle onward are not transferred to Keel's SubProxy Account and remain in the Surplus Buffer.
+
+The amount of capital contributed by Sky to Keel (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
+
 #### A.2.8.2.4 - Ecosystem Accord 4: Sky And Obex [Core]  <!-- UUID: 6bddc5aa-ac80-43d8-b8c8-8cde14e896df -->
 
 The subdocuments herein record the terms of agreement between Sky and Obex as agreed in Ecosystem Accord 4.
@@ -7491,6 +7499,12 @@ Expenses paid through the Core Council Buffer shall be recorded as operational e
 ###### A.2.8.2.5.2.4 - Transfers To The Sky Frontier Foundation [Core]  <!-- UUID: e93eb85c-a3dc-459b-8774-85c8b16dde8f -->
 
 Core Council Executor Agent 1 is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
+
+###### A.2.8.2.5.2.5 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 1022551e-0c58-4b2b-8316-9e85d4e0fccf -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of the Core Council Executor Agent 1 SubProxy (see [A.2.8.2.5.2.2.1 - Core Council Executor Agent 1 SubProxy Address](89c19c75-cd5d-4c21-887d-0f4bfe3e42a7)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Core Council Executor Agent 1 (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
 
 #### A.2.8.2.6 - Ecosystem Accord 6: Sky And Osero [Core]  <!-- UUID: 45125ff8-5435-4cbf-9b20-9f55a1dbc883 -->
 
@@ -7714,6 +7728,12 @@ The Genesis Capital Allocation will be used to support Amatsu's work in deliveri
 
 Amatsu is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
 
+###### A.2.8.2.8.2.3 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: db5f90a7-efac-47ba-b52b-14099997cbb6 -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Amatsu's SubProxy Account (see [A.2.8.2.8.2.1.1 - Amatsu SubProxy Address](fa9d102c-39ad-49ea-a30e-5101c3400313)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Amatsu (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
+
 #### A.2.8.2.9 - Ecosystem Accord 9: Sky And Ozone [Core]  <!-- UUID: cb3c159b-46fd-4e85-a6d5-e2ab17977ac8 -->
 
 The subdocuments herein record the terms of agreement between Sky and Ozone as agreed in Ecosystem Accord 9.
@@ -7757,6 +7777,12 @@ The Genesis Capital Allocation will be used to fund Ozone's work in supporting t
 ###### A.2.8.2.9.2.2 - Transfers To The Sky Frontier Foundation [Core]  <!-- UUID: 9bb85c21-96a3-4f0a-baab-1c3fe340871d -->
 
 Ozone is authorized to transfer funds from its Genesis Capital Allocation to the Sky Frontier Foundation without a separate governance decision for each transfer. Such transfers may be included directly in an Executive Vote without a prior Governance Poll.
+
+###### A.2.8.2.9.2.3 - Transfer Of SubProxy Funds To The Surplus Buffer [Core]  <!-- UUID: 02fb7b08-a4b6-4561-a7aa-94e070cc725a -->
+
+The Core Facilitator is authorized to include in an upcoming Executive Vote the transfer of the entire USDS balance of Ozone's SubProxy Account (see [A.2.8.2.9.2.1.1 - Ozone SubProxy Address](6337ca25-2d6f-4483-9b89-c087138ebabf)) to the Surplus Buffer (see [A.3.5.1 - Surplus Buffer](9782cdc5-c274-45c2-bf4a-690f22c6a294)). The transfer may be included directly in an Executive Vote without a prior Governance Poll. The amount transferred is the balance at the time the Executive Vote executes.
+
+The amount of capital contributed by Sky to Ozone (see [A.3.7.1.6.6.1 - Amount Of Capital Contributed By Sky To Agents](0331556e-e7ae-48a2-a693-75468c416321)) will be updated in a future iteration of the Atlas to reflect this transfer.
 
 #### A.2.8.2.10 - Ecosystem Accord 10: Sky And Grove [Core]  <!-- UUID: 0cb00b28-12a8-4790-974a-a3d98fd4dc97 -->
 
