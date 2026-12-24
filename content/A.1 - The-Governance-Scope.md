@@ -1836,11 +1836,11 @@ If an AD is unranked for an entire month, any contents in its AD Buffer can be p
 
 ###### A.1.5.4.4.2.1 - Payout Limitations For ADs Triggering Atlas Edit Proposals [Core]  <!-- UUID: 8eca5ff8-8798-465b-b86a-f9ee5c93f213 -->
 
-If an AD has triggered an Atlas Edit Weekly Cycle Proposal or Atlas Edit Monthly Cycle Proposal pursuant to [A.1.10.2.1.3 - Triggering Requirement](cef09d74-efc6-45cc-a75b-1132dae9e743), or [A.1.11.2.1.2 - Triggering Requirement](7bbfd3b1-99b5-4c60-9292-68d776e03886), respectively, no payouts may be made that would reduce their AD Buffer below the Triggering Threshold specified in [A.1.5.4.4.2.1.1 - Triggering Threshold](2c2b201e-b95f-4852-8e76-6dfe4c3c6a4f) until the Proposal has been voted on or rejected by the Core Facilitator for misalignment.
+If an AD has triggered an Atlas Edit Monthly Cycle Proposal pursuant to [A.1.11.2.1.2 - Triggering Requirement](7bbfd3b1-99b5-4c60-9292-68d776e03886), no payouts may be made that would reduce their AD Buffer below the Triggering Threshold specified in [A.1.5.4.4.2.1.1 - Triggering Threshold](2c2b201e-b95f-4852-8e76-6dfe4c3c6a4f) until the Proposal has been voted on or rejected by the Core Facilitator for misalignment.
 
 ###### A.1.5.4.4.2.1.1 - Triggering Threshold [Core]  <!-- UUID: 2c2b201e-b95f-4852-8e76-6dfe4c3c6a4f -->
 
-The Triggering Threshold is the amount of USDS that a Ranked Delegate must have in its AD Buffer to trigger Atlas Edit Weekly Cycle or Atlas Edit Monthly Cycle Proposals. See [A.1.10.2.1.3 - Triggering Requirement](cef09d74-efc6-45cc-a75b-1132dae9e743) and [A.1.11.2.1.2 - Triggering Requirement](7bbfd3b1-99b5-4c60-9292-68d776e03886). The Triggering Threshold is equal to one (1) month of compensation based on the budget for Level 3 Ranked Delegates specified in [A.1.5.4.1.3.2 - Budget For Level 3 Ranked Delegates](c51b75e1-8390-46c6-b455-3fd1b155af0d).
+The Triggering Threshold is the amount of USDS that a Ranked Delegate must have in its AD Buffer to trigger Atlas Edit Monthly Cycle Proposals. See [A.1.11.2.1.2 - Triggering Requirement](7bbfd3b1-99b5-4c60-9292-68d776e03886). The Triggering Threshold is equal to one (1) month of compensation based on the budget for Level 3 Ranked Delegates specified in [A.1.5.4.1.3.2 - Budget For Level 3 Ranked Delegates](c51b75e1-8390-46c6-b455-3fd1b155af0d).
 
 ###### A.1.5.4.4.2.1.1.0.3.1 - One Month's Budget Allocation - Element Annotation [Annotation]  <!-- UUID: 5de71fff-67b1-410f-9479-82b6b735a85b -->
 
@@ -5455,7 +5455,7 @@ Every Governance Poll must be free of ambiguity. It must state the outcome of ea
 
 ##### A.1.9.6.3.2 - Transparency [Core]  <!-- UUID: 467ec6d6-7b75-46ad-8c74-051c6476579e -->
 
-Every Governance Poll must make its origin clear. It must state the process that led to the Governance Poll, the entity that published it and, where the governance process requires a trigger, the entity that triggered it. These identities may be pseudonymous.
+Every Governance Poll must make its origin clear. It must state the process that led to the Governance Poll, the entity that published it, where the governance process requires a trigger, the entity that triggered it, and, where a Proposal is sponsored, the entity that sponsored it. These identities may be pseudonymous.
 
 ##### A.1.9.6.3.3 - Impartiality [Core]  <!-- UUID: 4c385bf6-29cd-4295-9340-bd8ff8776c43 -->
 
@@ -5659,7 +5659,7 @@ The Executive Sheet refers to a Google Sheets document located at [https://docs.
 
 ##### A.1.10.1.3.0.3.2 - Operational Weekly Cycle - Element Annotation [Annotation]  <!-- UUID: afe57048-78b8-4deb-9dde-971c49f2f442 -->
 
-Previously, the "Operational Weekly Cycle" was called simply the "Weekly Governance Cycle." With the introduction of the Atlas Edit Weekly Cycle, it became necessary to divide the Weekly Governance Cycle into two (2) subtypes: the Atlas Edit Weekly Cycle and the Operational Weekly Cycle. These two subtypes differ in terms of the permissioned parties authorized to trigger a proposal and the governance mechanisms involved. For instance, the Atlas Edit Weekly Cycle implements edits to the Atlas via the mechanism of a Governance Poll only. The Operational Weekly Cycle can action changes to the Protocol that require Atlas edits, and generally requires both a Governance Poll and an Executive Vote.
+Previously, the "Operational Weekly Cycle" was called simply the "Weekly Governance Cycle." With the introduction of the Atlas Edit Weekly Cycle, it became necessary to divide the Weekly Governance Cycle into two (2) subtypes: the Atlas Edit Weekly Cycle and the Operational Weekly Cycle. These two subtypes differ in terms of the permissioned parties authorized to author a proposal and the governance mechanisms involved. For instance, the Atlas Edit Weekly Cycle implements edits to the Atlas via the mechanism of a Governance Poll only. The Operational Weekly Cycle can action changes to the Protocol that require Atlas edits, and generally requires both a Governance Poll and an Executive Vote.
 
 ##### A.1.10.1.3.0.3.3 - Upcoming Executive Vote - Element Annotation [Annotation]  <!-- UUID: 830b65d8-9a05-4960-a41f-7309d1b07bbb -->
 
@@ -5723,7 +5723,7 @@ Housekeeping items can be directly included in Executive Votes without a Governa
 
 #### A.1.10.1.0.3.1 - Operational Weekly Cycle - Element Annotation [Annotation]  <!-- UUID: fa682e4f-eb5a-4af2-920d-3c1da51987d8 -->
 
-Previously, the "Operational Weekly Cycle" was called simply the "Weekly Governance Cycle." With the introduction of the Atlas Edit Weekly Cycle, it became necessary to divide the Weekly Governance Cycle into two (2) subtypes: the Atlas Edit Weekly Cycle and the Operational Weekly Cycle. These two subtypes differ in terms of the permissioned parties authorized to trigger a proposal and the governance mechanisms involved. For instance, the Atlas Edit Weekly Cycle implements edits to the Atlas via the mechanism of a Governance Poll only. The Operational Weekly Cycle can action changes to the Protocol that require Atlas edits, and generally requires both a Governance Poll and an Executive Vote.
+Previously, the "Operational Weekly Cycle" was called simply the "Weekly Governance Cycle." With the introduction of the Atlas Edit Weekly Cycle, it became necessary to divide the Weekly Governance Cycle into two (2) subtypes: the Atlas Edit Weekly Cycle and the Operational Weekly Cycle. These two subtypes differ in terms of the permissioned parties authorized to author a proposal and the governance mechanisms involved. For instance, the Atlas Edit Weekly Cycle implements edits to the Atlas via the mechanism of a Governance Poll only. The Operational Weekly Cycle can action changes to the Protocol that require Atlas edits, and generally requires both a Governance Poll and an Executive Vote.
 
 ### A.1.10.2 - Atlas Edit Weekly Cycle [Section]  <!-- UUID: 14e99d92-71fc-44d9-9dbf-933bce2e1b32 -->
 
@@ -5735,7 +5735,7 @@ The subdocuments herein provide a breakdown of the Atlas Edit Weekly Cycle.
 
 ##### A.1.10.2.1.1 - Proposals In General [Core]  <!-- UUID: 6c52610b-b9f0-49a3-8014-d1f51543dcdf -->
 
-In the transition to Endgame, the Atlas can be edited through the submission of an Atlas Edit Weekly Cycle Proposal (also "Weekly Cycle Proposal" or "Proposal"). Multiple amendments to multiple components of the Atlas are allowed to be submitted in a single Weekly Cycle Proposal. A single Weekly Cycle Proposal may seek to remove multiple components of the Atlas.
+In the transition to Endgame, the Atlas can be edited through the submission of an Atlas Edit Weekly Cycle Proposal (also "Weekly Cycle Proposal" or "Proposal"). Each Weekly Cycle Proposal covers one subject and is voted on in its own Governance Poll, as specified in [A.1.10.2.2.1 - One Subject Per Governance Poll](69b18ec4-b210-46cf-8481-cf668e401093); housekeeping edits, as defined in [A.1.10.2.2.1.1 - Definition Of Housekeeping Edits](ef53a47b-b1f6-43d5-9221-60f97b485351), may be combined in one Proposal. A single Weekly Cycle Proposal may amend or remove multiple components of the Atlas within its subject.
 
 Atlas Edits must always adhere to the Spirit of the Atlas and remain within the bounds of Universal Alignment.
 
@@ -5745,65 +5745,41 @@ Currently, in the transition to Endgame, the Immutable Documents (Articles and S
 
 ##### A.1.10.2.1.2 - Origination Via Forum Post [Core]  <!-- UUID: 2891a392-d5ca-45a5-80ca-ad2afaf5baa1 -->
 
-The Author of an Atlas Edit Weekly Cycle Proposal (also "Weekly Cycle Proposal" or "Proposal") must post the Proposal in the Sky Forum in the appropriate category and signal their intent to submit the Proposal to the Atlas Edit Weekly Cycle.
+A Weekly Cycle Proposal proceeds to a Governance Poll only if it is submitted by Core GovOps or sponsored pursuant to [A.1.10.2.1.2.1 - Proposal Sponsorship](8cc7b58a-c5fb-47ed-9c63-13efc23809e1). Core GovOps must post each Proposal it submits in the Sky Forum in the appropriate category and signal its intent to submit the Proposal to the Atlas Edit Weekly Cycle.
 
-##### A.1.10.2.1.3 - Triggering Requirement [Core]  <!-- UUID: cef09d74-efc6-45cc-a75b-1132dae9e743 -->
+###### A.1.10.2.1.2.1 - Proposal Sponsorship [Core]  <!-- UUID: 8cc7b58a-c5fb-47ed-9c63-13efc23809e1 -->
 
-An Atlas Edit Weekly Cycle Proposal (also "Weekly Cycle Proposal" or "AEW Proposal") can proceed to a vote only if it is triggered by a Ranked Delegate whose AD Buffer contains at least the Triggering Threshold (see [A.1.5.4.4.2.1.1 - Triggering Threshold](2c2b201e-b95f-4852-8e76-6dfe4c3c6a4f)) at the time of triggering the Proposal. The Core Facilitator is responsible for confirming that these requirements are met.
+A SKY holder, or the controller of a Delegate Contract, with at least the minimum Yes vote specified in [A.1.10.2.4 - Minimum Positive Participation](863b3e56-76c5-4448-b2b0-3b5e2d26a3fa) of SKY deposited in the DSChief at the time of sponsoring, from its own address or through the Delegate Contract, may sponsor a Weekly Cycle Proposal. To sponsor a Proposal, the sponsor must post the Proposal in the Sky Forum in the appropriate category, or reply to the Proposal's Forum post, and state that it sponsors the Proposal.
 
-A Ranked Delegate may trigger a Proposal they authored, provided they meet the Triggering Threshold. To trigger a Proposal, the Ranked Delegate must post a reply to the Author's Weekly Cycle Proposal on the Forum. The Ranked Delegate’s post should signal their intent to trigger the Weekly Cycle Proposal.
+Core GovOps prepares the Pull Request and Governance Poll content for a sponsored Proposal and lists it in the next Atlas Edit Weekly Cycle for which the Proposal meets the deadline specified in [A.1.10.2.2 - Preparation And Publication Of Governance Poll](f7e857e0-9de6-47ee-8817-966cb46ac9d6), without changing its substance. Formatting a Proposal for the Pull Request or the Governance Poll does not count as changing it.
 
-Where more than one Ranked Delegate posts an intention to trigger a Weekly Cycle Proposal, the first Ranked Delegate to post a reply to the Author’s Forum post shall be treated as the triggering Ranked Delegate.
+A sponsor may sponsor up to three (3) Proposals in each Atlas Edit Weekly Cycle. Submitting or sponsoring a Proposal does not require the submitter or the sponsor to stake or put at risk any funds.
 
-If the Weekly Cycle Proposal is subsequently voted down, the triggering Ranked Delegate loses an amount of USDS from their AD Buffer equal to the Triggering Threshold.
+###### A.1.10.2.1.2.1.1 - Verification Of Sponsors [Core]  <!-- UUID: 0f4b3180-30e6-4d9a-9196-bfd85e6c210f -->
 
-###### A.1.10.2.1.3.0.4.1 - Ranked Delegate Loss Of Rank After Triggering Proposal Is Inconsequential [Action Tenet]  <!-- UUID: fa3e83ff-02ee-4e24-b88a-660585c6d8f4 -->
-
-A Weekly Cycle Proposal is considered correctly triggered when the triggering Aligned Delegate is a Ranked Delegate with at least the Triggering Threshold in their AD Buffer at the time of triggering the Proposal. It is inconsequential if, after triggering the Proposal, the Ranked Delegate loses their Ranked Delegate rank.
-
-###### A.1.10.2.1.3.0.4.1.1.1 - Ranked Delegate Triggers Proposal And Loses Ranked Delegate Rank Immediately Thereafter [Scenario]  <!-- UUID: 9079bf46-34b8-4ba5-a856-7f96f2093acb -->
-
-**Description**:
-
-Entity is a Ranked Delegate with at least the Triggering Threshold in their AD Buffer. Entity triggers a Weekly Cycle Proposal. Immediately thereafter, Entity loses their Ranked Delegate rank. The Core Facilitator continues to prepare a Governance Poll for the Proposal.
-
-**Finding**:
-
-Aligned as to Entity. Aligned as to the Core Facilitator.
-
-**Additional Guidance**:
-
-The fact that Entity lost their Ranked Delegate rank after triggering the Proposal is inconsequential. Entity satisfied the requirement of being a Ranked Delegate with at least the Triggering Threshold in their AD Buffer at the time of triggering the Proposal, and thus the Proposal was properly triggered. The Core Facilitator acted correctly to prepare a Governance Poll for the Proposal in accord with the process definition for the Atlas Edit Weekly Cycle.
-
-###### A.1.10.2.1.3.0.4.2 - Ranked Delegates Must Stake Their AD Buffer To Trigger Weekly Cycle Proposals [Action Tenet]  <!-- UUID: bba7fb85-c652-4af2-b7ff-0257532be488 -->
-
-To deter spurious or misaligned proposals, Ranked Delegates must "stake" a portion of their AD Buffer to trigger a Proposal. A Ranked Delegate can trigger a Weekly Cycle Proposal only if their AD Buffer contains at least the Triggering Threshold at the time of triggering the Proposal. This "staking" requirement of an amount of USDS equal to the Triggering Threshold remains in effect until the triggered Proposal is fully resolved - that is, until either (1) the Proposal is rejected by the Core Facilitator for misalignment, or (2) a Sky Governance vote on the Proposal concludes in an approval or rejection. If the Proposal is voted down or rejected for misalignment, the RD will lose an amount of USDS from their AD Buffer equal to the Triggering Threshold.
-
-###### A.1.10.2.1.3.0.4.2.1.1 - Delay In Payment To Ranked Delegate Triggering Proposal [Scenario]  <!-- UUID: 1ebcda5d-5a10-4e78-ba52-5772df38cc56 -->
-
-**Description**:
-
-Entity is a Ranked Delegate with at least the Triggering Threshold in their AD Buffer. Entity triggers a Weekly Cycle Proposal. Immediately thereafter, Entity loses their Ranked Delegate rank. Three days later, before the Proposal has been voted on, the Core Facilitator distributes compensation to other Aligned Delegates but does not distribute compensation to Entity.
-
-**Finding**:
-
-Aligned
-
-**Additional Guidance**:
-
-Paying out the AD Buffer would have led to Entity's AD Buffer dropping below the required Triggering Threshold while the Proposal was still unresolved. In this Scenario, the triggering AD cannot receive payout from the AD Buffer until the triggered Proposal is voted on and approved by Sky Governance. Assuming that the Proposal is approved, the Core Facilitator is authorized to disburse the entire contents of the AD Buffer to the triggering AD in the next AD compensation cycle. However, if the Proposal is rejected by the Core Facilitator for misalignment or voted down by Sky Governance, the triggering AD loses an amount of USDS from their AD Buffer equal to the Triggering Threshold.
+A sponsor that is not an Aligned Delegate must include, in the post in which it sponsors the Proposal, a cryptographically signed message from the address that holds the SKY or controls the Delegate Contract. The Core Facilitator verifies the signature and the sponsor's SKY deposited in the DSChief. An Aligned Delegate does not need to provide a signed message, because control of its address was verified as specified in [A.1.5.1.3.2.1 - Cryptographically Signed Message By Ethereum Address Controlling Delegate Contract(s)](01bed493-d114-432a-95c0-fb977524336c).
 
 #### A.1.10.2.2 - Preparation And Publication Of Governance Poll [Core]  <!-- UUID: f7e857e0-9de6-47ee-8817-966cb46ac9d6 -->
 
-An Atlas Edit Weekly Cycle Proposal should be posted to the Forum by Friday at 8:00 am UTC to ensure the Poll Administrator has sufficient time to prepare the needed Governance Polls for the following Monday.
+The final text of an Atlas Edit Weekly Cycle Proposal must be posted to the Forum by Friday at 08:00 UTC to be included in the Governance Polls of the following Monday. A Proposal that is posted or changed after that time is included in the Atlas Edit Weekly Cycle of the following week.
 
 Every Monday, the Atlas Edit Weekly Cycle is carried out via Governance Polls. The Poll Administrator must publish the set of Governance Polls to the Polls Repository and the Voting Portal, as specified in [A.1.9.6 - Governance Poll Process Definition](1832a6e8-63e6-4b84-a2dd-d3904044ffca).
 
 The Governance Polls run for three (3) days. Successful Governance Polls trigger direct edits to the Atlas.
 
+##### A.1.10.2.2.1 - One Subject Per Governance Poll [Core]  <!-- UUID: 69b18ec4-b210-46cf-8481-cf668e401093 -->
+
+Each Governance Poll covers one subject. A subject that authorizes a transfer, sets or changes a parameter or limit, or changes a governance process must be put to its own Governance Poll; related changes within that subject, such as the deposit and withdrawal rate limits for the same vault, may be included in the same Governance Poll. Housekeeping edits, as defined in [A.1.10.2.2.1.1 - Definition Of Housekeeping Edits](ef53a47b-b1f6-43d5-9221-60f97b485351), may be combined into one Governance Poll. The Core Facilitator decides what constitutes one subject and whether an edit is a housekeeping edit.
+
+###### A.1.10.2.2.1.1 - Definition Of Housekeeping Edits [Core]  <!-- UUID: ef53a47b-b1f6-43d5-9221-60f97b485351 -->
+
+Housekeeping edits are maintenance and record-keeping edits to the Atlas. An edit that authorizes a transfer, sets or changes a parameter or limit, or changes a governance process is not a housekeeping edit.
+
+Examples of housekeeping edits include, but are not limited to, (1) corrections of errors, (2) clarifications of wording, (3) renumbering and formatting, and (4) updates that record facts already in effect.
+
 #### A.1.10.2.3 - Rejecting A Proposal For Misalignment [Core]  <!-- UUID: 94856ced-5c37-42e0-a756-0fa2ccd73180 -->
 
-The Core Facilitator can reject an Atlas Edit Weekly Cycle Proposal if they deem it to be misaligned. If the Facilitator rejects an Atlas Edit Weekly Cycle Proposal for misalignment, the Ranked Delegate who triggered the poll loses their AD buffer.
+The Core Facilitator can reject an Atlas Edit Weekly Cycle Proposal if they deem it to be misaligned. The Core Facilitator posts the reasons for the rejection on the Sky Forum, citing the Atlas documents the Proposal conflicts with. A Proposal rejected for misalignment cannot be sponsored again without changes.
 
 #### A.1.10.2.4 - Minimum Positive Participation [Core]  <!-- UUID: 863b3e56-76c5-4448-b2b0-3b5e2d26a3fa -->
 

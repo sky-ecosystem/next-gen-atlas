@@ -910,7 +910,7 @@ Core GovOps may in their discretion delay submitting a proposed edit based on fa
 
 ###### A.2.2.6.2.3.2.3 - Atlas Edit Weekly Cycle Proposal Is Approved Or Rejected [Core]  <!-- UUID: afeaa98f-b8f5-48d9-adb2-8ceed287667d -->
 
-The Atlas Edit Weekly Cycle proposal, if triggered by a Ranked Delegate and not rejected by the Core Facilitator for misalignment, is either approved or rejected by SKY holders by Thursday of the following week. A proposal that is not triggered or is rejected by the Core Facilitator for misalignment is treated as rejected.
+The Atlas Edit Weekly Cycle proposal, if not rejected by the Core Facilitator for misalignment, is either approved or rejected by SKY holders by Thursday of the following week.
 
 ###### A.2.2.6.2.3.2.4 - If Approved Then Prime Agent Begins Operationalizing Change [Core]  <!-- UUID: 61414e64-815d-4bab-8b8b-f81d787453b6 -->
 
